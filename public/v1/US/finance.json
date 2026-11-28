@@ -2,9 +2,9 @@
   "schema_version": 1,
   "niche": "finance",
   "region": "US",
-  "generated_at": "2026-11-28T07:45:04+00:00",
+  "generated_at": "2026-11-28T20:04:37+00:00",
   "cache_ttl_hours": 6,
-  "count": 14,
+  "count": 25,
   "trends": [
     {
       "id": "dac82c3034f1",
@@ -18,11 +18,51 @@
       "source_count": 1,
       "niche": "finance",
       "region": "US",
-      "first_seen": "2026-11-28T07:36:02+00:00",
+      "first_seen": "2026-11-28T19:55:35+00:00",
       "raw_samples": [
         {
-          "published": "Sat, 28 Nov 2026 02:01:29 GMT",
+          "published": "Sat, 28 Nov 2026 02:00:00 GMT",
           "source": "WSJ"
+        }
+      ]
+    },
+    {
+      "id": "add152708f95",
+      "title": "Meet the Consumer Stock That Turned $10,000 Into $20,600 in 2026. Here's Why I'd Still Buy It. - Yahoo Finance",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNREh3b2NZaXZRd0JYMHlmbkppTVJsVTB6Vml3SmxHb0tIV0dqSE85N1ZEOXhCcFZCc0thZXJEWlpTaUVJdEFpUUpwSFFySllDX0NNTFJCVFlzMUxCWERSMnN5OXpUY3dPcmhacjk0QTdqYUhQNjFQR0t1N3MwTVYyOUxwcl82b0dna0J2ZktRUlpNc3FLMVZYV0dn?oc=5\" target=\"_blank\"",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNREh3b2NZaXZRd0JYMHlmbkppTVJsVTB6Vml3SmxHb0tIV0dqSE85N1ZEOXhCcFZCc0thZXJEWlpTaUVJdEFpUUpwSFFySllDX0NNTFJCVFlzMUxCWERSMnN5OXpUY3dPcmhacjk0QTdqYUhQNjFQR0t1N3MwTVYyOUxwcl82b0dna0J2ZktRUlpNc3FLMVZYV0dn?oc=5",
+      "score": 86.4,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "US",
+      "first_seen": "2026-11-28T19:55:35+00:00",
+      "raw_samples": [
+        {
+          "published": "Sat, 28 Nov 2026 13:42:01 GMT",
+          "source": "Yahoo Finance"
+        }
+      ]
+    },
+    {
+      "id": "1784c192ff22",
+      "title": "Does the S&P 500 Really Deserve Its December Reputation? - The Motley Fool",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQYXZVNWhEWmcxS0M5VlJHYnVaLUpTdHl6VjBpbE9DcC1jUnVYWXNLQ2NwZmFwc3pydk1wdVA5Vk9XSXlRYTNXMnZXel9XbzJPM1A5Z3ZiQnFaS0FJM0FEWGJNOEEweHFrTDU2Rl8yUkQyS3F2WmQySURGQlloMklra1BIX1RBYkZDWHlLa0RDU1ZaUHRGTVRCa1AwdjRjamhfVXhrbw?oc=5\" t",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYXZVNWhEWmcxS0M5VlJHYnVaLUpTdHl6VjBpbE9DcC1jUnVYWXNLQ2NwZmFwc3pydk1wdVA5Vk9XSXlRYTNXMnZXel9XbzJPM1A5Z3ZiQnFaS0FJM0FEWGJNOEEweHFrTDU2Rl8yUkQyS3F2WmQySURGQlloMklra1BIX1RBYkZDWHlLa0RDU1ZaUHRGTVRCa1AwdjRjamhfVXhrbw?oc=5",
+      "score": 82.8,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "US",
+      "first_seen": "2026-11-28T19:55:35+00:00",
+      "raw_samples": [
+        {
+          "published": "Sat, 28 Nov 2026 16:27:02 GMT",
+          "source": "The Motley Fool"
         }
       ]
     },
@@ -31,14 +71,14 @@
       "title": "The warnings behind this week’s stock-market rally - MarketWatch",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOWTU0MlVuZTRCclkzSjFlYTVwSEotWXFibFBvbGhzU3EzcjF0dHN5TXRCa2FNUHJzZlVuaXhBZ1RoSldrTVBJMjBfTm1MOW5xV3RUNE1McW9Vdl9aSGJCbkVqRklBZ3RtbVhqbTZ1bDltZTNWa0NwdllRM0s4RU1NOVREcFd5UllMYnBRakxCNXZLUmhQaWFR?oc=5\" target=\"_blank\">The",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWTU0MlVuZTRCclkzSjFlYTVwSEotWXFibFBvbGhzU3EzcjF0dHN5TXRCa2FNUHJzZlVuaXhBZ1RoSldrTVBJMjBfTm1MOW5xV3RUNE1McW9Vdl9aSGJCbkVqRklBZ3RtbVhqbTZ1bDltZTNWa0NwdllRM0s4RU1NOVREcFd5UllMYnBRakxCNXZLUmhQaWFR?oc=5",
-      "score": 86.4,
+      "score": 79.2,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "finance",
       "region": "US",
-      "first_seen": "2026-11-28T07:36:02+00:00",
+      "first_seen": "2026-11-28T19:55:35+00:00",
       "raw_samples": [
         {
           "published": "Fri, 27 Nov 2026 18:40:00 GMT",
@@ -51,14 +91,14 @@
       "title": "‘Big Short’ investor Steve Eisman tells young Americans not to buy a home and invest instead - Fortune",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ2FZNnVJdHJHWnFZTWpHX1VFdzZGZFl2NkJNbTFOU3hwOWpUWmtNWGl2eUVLb0hIbW5hRWpYZGg1UDlZcXlPd2tEVmZLV1hZaWRzWVZOcVpxYkdiUHNwSFBicEFkUlBDaTkydkctcTVVNXJXTEJhMnEwSnFmYjZ3dUxrTmZvVThLUWpBY3hwYXdkdDRjT1lpRWZvMm9YV2ZTY3JfOTVRRkZOLT",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ2FZNnVJdHJHWnFZTWpHX1VFdzZGZFl2NkJNbTFOU3hwOWpUWmtNWGl2eUVLb0hIbW5hRWpYZGg1UDlZcXlPd2tEVmZLV1hZaWRzWVZOcVpxYkdiUHNwSFBicEFkUlBDaTkydkctcTVVNXJXTEJhMnEwSnFmYjZ3dUxrTmZvVThLUWpBY3hwYXdkdDRjT1lpRWZvMm9YV2ZTY3JfOTVRRkZOLTNZTjRfSDcwWHBlOUhwb0xINHc0UHF5Q3JU?oc=5",
-      "score": 82.8,
+      "score": 75.6,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "finance",
       "region": "US",
-      "first_seen": "2026-11-28T07:36:02+00:00",
+      "first_seen": "2026-11-28T19:55:35+00:00",
       "raw_samples": [
         {
           "published": "Fri, 27 Nov 2026 11:00:00 GMT",
@@ -67,50 +107,10 @@
       ]
     },
     {
-      "id": "3fa95b75a8c5",
-      "title": "Stock Market Today, Nov. 27: Chip Stocks Rebound Sharply on Broad AI Enthusiasm - The Motley Fool",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWDZPMVJlb0tjRWFYbWdWbjRHZi03MFR3SGwzWTktelNJTnhzYy1TNXdLd0VMcE5qbWpwSE53MV9Hb2NMcHVEOVJnVlRpZVpwYWhCSm1sX2VCZjdTTm5RZVV3MmFhXy10NUIwMUVVa1lFOHpGV1JOekEwQlhXQThRXzU5X2F4cGt4UXUwLWgtaGpKZThFazNhQ0kwLTREMnFaU2JjWUsxYTZOTX",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWDZPMVJlb0tjRWFYbWdWbjRHZi03MFR3SGwzWTktelNJTnhzYy1TNXdLd0VMcE5qbWpwSE53MV9Hb2NMcHVEOVJnVlRpZVpwYWhCSm1sX2VCZjdTTm5RZVV3MmFhXy10NUIwMUVVa1lFOHpGV1JOekEwQlhXQThRXzU5X2F4cGt4UXUwLWgtaGpKZThFazNhQ0kwLTREMnFaU2JjWUsxYTZOTXQ0RHN3MjRacDVZUFF6WE8zMFRzN1N1QmR3QjkzMWNFenBSZlhGZndR?oc=5",
-      "score": 79.2,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "finance",
-      "region": "US",
-      "first_seen": "2026-11-28T07:36:02+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 27 Nov 2026 21:49:43 GMT",
-          "source": "The Motley Fool"
-        }
-      ]
-    },
-    {
-      "id": "83531584023a",
-      "title": "His $1.4 Million Portfolio Is 70% Tech After a Decade of Gains, and at 66 He Won't Let His Adviser Sell a Share. Waiting Until 70 Gives Him a $3,968 Monthly Social Security Benefit a Stock-Market Crash Cannot Cut - 24/7 Wall St.",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9wJBVV95cUxPTW9Iei13dTlxRmdyaF9IbXFWQUozYkNPenpqTWZZSDZHaUtQNGNjNm5taWFpOE1kRHlCc0RPOHN6ODhRanROSnRNdHFfc2M5LVlvY3dXOUlyZTAxdk9nby03eXVRSVNUQXIwdGd0UWxjeW9WcldLbmRKMld6SHVPZ0VZS2xBS0tlbUN2ODhIWkVUUnlPSGNieGhSZ25hRUJNc3dySFI0MENrUE",
-      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPTW9Iei13dTlxRmdyaF9IbXFWQUozYkNPenpqTWZZSDZHaUtQNGNjNm5taWFpOE1kRHlCc0RPOHN6ODhRanROSnRNdHFfc2M5LVlvY3dXOUlyZTAxdk9nby03eXVRSVNUQXIwdGd0UWxjeW9WcldLbmRKMld6SHVPZ0VZS2xBS0tlbUN2ODhIWkVUUnlPSGNieGhSZ25hRUJNc3dySFI0MENrUERqSllhWTg0bTlJUE9GRTdvcC1zTnl6bjEyRkZBNWx1bVFVbk93Q0h4NUo1ZHhlSWF0Q3FHc0dLaFdFSVVPTUlnYklKQzNzMERTYlYxZC12bnp1REZ6dFpjRGhBVDNhYzQyeWRyOUlzekNjLTdXLVN5Y3ZKZ25rYTVUZlJyN1dpUDJ4M1ZxeEUtYlM4VTdZcEh5VmhjdXFXRUxlWVZmZ1lvOUZDemFwdGF5SzNPc1RIdG92WTRGNUxQU3gzNzJxZnlCblFXNS15TlIxSms?oc=5",
-      "score": 75.6,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "finance",
-      "region": "US",
-      "first_seen": "2026-11-28T07:36:02+00:00",
-      "raw_samples": [
-        {
-          "published": "Sat, 28 Nov 2026 00:03:00 GMT",
-          "source": "24/7 Wall St."
-        }
-      ]
-    },
-    {
-      "id": "f8b9dfa8b774",
-      "title": "Dow Adds 592 Points on Black Friday as AI Fear Fades: Stock Market Today - Kiplinger",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNLWg2MHdsVVJ2T2NLQ1N0UjdUemdWTHB3X0ZuNzI3dVBseXltYlk1dkExX2pjMnRBT2FuT3c0b3I2QUUzWFNJMWpleU1WT2dtLXJ2T19kRzJQQjEtYnVrQkdkY0F5cUFOdjZtbm9NbFYwVXIzTktMOGdYcG1aNzVqT1g4dHBFZFdwdFFjNl82MzhZQjJUWUxoSU13ekpoR2hxWkluVGN6LUZlVW",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLWg2MHdsVVJ2T2NLQ1N0UjdUemdWTHB3X0ZuNzI3dVBseXltYlk1dkExX2pjMnRBT2FuT3c0b3I2QUUzWFNJMWpleU1WT2dtLXJ2T19kRzJQQjEtYnVrQkdkY0F5cUFOdjZtbm9NbFYwVXIzTktMOGdYcG1aNzVqT1g4dHBFZFdwdFFjNl82MzhZQjJUWUxoSU13ekpoR2hxWkluVGN6LUZlVWhRSE5rbk53QnQ?oc=5",
+      "id": "906106938116",
+      "title": "The Stock Market Just Dropped Into a Correction. History Is Crystal Clear About What Happens Next. - The Motley Fool",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPeVBmVUJ1Wnk2Sk9lbXd1TlNjaXBBX2ExY2tPTzBMR2N2UUhGZC1wT0ZsMTZON3VOMFhHY01icHc4STg4TC16Ym5USnVPVmhiSUVFWEliYXVMYmxLSGpRbHJtWGlNaWQzYmlIYXNic0NLV0tLTlB5WjJhRmt1YUJIMGE0cmZPTmctNWhaWjF0NERFenJvV2xJ?oc=5\" target=\"_blank\">The",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeVBmVUJ1Wnk2Sk9lbXd1TlNjaXBBX2ExY2tPTzBMR2N2UUhGZC1wT0ZsMTZON3VOMFhHY01icHc4STg4TC16Ym5USnVPVmhiSUVFWEliYXVMYmxLSGpRbHJtWGlNaWQzYmlIYXNic0NLV0tLTlB5WjJhRmt1YUJIMGE0cmZPTmctNWhaWjF0NERFenJvV2xJ?oc=5",
       "score": 72.0,
       "sources": [
         "google_news"
@@ -118,19 +118,19 @@
       "source_count": 1,
       "niche": "finance",
       "region": "US",
-      "first_seen": "2026-11-28T07:36:02+00:00",
+      "first_seen": "2026-11-28T19:55:35+00:00",
       "raw_samples": [
         {
-          "published": "Fri, 27 Nov 2026 18:11:31 GMT",
-          "source": "Kiplinger"
+          "published": "Sat, 28 Nov 2026 11:12:02 GMT",
+          "source": "The Motley Fool"
         }
       ]
     },
     {
-      "id": "b3b5df6d9372",
-      "title": "Wall Street ends higher as battered AI stocks gain in volatile week - Yahoo Finance",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNUWJJc3ROZk0wcEN4cGlsTjNfUmVCcmh6bnZrNXkzVjAwdVMwOC1ZQUM2bUVUMHBSbGVSdEFqNTFIUC1XM3lfYTdaUFNUNWhUdlhVVjNCMEJmaG1LaEEwRDF2TndBbk9fTkRucTJPYkhza0hEMk5tWmV1MHI4YUZ2Z3lIOW01dFJ2SGJHSFJSSUR1ZU9wMThUbDlhNXA?oc=5\" target=\"_bla",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUWJJc3ROZk0wcEN4cGlsTjNfUmVCcmh6bnZrNXkzVjAwdVMwOC1ZQUM2bUVUMHBSbGVSdEFqNTFIUC1XM3lfYTdaUFNUNWhUdlhVVjNCMEJmaG1LaEEwRDF2TndBbk9fTkRucTJPYkhza0hEMk5tWmV1MHI4YUZ2Z3lIOW01dFJ2SGJHSFJSSUR1ZU9wMThUbDlhNXA?oc=5",
+      "id": "00dfb355080d",
+      "title": "Is the stock market open on Thanksgiving and Black Friday? - Yahoo Finance",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQUGxNaFVNcUlTOUdBMC05cnlFNk0xclZhd1JTZV9rRENvTFpkZDF4WnVLb1FWdmNmMDhOT0dpSDYzc3ljNFNYUTZSdm4ybnMxNlRzZkpCbkxrWG5NeHU3bGhRaUJlQkR3Uktjd2U3MDBDUWd2RGthRVhpVExtQmxCM2NocEdVZWpZM3liSzZXeFNHaWFHckRQajZRM1o3a29NbERKMHJESGRIbk",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUGxNaFVNcUlTOUdBMC05cnlFNk0xclZhd1JTZV9rRENvTFpkZDF4WnVLb1FWdmNmMDhOT0dpSDYzc3ljNFNYUTZSdm4ybnMxNlRzZkpCbkxrWG5NeHU3bGhRaUJlQkR3Uktjd2U3MDBDUWd2RGthRVhpVExtQmxCM2NocEdVZWpZM3liSzZXeFNHaWFHckRQajZRM1o3a29NbERKMHJESGRIbk41SWxfSGV1cjlKSGZyLVB1RzhHOUtUS0RTc2RjSTRQNVFkUQ?oc=5",
       "score": 68.4,
       "sources": [
         "google_news"
@@ -138,19 +138,19 @@
       "source_count": 1,
       "niche": "finance",
       "region": "US",
-      "first_seen": "2026-11-28T07:36:02+00:00",
+      "first_seen": "2026-11-28T19:55:35+00:00",
       "raw_samples": [
         {
-          "published": "Fri, 27 Nov 2026 18:37:33 GMT",
+          "published": "Wed, 25 Nov 2026 21:10:41 GMT",
           "source": "Yahoo Finance"
         }
       ]
     },
     {
-      "id": "433574d96211",
-      "title": "Morgan Stanley (MS) Laps the Stock Market: Here's Why - Yahoo Finance",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQODRqMFZXUXBBQ3U3Sk9Va05yNllXSEFYejNzMHVSdm1keE9jekFkRWQ3ZTk4Z21xM1ZVOWVuMmRkVW1FeGtVRVpfcFpxb01GcEJMcnFxUEFCRkdXUkF0TmlxNy1HYTNmenFHQ094R0U3ZGVHOFl2ZTMzY29OVEFzVWNYNGdia2FfQzQ0Y0YwbVRBNE5vSUgzNg?oc=5\" target=\"_blank\">M",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQODRqMFZXUXBBQ3U3Sk9Va05yNllXSEFYejNzMHVSdm1keE9jekFkRWQ3ZTk4Z21xM1ZVOWVuMmRkVW1FeGtVRVpfcFpxb01GcEJMcnFxUEFCRkdXUkF0TmlxNy1HYTNmenFHQ094R0U3ZGVHOFl2ZTMzY29OVEFzVWNYNGdia2FfQzQ0Y0YwbVRBNE5vSUgzNg?oc=5",
+      "id": "ad4fef71c95a",
+      "title": "Trump Can’t Rescue the Stock Market. Here’s What Can. - WSJ",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNUkpRejhPeEh2RnhWZndBWFpzM0pBNVBpaVVpOVBMaGVPSW9oVlgzU3hNVVBqTnZWejQ3QlpYX3BheFh2M3RwanhvdmZESll0UDI4eHRYUEJIUUtYSDB3ZmxNdDNQSVJsZWgybW1VT0RSSWpUb1drY2ozY2E5VDh0OUxxME5oenctV0lpWE1xYk9kY21Zal9jVA?oc=5\" target=\"_blank\">T",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUkpRejhPeEh2RnhWZndBWFpzM0pBNVBpaVVpOVBMaGVPSW9oVlgzU3hNVVBqTnZWejQ3QlpYX3BheFh2M3RwanhvdmZESll0UDI4eHRYUEJIUUtYSDB3ZmxNdDNQSVJsZWgybW1VT0RSSWpUb1drY2ozY2E5VDh0OUxxME5oenctV0lpWE1xYk9kY21Zal9jVA?oc=5",
       "score": 64.8,
       "sources": [
         "google_news"
@@ -158,7 +158,182 @@
       "source_count": 1,
       "niche": "finance",
       "region": "US",
-      "first_seen": "2026-11-28T07:36:02+00:00",
+      "first_seen": "2026-11-28T19:55:35+00:00",
+      "raw_samples": [
+        {
+          "published": "Fri, 27 Nov 2026 10:30:00 GMT",
+          "source": "WSJ"
+        }
+      ]
+    },
+    {
+      "id": "04fed4c68084",
+      "title": "Is This A Slumlord? 🤔",
+      "summary": "Add me on Instagram: GPStephan\n\nFOLLOW MY INVESTMENTS / STOCKS HERE: https://getblossom.onelink.me/SOfu/grahamstephan \n\nPROMOTIONAL OFFER: Get a TRANSFER BONUS when you sign up and make a deposit using my paid affiliate link for WeBull: https://www.webull.com/k/GrahamStephan\n\nSTA",
+      "url": "https://www.youtube.com/shorts/2AhXq3Lafpw",
+      "score": 61.599999999999994,
+      "sources": [
+        "youtube"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "global",
+      "first_seen": "2026-11-28T19:57:54+00:00",
+      "raw_samples": [
+        {
+          "channel_id": "UCV6KDgJskWaEckne5aPA0aQ",
+          "channel_title": "Graham Stephan",
+          "video_id": "2AhXq3Lafpw",
+          "published": "2026-11-28T19:00:31+00:00"
+        }
+      ],
+      "is_global": true
+    },
+    {
+      "id": "34c08136194b",
+      "title": "What's Going On With Markets?",
+      "summary": "00:00 – Introduction\n01:57 – Jensen Huang/Nvidia\n07:57 – Midterm Elections\n09:20 – Macro Concerns\n11:25 – AI Anxieties\n13:28 – Considerations\n\nVideo on S&amp;P valuations: https://youtu.be/0ZCVKL_PDsg?si=Z6_Hbx5ViF-OBdAz\n\nWith the market briefly entering correction territory, man",
+      "url": "https://www.youtube.com/watch?v=bR2sb-QinFg",
+      "score": 61.599999999999994,
+      "sources": [
+        "youtube"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "global",
+      "first_seen": "2026-11-28T19:57:55+00:00",
+      "raw_samples": [
+        {
+          "channel_id": "UCFCEuCsyWP0YkP3CZ3Mr01Q",
+          "channel_title": "The Plain Bagel",
+          "video_id": "bR2sb-QinFg",
+          "published": "2026-11-27T17:00:20+00:00"
+        }
+      ],
+      "is_global": true
+    },
+    {
+      "id": "110c59123fd5",
+      "title": "If a Bear Market Is Coming, This Is Warren Buffett's Time-Tested Strategy - The Motley Fool",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOSFFXZnN5ekhhd3NHT3JjVkk1aUpCMzJtQXFxTF83eFpwbkxxcko1c3pyOURsZnJ1dWZqWnY2WjdRNEZqNWN2Y3NCZWNnSVhlcnE4MF8ydUtYNDFHNmVyNVZUZFNwS3VRRHF1emlmU25tWG1NdHQ2Y2dYcFc1blRYNXdKVHNtS0NyODZjcERwMnZfZVlrR0YtN05CQzNlaGgxUkRaR09nbWNRV2",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSFFXZnN5ekhhd3NHT3JjVkk1aUpCMzJtQXFxTF83eFpwbkxxcko1c3pyOURsZnJ1dWZqWnY2WjdRNEZqNWN2Y3NCZWNnSVhlcnE4MF8ydUtYNDFHNmVyNVZUZFNwS3VRRHF1emlmU25tWG1NdHQ2Y2dYcFc1blRYNXdKVHNtS0NyODZjcERwMnZfZVlrR0YtN05CQzNlaGgxUkRaR09nbWNRV2N6bW5VTjNHZG4?oc=5",
+      "score": 61.2,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "US",
+      "first_seen": "2026-11-28T19:55:35+00:00",
+      "raw_samples": [
+        {
+          "published": "Sat, 28 Nov 2026 19:36:01 GMT",
+          "source": "The Motley Fool"
+        }
+      ]
+    },
+    {
+      "id": "ee62aafee2f0",
+      "title": "Squatter Hunter Gets His Revenge",
+      "summary": "Add me on Instagram: GPStephan\n\nFOLLOW MY INVESTMENTS / STOCKS HERE: https://getblossom.onelink.me/SOfu/grahamstephan \n\nPROMOTIONAL OFFER: Get a TRANSFER BONUS when you sign up and make a deposit using my paid affiliate link for WeBull: https://www.webull.com/k/GrahamStephan\n\nSTA",
+      "url": "https://www.youtube.com/shorts/PAWmsOTU_DI",
+      "score": 59.29,
+      "sources": [
+        "youtube"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "global",
+      "first_seen": "2026-11-28T19:57:54+00:00",
+      "raw_samples": [
+        {
+          "channel_id": "UCV6KDgJskWaEckne5aPA0aQ",
+          "channel_title": "Graham Stephan",
+          "video_id": "PAWmsOTU_DI",
+          "published": "2026-11-27T20:00:27+00:00"
+        }
+      ],
+      "is_global": true
+    },
+    {
+      "id": "3a74b84ddfe9",
+      "title": "If A Stock Market Crash Is Coming, Warren Buffett Says This Is the Smartest Move You Can Make - The Motley Fool",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ21zb0huamNmTmVhNjhJaHlxVmhJeDFyamhWTWF4MV9yS0E5bGlPT3NjMlRlZkliN0xCYTNiX2VTblNGMGYxNTBKc1JUWk1qNkFUS1Zjbk0xRWItVlBSdUdxeHFyUHBjZDN0TXRRRmxTenppQnliaWxXTmRhaXFlem9vclVqWmZ0V21CVkZQa1JSRDNKX3oxMg?oc=5\" target=\"_blank\">I",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ21zb0huamNmTmVhNjhJaHlxVmhJeDFyamhWTWF4MV9yS0E5bGlPT3NjMlRlZkliN0xCYTNiX2VTblNGMGYxNTBKc1JUWk1qNkFUS1Zjbk0xRWItVlBSdUdxeHFyUHBjZDN0TXRRRmxTenppQnliaWxXTmRhaXFlem9vclVqWmZ0V21CVkZQa1JSRDNKX3oxMg?oc=5",
+      "score": 57.6,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "US",
+      "first_seen": "2026-11-28T19:55:35+00:00",
+      "raw_samples": [
+        {
+          "published": "Sat, 28 Nov 2026 08:00:00 GMT",
+          "source": "The Motley Fool"
+        }
+      ]
+    },
+    {
+      "id": "f828587bea5a",
+      "title": "Should The HOA Ban Him? 💀",
+      "summary": "Add me on Instagram: GPStephan\n\nFOLLOW MY INVESTMENTS / STOCKS HERE: https://getblossom.onelink.me/SOfu/grahamstephan \n\nPROMOTIONAL OFFER: Get a TRANSFER BONUS when you sign up and make a deposit using my paid affiliate link for WeBull: https://www.webull.com/k/GrahamStephan\n\nSTA",
+      "url": "https://www.youtube.com/shorts/kRQBB4a1arY",
+      "score": 56.98,
+      "sources": [
+        "youtube"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "global",
+      "first_seen": "2026-11-28T19:57:54+00:00",
+      "raw_samples": [
+        {
+          "channel_id": "UCV6KDgJskWaEckne5aPA0aQ",
+          "channel_title": "Graham Stephan",
+          "video_id": "kRQBB4a1arY",
+          "published": "2026-11-25T20:00:15+00:00"
+        }
+      ],
+      "is_global": true
+    },
+    {
+      "id": "29a59aa4f4a5",
+      "title": "The BEST Negotiation Secret 🤫",
+      "summary": "Add me on Instagram: GPStephan\n\nFOLLOW MY INVESTMENTS / STOCKS HERE: https://getblossom.onelink.me/SOfu/grahamstephan \n\nPROMOTIONAL OFFER: Get a TRANSFER BONUS when you sign up and make a deposit using my paid affiliate link for WeBull: https://www.webull.com/k/GrahamStephan\n\nSTA",
+      "url": "https://www.youtube.com/shorts/ALaoQzAExqg",
+      "score": 54.669999999999995,
+      "sources": [
+        "youtube"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "global",
+      "first_seen": "2026-11-28T19:57:54+00:00",
+      "raw_samples": [
+        {
+          "channel_id": "UCV6KDgJskWaEckne5aPA0aQ",
+          "channel_title": "Graham Stephan",
+          "video_id": "ALaoQzAExqg",
+          "published": "2026-11-24T22:30:22+00:00"
+        }
+      ],
+      "is_global": true
+    },
+    {
+      "id": "433574d96211",
+      "title": "Morgan Stanley (MS) Laps the Stock Market: Here's Why - Yahoo Finance",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQODRqMFZXUXBBQ3U3Sk9Va05yNllXSEFYejNzMHVSdm1keE9jekFkRWQ3ZTk4Z21xM1ZVOWVuMmRkVW1FeGtVRVpfcFpxb01GcEJMcnFxUEFCRkdXUkF0TmlxNy1HYTNmenFHQ094R0U3ZGVHOFl2ZTMzY29OVEFzVWNYNGdia2FfQzQ0Y0YwbVRBNE5vSUgzNg?oc=5\" target=\"_blank\">M",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQODRqMFZXUXBBQ3U3Sk9Va05yNllXSEFYejNzMHVSdm1keE9jekFkRWQ3ZTk4Z21xM1ZVOWVuMmRkVW1FeGtVRVpfcFpxb01GcEJMcnFxUEFCRkdXUkF0TmlxNy1HYTNmenFHQ094R0U3ZGVHOFl2ZTMzY29OVEFzVWNYNGdia2FfQzQ0Y0YwbVRBNE5vSUgzNg?oc=5",
+      "score": 54.0,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "US",
+      "first_seen": "2026-11-28T19:55:35+00:00",
       "raw_samples": [
         {
           "published": "Fri, 27 Nov 2026 21:50:01 GMT",
@@ -167,18 +342,150 @@
       ]
     },
     {
-      "id": "6040ef1cdf3b",
-      "title": "Wells Fargo (WFC) Beats Stock Market Upswing: What Investors Need to Know - Yahoo Finance",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQRXkxOGxrUFFBYVBpUnVOdV81UXBCdmxtUXd2ZnJkdnh4bjFzcWt4YU1od3R3WXlTclREQjdYN2RxUGxRT0ZKN1ROVmhxV092bGk0ZlBpMWp4SjlwWkpqeVFQOWw4aGtCb1JObEVKR3FLcmF6bFkya2tJbDVNWl9zcVFMV3JidWRhNXNHOFhUOVh3TE5hdk00?oc=5\" target=\"_blank\">Wel",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRXkxOGxrUFFBYVBpUnVOdV81UXBCdmxtUXd2ZnJkdnh4bjFzcWt4YU1od3R3WXlTclREQjdYN2RxUGxRT0ZKN1ROVmhxV092bGk0ZlBpMWp4SjlwWkpqeVFQOWw4aGtCb1JObEVKR3FLcmF6bFkya2tJbDVNWl9zcVFMV3JidWRhNXNHOFhUOVh3TE5hdk00?oc=5",
-      "score": 52.2,
+      "id": "25f6467859af",
+      "title": "Here’s Exactly How The AI Bubble Will Burst",
+      "summary": "Take your personal data back with Incogni! Use code GRAHAM at the link below and get 60% off an annual plan: https://incogni.com/graham | Let's talk about the stock market and what the data says is most likely going to happen next - Enjoy! Add me on Instagram: GPStephan\n\nFOLLOW M",
+      "url": "https://www.youtube.com/watch?v=Slb7fu42dkc",
+      "score": 52.35999999999999,
+      "sources": [
+        "youtube"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "global",
+      "first_seen": "2026-11-28T19:57:54+00:00",
+      "raw_samples": [
+        {
+          "channel_id": "UCV6KDgJskWaEckne5aPA0aQ",
+          "channel_title": "Graham Stephan",
+          "video_id": "Slb7fu42dkc",
+          "published": "2026-11-23T19:01:44+00:00"
+        }
+      ],
+      "is_global": true
+    },
+    {
+      "id": "f1ef120f9f2f",
+      "title": "After an S&P 500 Correction, Your Money Could Double in 4 Years. Stock Market History Shows Reasons for Hope. - The Motley Fool",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYTNvY3lxcEdEaTZjWkx6ZkZlYW5hVVp3V29fU0hZSEdGaXRFYUpMTUd5SkNHemt2OWllOFBTTDY5SkVPUy1Kcl9xOWpQQTJMR0VhWGhua2ZERmxLek1YSTJhNlJGalZPYWVMN2xLSUVXSEY3bzVyZC1kcUxORlM3eTU0WjFqQ09sbV91Z2hmbzg2bWxaZkpYaE9PX0VFR1h5cmRhTTAyT0pfZE",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYTNvY3lxcEdEaTZjWkx6ZkZlYW5hVVp3V29fU0hZSEdGaXRFYUpMTUd5SkNHemt2OWllOFBTTDY5SkVPUy1Kcl9xOWpQQTJMR0VhWGhua2ZERmxLek1YSTJhNlJGalZPYWVMN2xLSUVXSEY3bzVyZC1kcUxORlM3eTU0WjFqQ09sbV91Z2hmbzg2bWxaZkpYaE9PX0VFR1h5cmRhTTAyT0pfZEswejI4SUVTUTFMYl9KdmZpcDBjTjFMdmxmV2dKbllvcUNnSHFrcHZreWNQV0syMW5ZYlZuMXFXbzF6M2Q1?oc=5",
+      "score": 50.4,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "finance",
       "region": "US",
-      "first_seen": "2026-11-28T07:36:02+00:00",
+      "first_seen": "2026-11-28T19:55:35+00:00",
+      "raw_samples": [
+        {
+          "published": "Sat, 28 Nov 2026 07:28:02 GMT",
+          "source": "The Motley Fool"
+        }
+      ]
+    },
+    {
+      "id": "187eb225bdef",
+      "title": "Day In The Life Of A Gambler...",
+      "summary": "Add me on Instagram: GPStephan\n\nFOLLOW MY INVESTMENTS / STOCKS HERE: https://getblossom.onelink.me/SOfu/grahamstephan \n\nPROMOTIONAL OFFER: Get a TRANSFER BONUS when you sign up and make a deposit using my paid affiliate link for WeBull: https://www.webull.com/k/GrahamStephan\n\nSTA",
+      "url": "https://www.youtube.com/shorts/iBMT-YckIEk",
+      "score": 50.05,
+      "sources": [
+        "youtube"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "global",
+      "first_seen": "2026-11-28T19:57:54+00:00",
+      "raw_samples": [
+        {
+          "channel_id": "UCV6KDgJskWaEckne5aPA0aQ",
+          "channel_title": "Graham Stephan",
+          "video_id": "iBMT-YckIEk",
+          "published": "2026-11-22T22:00:13+00:00"
+        }
+      ],
+      "is_global": true
+    },
+    {
+      "id": "72f7a58b8857",
+      "title": "Inflation Can’t Be THIS Bad…",
+      "summary": "Add me on Instagram: GPStephan\n\nFOLLOW MY INVESTMENTS / STOCKS HERE: https://getblossom.onelink.me/SOfu/grahamstephan \n\nPROMOTIONAL OFFER: Get a TRANSFER BONUS when you sign up and make a deposit using my paid affiliate link for WeBull: https://www.webull.com/k/GrahamStephan\n\nSTA",
+      "url": "https://www.youtube.com/shorts/U2GjDh_Mc5g",
+      "score": 47.74,
+      "sources": [
+        "youtube"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "global",
+      "first_seen": "2026-11-28T19:57:54+00:00",
+      "raw_samples": [
+        {
+          "channel_id": "UCV6KDgJskWaEckne5aPA0aQ",
+          "channel_title": "Graham Stephan",
+          "video_id": "U2GjDh_Mc5g",
+          "published": "2026-11-21T21:30:09+00:00"
+        }
+      ],
+      "is_global": true
+    },
+    {
+      "id": "589302114a62",
+      "title": "What EVERYONE Needs To Do With Their Money ASAP",
+      "summary": "Go to https://surfshark.com/graham or use code GRAHAM at checkout to get 4 extra months of Surfshark VPN! | Let's talk about investing in 2027 and why I'm changing my portfolio - Enjoy! Add me on Instagram: GPStephan\n\nFOLLOW MY INVESTMENTS / STOCKS HERE: https://getblossom.onelin",
+      "url": "https://www.youtube.com/watch?v=JcBTr-BhL_0",
+      "score": 45.43,
+      "sources": [
+        "youtube"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "global",
+      "first_seen": "2026-11-28T19:57:54+00:00",
+      "raw_samples": [
+        {
+          "channel_id": "UCV6KDgJskWaEckne5aPA0aQ",
+          "channel_title": "Graham Stephan",
+          "video_id": "JcBTr-BhL_0",
+          "published": "2026-11-16T20:00:04+00:00"
+        }
+      ],
+      "is_global": true
+    },
+    {
+      "id": "eb046da6304f",
+      "title": "S&P 500 Market Correction: 3 “Safe” Stocks to Buy Now - The Motley Fool",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPUFU2TWsydjZTZmE0bWtNMzJQaG1vMmdwRkhIams0MmJhbWxzMGVOT01adjk3Z1hsTjdRcUc3dUxBems3c0xIc1E2aGVNbXgtcHFzVmM1ZUhRdE11S3liRXNjMHhEOG9JbUk0LXdFN1FKNW9yN05meFNnalBudXBIZEJOd3d4cEdLVmpPY0dvZlJLdkRhTmhaVW5JZF9SQQ?oc=5\" target=\"_",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUFU2TWsydjZTZmE0bWtNMzJQaG1vMmdwRkhIams0MmJhbWxzMGVOT01adjk3Z1hsTjdRcUc3dUxBems3c0xIc1E2aGVNbXgtcHFzVmM1ZUhRdE11S3liRXNjMHhEOG9JbUk0LXdFN1FKNW9yN05meFNnalBudXBIZEJOd3d4cEdLVmpPY0dvZlJLdkRhTmhaVW5JZF9SQQ?oc=5",
+      "score": 43.2,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "US",
+      "first_seen": "2026-11-28T19:55:35+00:00",
+      "raw_samples": [
+        {
+          "published": "Sat, 28 Nov 2026 10:02:02 GMT",
+          "source": "The Motley Fool"
+        }
+      ]
+    },
+    {
+      "id": "6040ef1cdf3b",
+      "title": "Wells Fargo (WFC) Beats Stock Market Upswing: What Investors Need to Know - Yahoo Finance",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQRXkxOGxrUFFBYVBpUnVOdV81UXBCdmxtUXd2ZnJkdnh4bjFzcWt4YU1od3R3WXlTclREQjdYN2RxUGxRT0ZKN1ROVmhxV092bGk0ZlBpMWp4SjlwWkpqeVFQOWw4aGtCb1JObEVKR3FLcmF6bFkya2tJbDVNWl9zcVFMV3JidWRhNXNHOFhUOVh3TE5hdk00?oc=5\" target=\"_blank\">Wel",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRXkxOGxrUFFBYVBpUnVOdV81UXBCdmxtUXd2ZnJkdnh4bjFzcWt4YU1od3R3WXlTclREQjdYN2RxUGxRT0ZKN1ROVmhxV092bGk0ZlBpMWp4SjlwWkpqeVFQOWw4aGtCb1JObEVKR3FLcmF6bFkya2tJbDVNWl9zcVFMV3JidWRhNXNHOFhUOVh3TE5hdk00?oc=5",
+      "score": 39.6,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "US",
+      "first_seen": "2026-11-28T19:55:35+00:00",
       "raw_samples": [
         {
           "published": "Fri, 27 Nov 2026 21:45:03 GMT",
@@ -191,30 +498,10 @@
       ]
     },
     {
-      "id": "00dfb355080d",
-      "title": "Is the stock market open on Thanksgiving and Black Friday? - Yahoo Finance",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQUGxNaFVNcUlTOUdBMC05cnlFNk0xclZhd1JTZV9rRENvTFpkZDF4WnVLb1FWdmNmMDhOT0dpSDYzc3ljNFNYUTZSdm4ybnMxNlRzZkpCbkxrWG5NeHU3bGhRaUJlQkR3Uktjd2U3MDBDUWd2RGthRVhpVExtQmxCM2NocEdVZWpZM3liSzZXeFNHaWFHckRQajZRM1o3a29NbERKMHJESGRIbk",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUGxNaFVNcUlTOUdBMC05cnlFNk0xclZhd1JTZV9rRENvTFpkZDF4WnVLb1FWdmNmMDhOT0dpSDYzc3ljNFNYUTZSdm4ybnMxNlRzZkpCbkxrWG5NeHU3bGhRaUJlQkR3Uktjd2U3MDBDUWd2RGthRVhpVExtQmxCM2NocEdVZWpZM3liSzZXeFNHaWFHckRQajZRM1o3a29NbERKMHJESGRIbk41SWxfSGV1cjlKSGZyLVB1RzhHOUtUS0RTc2RjSTRQNVFkUQ?oc=5",
-      "score": 50.4,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "finance",
-      "region": "US",
-      "first_seen": "2026-11-28T07:36:02+00:00",
-      "raw_samples": [
-        {
-          "published": "Wed, 25 Nov 2026 21:10:41 GMT",
-          "source": "Yahoo Finance"
-        }
-      ]
-    },
-    {
-      "id": "f76c82348774",
-      "title": "Flowserve Corp. stock rises Friday, still underperforms market - MarketWatch",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbUpmcEtsaDJDTWxqNm9pTm9yckRfMnduUWx0SHMwcHBYOW1lbzhaUmZZVGlqSFM5Rm9lWWF3S2IzQUxhRHJFNHhhd3ZvckpwMkJWNWNXcEpzVjc1WDRLNlZua0c0ajFBbEJ4bHAxOVJGdUl4NTNRcVZyUlFBOVF2eVotNXJMNmN1RFpacTFITlo2VE5ZM1g5dGpCaGNnRzJxa05peGNXekpZRE",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbUpmcEtsaDJDTWxqNm9pTm9yckRfMnduUWx0SHMwcHBYOW1lbzhaUmZZVGlqSFM5Rm9lWWF3S2IzQUxhRHJFNHhhd3ZvckpwMkJWNWNXcEpzVjc1WDRLNlZua0c0ajFBbEJ4bHAxOVJGdUl4NTNRcVZyUlFBOVF2eVotNXJMNmN1RFpacTFITlo2VE5ZM1g5dGpCaGNnRzJxa05peGNXekpZREZ0dXpzdkt5RWNOQzRXQW1WcjBXOFcyUklzQUJQYXFsd05aVENkbE03Mw?oc=5",
+      "id": "2b9e6af1d9b8",
+      "title": "Michael Burry Makes Surprising Pivot on Stock Market - Yahoo Finance",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQbDhfM3BJZUtXelZlQXVyZUo0QmNTUXZjMkxxWkJ2cm5SZVk2R09fUnpndFVZVG4xUU1NRjg4dTRyUm42azJsRENXNjdTcjhldktKanlVQm02aEx1RGNxZHRYVV8xX3RLQkVCUF93SWxmZUhCYmJiNUNiZGVocEdhNWNSUjNlazZmOHI4QlU3YldhYmM4T3FxWlVoSzR4U2ZCYUlF?oc=5\" tar",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbDhfM3BJZUtXelZlQXVyZUo0QmNTUXZjMkxxWkJ2cm5SZVk2R09fUnpndFVZVG4xUU1NRjg4dTRyUm42azJsRENXNjdTcjhldktKanlVQm02aEx1RGNxZHRYVV8xX3RLQkVCUF93SWxmZUhCYmJiNUNiZGVocEdhNWNSUjNlazZmOHI4QlU3YldhYmM4T3FxWlVoSzR4U2ZCYUlF?oc=5",
       "score": 39.6,
       "sources": [
         "google_news"
@@ -222,83 +509,31 @@
       "source_count": 1,
       "niche": "finance",
       "region": "US",
-      "first_seen": "2026-11-28T07:36:02+00:00",
+      "first_seen": "2026-11-28T19:55:35+00:00",
       "raw_samples": [
         {
-          "published": "Fri, 27 Nov 2026 22:23:00 GMT",
-          "source": "MarketWatch"
-        },
-        {
-          "published": "Fri, 27 Nov 2026 22:04:00 GMT",
-          "source": "MarketWatch"
-        },
-        {
-          "published": "Fri, 27 Nov 2026 21:43:00 GMT",
-          "source": "MarketWatch"
+          "published": "Thu, 26 Nov 2026 14:14:51 GMT",
+          "source": "Yahoo Finance"
         }
       ]
     },
     {
-      "id": "0ca3c405d5f3",
-      "title": "NYSE’s Michael Reinking Dives into Latest Stock Market Choppiness - Yahoo Finance",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMkV4VGYwb0VrdE5pUnVxdnhWTWpudXFPNkxKN1o5amd0Q254QW1hZURadFZ2amFSelJXTmpDTFI3Z3RPamRpaHhyU0t1aGhhWkxKVEJRM0lIQVJiOTlrRElsTGxjMGlRRHQ0V2syclEzV2tucm5fRzBRMnVqcFR0WW5VSFlFcDR3?oc=5\" target=\"_blank\">NYSE’s Michael Reinking",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMkV4VGYwb0VrdE5pUnVxdnhWTWpudXFPNkxKN1o5amd0Q254QW1hZURadFZ2amFSelJXTmpDTFI3Z3RPamRpaHhyU0t1aGhhWkxKVEJRM0lIQVJiOTlrRElsTGxjMGlRRHQ0V2syclEzV2tucm5fRzBRMnVqcFR0WW5VSFlFcDR3?oc=5",
-      "score": 39.6,
+      "id": "19d61a7b49ac",
+      "title": "Tech Stock Sell-Off: Down 13%, Is Amazon a Buy Now? - The Motley Fool",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNc3c0V1FCYnR6dlNScGVEQS14eWZPTHFJQ0t2RGwwTVVBTHZSYW1uM04zbU9EbnFfODl5ZGNEbTU0bnR1N2g1QkJ1Z1djajVIaDcxRk0xX2VBNzJta2t1U0xUTG1NMHZVQXJYU25SN1RFekRGMm0zUkNUNDFINUYxLVc0SWgzMFJ6SktrQUpuZVZwTnVZ?oc=5\" target=\"_blank\">Tech St",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc3c0V1FCYnR6dlNScGVEQS14eWZPTHFJQ0t2RGwwTVVBTHZSYW1uM04zbU9EbnFfODl5ZGNEbTU0bnR1N2g1QkJ1Z1djajVIaDcxRk0xX2VBNzJta2t1U0xUTG1NMHZVQXJYU25SN1RFekRGMm0zUkNUNDFINUYxLVc0SWgzMFJ6SktrQUpuZVZwTnVZ?oc=5",
+      "score": 36.0,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "finance",
       "region": "US",
-      "first_seen": "2026-11-28T07:36:02+00:00",
+      "first_seen": "2026-11-28T19:55:35+00:00",
       "raw_samples": [
         {
-          "published": "Fri, 27 Nov 2026 16:23:16 GMT",
-          "source": "Yahoo Finance"
-        }
-      ]
-    },
-    {
-      "id": "0e22346f12ac",
-      "title": "Stock Market Midday, Nov. 27: Tech Stocks Recover and Amazon Posts Black Friday Gains - Yahoo Finance",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ3JTY0diX3V1djFVdWpWVkM0ekRibzNMZ3RmeXlqanRNaGVMYUpFSi1YUGtDOGhUUGpQTnNTMlV4RTRqT3pQa014dVBHelp5MTNkZloyek5fT1psQkFpbDJPd3dnTWZqTVpUdjFINm9VUXdHY0NRNWpma25zVklIWG03NG1XR29HUU9Nd21VRHdobWlRVWc?oc=5\" target=\"_blank\">Stoc",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ3JTY0diX3V1djFVdWpWVkM0ekRibzNMZ3RmeXlqanRNaGVMYUpFSi1YUGtDOGhUUGpQTnNTMlV4RTRqT3pQa014dVBHelp5MTNkZloyek5fT1psQkFpbDJPd3dnTWZqTVpUdjFINm9VUXdHY0NRNWpma25zVklIWG03NG1XR29HUU9Nd21VRHdobWlRVWc?oc=5",
-      "score": 37.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "finance",
-      "region": "US",
-      "first_seen": "2026-11-28T07:36:02+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 27 Nov 2026 17:31:17 GMT",
-          "source": "Yahoo Finance"
-        },
-        {
-          "published": "Fri, 27 Nov 2026 17:11:17 GMT",
+          "published": "Sat, 28 Nov 2026 16:45:02 GMT",
           "source": "The Motley Fool"
-        }
-      ]
-    },
-    {
-      "id": "f41ba6bac2af",
-      "title": "Viatris Inc. stock rises Friday, outperforms market - MarketWatch",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOWGo0YzRSVGhTdEpFaEdNcThFa1ZwQ2QzcnlEdWczeTRRUUlWcDRHelgwUThfbTBhRjBKYW9Kejd1VmZYQ01Fak44WWprQUUyQ2NIOFA3VEtXbWhXc1N4MUVYMXZ3YTNkVFNNeWZyNGJYbUtuWTNteTFEX0loMFljbEpxZUsxVlJYVHhacHg5ejRNdThrUHNNdGdmWWI2OHFsdmhDQ2pQVHBHYl",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWGo0YzRSVGhTdEpFaEdNcThFa1ZwQ2QzcnlEdWczeTRRUUlWcDRHelgwUThfbTBhRjBKYW9Kejd1VmZYQ01Fak44WWprQUUyQ2NIOFA3VEtXbWhXc1N4MUVYMXZ3YTNkVFNNeWZyNGJYbUtuWTNteTFEX0loMFljbEpxZUsxVlJYVHhacHg5ejRNdThrUHNNdGdmWWI2OHFsdmhDQ2pQVHBHYlRvRlYwTXZYRWMwY2tTalc2UFZFaHZ4X3RwbXc?oc=5",
-      "score": 28.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "finance",
-      "region": "US",
-      "first_seen": "2026-11-28T07:36:02+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 27 Nov 2026 22:04:00 GMT",
-          "source": "MarketWatch"
         }
       ]
     }
