@@ -2,15 +2,15 @@
   "schema_version": 1,
   "niche": "travel",
   "region": "UK",
-  "generated_at": "2026-12-05T07:39:39+00:00",
+  "generated_at": "2026-12-05T20:30:56+00:00",
   "cache_ttl_hours": 6,
   "count": 20,
   "trends": [
     {
-      "id": "96d97375cb3c",
-      "title": "NTS 2025: Active travel - GOV.UK",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNRks2VE9yN3dzMFNhaENkdkpyLVhLU0hrdkFOM1A5cGdYemllWjdvazAzR2N6RUJmQWNqaWhWTTFsaTU1bTZNdzFjNFpHLVY3R1o4NVI1NWV6SUczZGJoWGNJdmNlbUkzb1l3d0RVRnBmZDJZbzRCSmNMckYzT0htSkhYeF9pa3FWODQ5RklwSFZkM0lwM1E?oc=5\" target=\"_blank\">NTS ",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRks2VE9yN3dzMFNhaENkdkpyLVhLU0hrdkFOM1A5cGdYemllWjdvazAzR2N6RUJmQWNqaWhWTTFsaTU1bTZNdzFjNFpHLVY3R1o4NVI1NWV6SUczZGJoWGNJdmNlbUkzb1l3d0RVRnBmZDJZbzRCSmNMckYzT0htSkhYeF9pa3FWODQ5RklwSFZkM0lwM1E?oc=5",
+      "id": "07a6f6d5b24f",
+      "title": "Travel Well for Less: The Budget Backpacker - The Boar",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBhSm9zUkszYWtlc1hMOXo5WVdFNTBGWkttbDlibUFhWGsydElhOWNNLW80dkxWS1ZoS3NiOUNtY2ZQMDZjNkFvcEdnYXZrLXdXTFQxSDQ3SGotdmhRZ1pudHoxVzhUVDRPejI2Z0NBb1R5a25McDBXN3haYw?oc=5\" target=\"_blank\">Travel Well for Less: The Budget Backpack",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhSm9zUkszYWtlc1hMOXo5WVdFNTBGWkttbDlibUFhWGsydElhOWNNLW80dkxWS1ZoS3NiOUNtY2ZQMDZjNkFvcEdnYXZrLXdXTFQxSDQ3SGotdmhRZ1pudHoxVzhUVDRPejI2Z0NBb1R5a25McDBXN3haYw?oc=5",
       "score": 90.0,
       "sources": [
         "google_news"
@@ -18,7 +18,47 @@
       "source_count": 1,
       "niche": "travel",
       "region": "UK",
-      "first_seen": "2026-12-05T07:30:43+00:00",
+      "first_seen": "2026-12-05T20:20:54+00:00",
+      "raw_samples": [
+        {
+          "published": "Sat, 05 Dec 2026 12:00:26 GMT",
+          "source": "The Boar"
+        }
+      ]
+    },
+    {
+      "id": "31d6960e9247",
+      "title": "Why Running a Marathon Has Become a Reason to Travel - National Geographic",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQSHJyMGxnaERtTDh0T1JMYVJPUkxMaDNibXp1UmZma1dTM3NkUXpDc3kxdS04ckhSY3RPcXhNd3RaLWdQTXVvMnNpaHRBZkZNNlpseXdqbkw3ZlRlckJyTnNuYXNzSVJfVkljbjNkZ2U4TnhKbS0wdXBlZ1pfNWZHU3NMT0tNY1h3bXctX01CVTBDZHBhRElrMHVNVmRIN09Qa0xSbw?oc=5\" t",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSHJyMGxnaERtTDh0T1JMYVJPUkxMaDNibXp1UmZma1dTM3NkUXpDc3kxdS04ckhSY3RPcXhNd3RaLWdQTXVvMnNpaHRBZkZNNlpseXdqbkw3ZlRlckJyTnNuYXNzSVJfVkljbjNkZ2U4TnhKbS0wdXBlZ1pfNWZHU3NMT0tNY1h3bXctX01CVTBDZHBhRElrMHVNVmRIN09Qa0xSbw?oc=5",
+      "score": 86.4,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "UK",
+      "first_seen": "2026-12-05T20:20:54+00:00",
+      "raw_samples": [
+        {
+          "published": "Sat, 05 Dec 2026 20:02:19 GMT",
+          "source": "National Geographic"
+        }
+      ]
+    },
+    {
+      "id": "96d97375cb3c",
+      "title": "NTS 2025: Active travel - GOV.UK",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNRks2VE9yN3dzMFNhaENkdkpyLVhLU0hrdkFOM1A5cGdYemllWjdvazAzR2N6RUJmQWNqaWhWTTFsaTU1bTZNdzFjNFpHLVY3R1o4NVI1NWV6SUczZGJoWGNJdmNlbUkzb1l3d0RVRnBmZDJZbzRCSmNMckYzT0htSkhYeF9pa3FWODQ5RklwSFZkM0lwM1E?oc=5\" target=\"_blank\">NTS ",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRks2VE9yN3dzMFNhaENkdkpyLVhLU0hrdkFOM1A5cGdYemllWjdvazAzR2N6RUJmQWNqaWhWTTFsaTU1bTZNdzFjNFpHLVY3R1o4NVI1NWV6SUczZGJoWGNJdmNlbUkzb1l3d0RVRnBmZDJZbzRCSmNMckYzT0htSkhYeF9pa3FWODQ5RklwSFZkM0lwM1E?oc=5",
+      "score": 82.8,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "UK",
+      "first_seen": "2026-12-05T20:20:54+00:00",
       "raw_samples": [
         {
           "published": "Thu, 03 Dec 2026 10:34:42 GMT",
@@ -27,50 +67,10 @@
       ]
     },
     {
-      "id": "2e69da0e5473",
-      "title": "Pinchbeck Road Active Travel Improvements – Week ending 4 December 2026 - Lincolnshire County Council",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSWg2OF9mQmpkN1RLak5SbjVUWS05SFBkc0x6bUxyekFCZkpjTG9jZkQ4SVhZckJCQ0tGZEo5Mk5neWFoX3N1eEQ3WmdyUXpSaTRvcUVvQW56T1Vnd0wtd05wOHk4aE1ITkZ4R2Z5SXVRLWNCVDBJYUFRUjlxM0xqQThrSHk1YVBzaElIMVFEWDR1Y1RmOUZaTTlEdkEzNUJ2TXFRTFZXU01ZOV",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSWg2OF9mQmpkN1RLak5SbjVUWS05SFBkc0x6bUxyekFCZkpjTG9jZkQ4SVhZckJCQ0tGZEo5Mk5neWFoX3N1eEQ3WmdyUXpSaTRvcUVvQW56T1Vnd0wtd05wOHk4aE1ITkZ4R2Z5SXVRLWNCVDBJYUFRUjlxM0xqQThrSHk1YVBzaElIMVFEWDR1Y1RmOUZaTTlEdkEzNUJ2TXFRTFZXU01ZOVVUeVBVRmxkUEw1ejZWVVZN?oc=5",
-      "score": 86.4,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "UK",
-      "first_seen": "2026-12-05T07:30:43+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 04 Dec 2026 15:43:32 GMT",
-          "source": "Lincolnshire County Council"
-        }
-      ]
-    },
-    {
-      "id": "e448f9327537",
-      "title": "“I’m a travel expert – here are the 7 destinations to know for 2027” - Stylist",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOckhONnJFbVZELWJpcDlzTl9XOW9PNk9JTFNYVThIRE9sNE1HMEVMeWlHenpHMWFRY0Q0R2dUZlZ6cExLZzlKeVQwbE9aYlhFMzEyQUtWQWlOZURJRmxaelFrN3pmaU9ONGZwWXNzSmJ3N1hlSXlrZmQyUldYbkNhckQwMA?oc=5\" target=\"_blank\">“I’m a travel expert – here a",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOckhONnJFbVZELWJpcDlzTl9XOW9PNk9JTFNYVThIRE9sNE1HMEVMeWlHenpHMWFRY0Q0R2dUZlZ6cExLZzlKeVQwbE9aYlhFMzEyQUtWQWlOZURJRmxaelFrN3pmaU9ONGZwWXNzSmJ3N1hlSXlrZmQyUldYbkNhckQwMA?oc=5",
-      "score": 82.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "UK",
-      "first_seen": "2026-12-05T07:30:43+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 04 Dec 2026 16:25:28 GMT",
-          "source": "Stylist"
-        }
-      ]
-    },
-    {
-      "id": "cca38646e069",
-      "title": "Travel and safety warning comes ahead of Liverpool Sunday events - BBC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE91amRsVFllcWdLYVlwc1A3ZHNPZERoRnY3WGxwSGFfd2p2TnZCOU1zcmhXekd6elB2WmI5bGlHWjRGTHJfc0NYUEtneEpueUk1ckpXYW1ERW5TRGVNcmc?oc=5\" target=\"_blank\">Travel and safety warning comes ahead of Liverpool Sunday events</a>&nbsp;&nbsp;",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91amRsVFllcWdLYVlwc1A3ZHNPZERoRnY3WGxwSGFfd2p2TnZCOU1zcmhXekd6elB2WmI5bGlHWjRGTHJfc0NYUEtneEpueUk1ckpXYW1ERW5TRGVNcmc?oc=5",
+      "id": "64776dd20fd5",
+      "title": "This is the only travel trend for next year you need to know about - The Times",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOREp6UkhCZUR5VGlEZ2xuYzd2RXZwWDRQOUZPeF9INEV0TG0zSElfZTkwSmJWLW5Nc05FTmktbkdpSEhfTG1nVGFrTE1JbmxrVTdkTFVtWVk2UXlRMzExcHJSNmlDTmxLcE9Za2FQR3BIRHE0djN2VDNlWDRRdXVuSlJ5QUJ3czZlTkw3YWxVTFZBOXFHRExKV1hBVlFHRm8?oc=5\" target=\"",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOREp6UkhCZUR5VGlEZ2xuYzd2RXZwWDRQOUZPeF9INEV0TG0zSElfZTkwSmJWLW5Nc05FTmktbkdpSEhfTG1nVGFrTE1JbmxrVTdkTFVtWVk2UXlRMzExcHJSNmlDTmxLcE9Za2FQR3BIRHE0djN2VDNlWDRRdXVuSlJ5QUJ3czZlTkw3YWxVTFZBOXFHRExKV1hBVlFHRm8?oc=5",
       "score": 79.2,
       "sources": [
         "google_news"
@@ -78,19 +78,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "UK",
-      "first_seen": "2026-12-05T07:30:43+00:00",
+      "first_seen": "2026-12-05T20:20:54+00:00",
       "raw_samples": [
         {
-          "published": "Sat, 05 Dec 2026 07:24:25 GMT",
-          "source": "BBC"
+          "published": "Sat, 05 Dec 2026 17:00:00 GMT",
+          "source": "The Times"
         }
       ]
     },
     {
-      "id": "93e613b5a1f9",
-      "title": "Malta tourism boom raises questions over visitor value and travel insurance demand - ITIJ",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNbnpqTE9xS3JfY1d4UHpyR0Y1NXFYSjlNbWItdFJzZ01PZVdnYzRUQ3V0UnBhQlVicldoeTBLUEZjSllpWEZMQVVVUEIwU1U0cHJxOWlGUVJROE5qZG9lS3pkLVlqcmdJVms0R1hTZDBEeDZqa3JYMjFvT1QtZThJMUM5QU1tOTF4SDB5dWZFYUhZMGlOU3hmU3hQVnpjU01uSUF1NVd3Z09tZC",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbnpqTE9xS3JfY1d4UHpyR0Y1NXFYSjlNbWItdFJzZ01PZVdnYzRUQ3V0UnBhQlVicldoeTBLUEZjSllpWEZMQVVVUEIwU1U0cHJxOWlGUVJROE5qZG9lS3pkLVlqcmdJVms0R1hTZDBEeDZqa3JYMjFvT1QtZThJMUM5QU1tOTF4SDB5dWZFYUhZMGlOU3hmU3hQVnpjU01uSUF1NVd3Z09tZC1YanlHYUlrRVlTUQ?oc=5",
+      "id": "559e464ea09e",
+      "title": "Add this week-long Northern Ireland golf itinerary to your travel plans - GOLF.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBhOHE4cnRUbXUxUlhmbGQtOE0zZm5nN0cyZXh5eHhSTllLZTFzNndxOFZvSkwzc2RvZy1va3RuWF85ZnV3aV9fMkJHMEFIU184MU54d0xUdkNZN25DQWhZMjRVV2l6Um83UndlRjRUOFlqN3Jm?oc=5\" target=\"_blank\">Add this week-long Northern Ireland golf itinerary ",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhOHE4cnRUbXUxUlhmbGQtOE0zZm5nN0cyZXh5eHhSTllLZTFzNndxOFZvSkwzc2RvZy1va3RuWF85ZnV3aV9fMkJHMEFIU184MU54d0xUdkNZN25DQWhZMjRVV2l6Um83UndlRjRUOFlqN3Jm?oc=5",
       "score": 75.6,
       "sources": [
         "google_news"
@@ -98,19 +98,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "UK",
-      "first_seen": "2026-12-05T07:30:43+00:00",
+      "first_seen": "2026-12-05T20:20:54+00:00",
       "raw_samples": [
         {
-          "published": "Fri, 04 Dec 2026 19:33:58 GMT",
-          "source": "ITIJ"
+          "published": "Sat, 05 Dec 2026 13:34:34 GMT",
+          "source": "GOLF.com"
         }
       ]
     },
     {
-      "id": "14366b393087",
-      "title": "City to travel to Barnet for FA Youth Cup fourth round - Manchester City FC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOZy13cU1aMjN3UFhLMk13VWlGT21GYnBSZm5HeFI1WTlXcl9ValVlLXBGSHB4VnBOLU5icjhsNS16eVB0bTFGM09rNUZsVWg0VTlZR2pYN1lyRmhzRkNwY1NvXy1VMlFpZUQ5Y0tCSkYxZHZTNk1JSXFqNDlnMUhWYlpEUUZZM3BpREdBZGNVeTlPZkoybWNB?oc=5\" target=\"_blank\">Cit",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZy13cU1aMjN3UFhLMk13VWlGT21GYnBSZm5HeFI1WTlXcl9ValVlLXBGSHB4VnBOLU5icjhsNS16eVB0bTFGM09rNUZsVWg0VTlZR2pYN1lyRmhzRkNwY1NvXy1VMlFpZUQ5Y0tCSkYxZHZTNk1JSXFqNDlnMUhWYlpEUUZZM3BpREdBZGNVeTlPZkoybWNB?oc=5",
+      "id": "ebf9bb2b5747",
+      "title": "Team News As Oxford United Travel to Peterborough United - Oxford United Football Club",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNU3NwajdRWGhqeWJMcXlwaWE5NVFGZ0RqUXgwX2JiQmV3dkFHUUhTVjB1ekxaWHk5dDhLRFJXUWpSdUlUVjhxaWQwN3BWYU5sWVg1OHFPVlhWWDlBdFJIVlBQWl9NVEdPMWJYVDhCb0JQRUFXT1lTY2J3Q1pNN2VMc1Z0bFY?oc=5\" target=\"_blank\">Team News As Oxford United T",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNU3NwajdRWGhqeWJMcXlwaWE5NVFGZ0RqUXgwX2JiQmV3dkFHUUhTVjB1ekxaWHk5dDhLRFJXUWpSdUlUVjhxaWQwN3BWYU5sWVg1OHFPVlhWWDlBdFJIVlBQWl9NVEdPMWJYVDhCb0JQRUFXT1lTY2J3Q1pNN2VMc1Z0bFY?oc=5",
       "score": 72.0,
       "sources": [
         "google_news"
@@ -118,211 +118,11 @@
       "source_count": 1,
       "niche": "travel",
       "region": "UK",
-      "first_seen": "2026-12-05T07:30:43+00:00",
+      "first_seen": "2026-12-05T20:20:54+00:00",
       "raw_samples": [
         {
-          "published": "Fri, 04 Dec 2026 20:15:00 GMT",
-          "source": "Manchester City FC"
-        }
-      ]
-    },
-    {
-      "id": "34009dc5343b",
-      "title": "Prestige Travel adds ‘wealth of new destinations’ to Italy brochure - Travel Weekly - Home",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPRkp2a3BDOTVOcXlZNzBEdDI5QjFXZHZUdUxYdFU2OVFLMkdHUTdGZnAxWFJqQUdUcjVuYmtnUnlRSHY5WGY5cl8tWS1yb0JvRXhRbEhjVFBBNVpabXZWdGJPeUVFNDZ0VWZGZF9TeHlhWGNIRlRLQWp4b1haRW1rT0hJZ3ZQbmhkTVJjUXNWb1U5UzBjRkEwVFZteTJUQQ?oc=5\" target=\"_",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRkp2a3BDOTVOcXlZNzBEdDI5QjFXZHZUdUxYdFU2OVFLMkdHUTdGZnAxWFJqQUdUcjVuYmtnUnlRSHY5WGY5cl8tWS1yb0JvRXhRbEhjVFBBNVpabXZWdGJPeUVFNDZ0VWZGZF9TeHlhWGNIRlRLQWp4b1haRW1rT0hJZ3ZQbmhkTVJjUXNWb1U5UzBjRkEwVFZteTJUQQ?oc=5",
-      "score": 68.4,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "UK",
-      "first_seen": "2026-12-05T07:30:43+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 04 Dec 2026 17:06:00 GMT",
-          "source": "Travel Weekly - Home"
-        }
-      ]
-    },
-    {
-      "id": "b1040711cec4",
-      "title": "Active travel budget cut puts Edinburgh projects at risk - Edinburgh News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN216dXhjcDNwRVVhMGpyOEo1QllPdWZUUDVnay1yTmtYSzNUTE1WZE4zUWxjbmV2TUFfRUtoRnpKVnhsaDZpZ05ZR1k4MDEtSXRNUWd6dFY3WWhKUUdjMWF0Uko1Tl96WHItejFkc2pEeEVWSGNaMHNnZHM1TktmUFlfRGhiTUNxdVd5MkVnVVdTVjZQdVJJYWR3OV9rNUFSTzJUYmNtSS1GSD",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN216dXhjcDNwRVVhMGpyOEo1QllPdWZUUDVnay1yTmtYSzNUTE1WZE4zUWxjbmV2TUFfRUtoRnpKVnhsaDZpZ05ZR1k4MDEtSXRNUWd6dFY3WWhKUUdjMWF0Uko1Tl96WHItejFkc2pEeEVWSGNaMHNnZHM1TktmUFlfRGhiTUNxdVd5MkVnVVdTVjZQdVJJYWR3OV9rNUFSTzJUYmNtSS1GSDJPMWtvMndxT183cDNabmV1R0hyOW9UWWpmQ1M3dV9uendobVhNSTdnclRn?oc=5",
-      "score": 64.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "UK",
-      "first_seen": "2026-12-05T07:30:43+00:00",
-      "raw_samples": [
-        {
-          "published": "Sat, 05 Dec 2026 06:00:00 GMT",
-          "source": "Edinburgh News"
-        }
-      ]
-    },
-    {
-      "id": "371d4dd9d071",
-      "title": "My budget solo road trip in Australia with wallabies, penguins and quiet beaches - The i Paper",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNNHdRNlBLeW1yRURuZWd1ZEtmLUhvQVlwalUza2F2MFV3M3VZanJwQkRVM2NoVjItRVQ2UURwb3FZTFRQb2xySmV1RkFLbkR0alJmeVpUUjBFdXk5dmo4UW9kUmdYS1BKSi1uRkthMExzX2h5b0J6cDZrNzFmeEZzX1lUTWUtbjVxZ05yUTkyaEdmSG1PZ1JhT2JodC14VFlMTFNZX2pUODZ5cU",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNHdRNlBLeW1yRURuZWd1ZEtmLUhvQVlwalUza2F2MFV3M3VZanJwQkRVM2NoVjItRVQ2UURwb3FZTFRQb2xySmV1RkFLbkR0alJmeVpUUjBFdXk5dmo4UW9kUmdYS1BKSi1uRkthMExzX2h5b0J6cDZrNzFmeEZzX1lUTWUtbjVxZ05yUTkyaEdmSG1PZ1JhT2JodC14VFlMTFNZX2pUODZ5cU5KYnhZ?oc=5",
-      "score": 61.2,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "UK",
-      "first_seen": "2026-12-05T07:30:43+00:00",
-      "raw_samples": [
-        {
-          "published": "Sat, 05 Dec 2026 07:00:00 GMT",
-          "source": "The i Paper"
-        }
-      ]
-    },
-    {
-      "id": "626f949696dd",
-      "title": "Hays Travel promotes Faye Humble to head of brands commercial - Cruise Trade News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOYVBYMDVIbXhzS2NCRGRyWF9CMld3cF9zUzYtaGV4WFRGbDg3b2dLeXgwM2JBNUVWWUlGY1BibjJGWUxmZGFmd3Q4ekp2ZW1xUEdXOF9kX3JHbUJxSFJ5aWYzY0R6aHB6RTJhN0ZvR0FiVlpsTU5zQnpXbXJUTHphd1FreU5vdUJNVE5FUHNUTzNEdXlZWE14MllLOVVJS0E?oc=5\" target=\"",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYVBYMDVIbXhzS2NCRGRyWF9CMld3cF9zUzYtaGV4WFRGbDg3b2dLeXgwM2JBNUVWWUlGY1BibjJGWUxmZGFmd3Q4ekp2ZW1xUEdXOF9kX3JHbUJxSFJ5aWYzY0R6aHB6RTJhN0ZvR0FiVlpsTU5zQnpXbXJUTHphd1FreU5vdUJNVE5FUHNUTzNEdXlZWE14MllLOVVJS0E?oc=5",
-      "score": 57.6,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "UK",
-      "first_seen": "2026-12-05T07:30:43+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 04 Dec 2026 14:34:49 GMT",
-          "source": "Cruise Trade News"
-        }
-      ]
-    },
-    {
-      "id": "24f9ab4aaaad",
-      "title": "Flintshire travel agency celebrates successful first year with new long-term lease - Wrexham and Flintshire News, Sport, Events | The Leader",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNaHlHTjU2M0syckFjRGIyM0c1ZDJLZllYNUdxZFpsVVA0SDRfOXRDc21IQVdHUERCeTJFOXUzVFNZVGtsWElCZy1kNGRQVUlGV1pZSEN5bG9BWUx6aktIU1NVWnhDM2FXTlFUVGhNYm90eW01cEFsMUE2cTcxUUJMSGVXN2Q2Ukd0VkJWTVFKTlVTMlk5c2lpZ256UVZkZXVP?oc=5\" target=",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaHlHTjU2M0syckFjRGIyM0c1ZDJLZllYNUdxZFpsVVA0SDRfOXRDc21IQVdHUERCeTJFOXUzVFNZVGtsWElCZy1kNGRQVUlGV1pZSEN5bG9BWUx6aktIU1NVWnhDM2FXTlFUVGhNYm90eW01cEFsMUE2cTcxUUJMSGVXN2Q2Ukd0VkJWTVFKTlVTMlk5c2lpZ256UVZkZXVP?oc=5",
-      "score": 54.0,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "UK",
-      "first_seen": "2026-12-05T07:30:43+00:00",
-      "raw_samples": [
-        {
-          "published": "Sat, 05 Dec 2026 07:00:00 GMT",
-          "source": "Wrexham and Flintshire News, Sport, Events | The Leader"
-        }
-      ]
-    },
-    {
-      "id": "369714cb6975",
-      "title": "Number of places for each country under UK-EU youth experience scheme revealed - BBC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sRklsei1FWndtSTVGNmJxM1daeTh0bGU3T0RUVC10N1hwWHdHd2FmX0xJNmRPMmF2NWlIU2t0SWVReV9GUXozQjV1Qy1nckdMRlp1Y2ZReV9qbFU?oc=5\" target=\"_blank\">Number of places for each country under UK-EU youth experience scheme revealed</a>&n",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sRklsei1FWndtSTVGNmJxM1daeTh0bGU3T0RUVC10N1hwWHdHd2FmX0xJNmRPMmF2NWlIU2t0SWVReV9GUXozQjV1Qy1nckdMRlp1Y2ZReV9qbFU?oc=5",
-      "score": 50.4,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "UK",
-      "first_seen": "2026-12-05T07:30:43+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 04 Dec 2026 17:32:07 GMT",
-          "source": "BBC"
-        }
-      ]
-    },
-    {
-      "id": "2c312a90757e",
-      "title": "Important travel information: Swansea City - Bristol City FC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQUHV4ZkNtYV91QjNJV0ltTlRUcVY4cmFoLUUyUFg4Rl90TmI4c3dyZmtoMHdaTFVYa2VPX09MZFgyTDdxb2RoX0lRUVpYSHcycWFzbVRKeEg0RnZsa1F5QlR0Nnk0TkdQdmtvLXhubjN3ZFRVcHhGdFdTamxGd0xabi1OTXc0VUgxbWc?oc=5\" target=\"_blank\">Important travel inf",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUHV4ZkNtYV91QjNJV0ltTlRUcVY4cmFoLUUyUFg4Rl90TmI4c3dyZmtoMHdaTFVYa2VPX09MZFgyTDdxb2RoX0lRUVpYSHcycWFzbVRKeEg0RnZsa1F5QlR0Nnk0TkdQdmtvLXhubjN3ZFRVcHhGdFdTamxGd0xabi1OTXc0VUgxbWc?oc=5",
-      "score": 46.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "UK",
-      "first_seen": "2026-12-05T07:30:43+00:00",
-      "raw_samples": [
-        {
-          "published": "Wed, 02 Dec 2026 16:46:21 GMT",
-          "source": "Bristol City FC"
-        }
-      ]
-    },
-    {
-      "id": "219b435b873d",
-      "title": "Big change to disabled bus passes will allow free travel at any time of day - Exmouth Journal",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNWk9pN0pySTRWTnNEeDNVYjBRbldZNy1iaUl0Nzc2YThQamVUY0ZLRlVrLXV2ZlVhVEk2eWhET3NDWGhNdDJiOElVU2NzdXpkVmRiZHZTY2xJemdIanZ3b1E0LU5zbGkyMUtORTJYSkRaZlVDRVhXaVB1U0F6N3JoN1hpclFneGdmelhTTW56UUZTWWs0Q2d6WUVKWGxSeWl6Qk00?oc=5\" tar",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWk9pN0pySTRWTnNEeDNVYjBRbldZNy1iaUl0Nzc2YThQamVUY0ZLRlVrLXV2ZlVhVEk2eWhET3NDWGhNdDJiOElVU2NzdXpkVmRiZHZTY2xJemdIanZ3b1E0LU5zbGkyMUtORTJYSkRaZlVDRVhXaVB1U0F6N3JoN1hpclFneGdmelhTTW56UUZTWWs0Q2d6WUVKWGxSeWl6Qk00?oc=5",
-      "score": 43.2,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "UK",
-      "first_seen": "2026-12-05T07:30:43+00:00",
-      "raw_samples": [
-        {
-          "published": "Sat, 05 Dec 2026 00:30:00 GMT",
-          "source": "Exmouth Journal"
-        }
-      ]
-    },
-    {
-      "id": "3bdda6270075",
-      "title": "Intrepid’s James Thornton: make sustainable travel the norm - Travelling for Business",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMXlyNlpNUDEwMERscGVTa0Njc0xWbnNOVmMwaENMbnBoUXhsTFI4b3paMXJlVndWOGViVXJHRHlzR2ZGSjNKZkNrT0xXem11TWdzc19WZThweG9fM0lFV2xHZzA4aW50NFZPeHluSDNxT3VCai1LYzJTLVRaOWVEWHYtRTNNSXhNVzc1UHZkS0RoQ3lPRkV3SGlSWVV4ZV92ODNJR21FWTQyZD",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMXlyNlpNUDEwMERscGVTa0Njc0xWbnNOVmMwaENMbnBoUXhsTFI4b3paMXJlVndWOGViVXJHRHlzR2ZGSjNKZkNrT0xXem11TWdzc19WZThweG9fM0lFV2xHZzA4aW50NFZPeHluSDNxT3VCai1LYzJTLVRaOWVEWHYtRTNNSXhNVzc1UHZkS0RoQ3lPRkV3SGlSWVV4ZV92ODNJR21FWTQyZDJkRlZXc3UyclZnd3NyVkNNSGZhR3Q?oc=5",
-      "score": 39.6,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "UK",
-      "first_seen": "2026-12-05T07:30:43+00:00",
-      "raw_samples": [
-        {
-          "published": "Sat, 05 Dec 2026 07:23:05 GMT",
-          "source": "Travelling for Business"
-        }
-      ]
-    },
-    {
-      "id": "f0fd8c5d9092",
-      "title": "Growing tourism and shorter winters are increasing risks for sled dogs in Finnish Lapland—recommendations issued - Phys.org",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBkdUc3NXdPZ0FLbkxIa0FrNzVsaVJ2aHEwd3ZfeGdFTmtXVzFROUs2cm5heUNIVDUxZVhxY1hyXzllazhqSFpCNjQwQ1hYVWxzRzduZmh1NTQ1dEdSd1RxczFYa1hXMGs0RkRGVkkwVkZEVDhtcndj?oc=5\" target=\"_blank\">Growing tourism and shorter winters are increas",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkdUc3NXdPZ0FLbkxIa0FrNzVsaVJ2aHEwd3ZfeGdFTmtXVzFROUs2cm5heUNIVDUxZVhxY1hyXzllazhqSFpCNjQwQ1hYVWxzRzduZmh1NTQ1dEdSd1RxczFYa1hXMGs0RkRGVkkwVkZEVDhtcndj?oc=5",
-      "score": 36.0,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "UK",
-      "first_seen": "2026-12-05T07:30:43+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 04 Dec 2026 18:40:05 GMT",
-          "source": "Phys.org"
+          "published": "Sat, 05 Dec 2026 13:50:50 GMT",
+          "source": "Oxford United Football Club"
         }
       ]
     },
@@ -331,14 +131,14 @@
       "title": "Lockbox tourism and Dingle’s housing crisis: ‘I can name 10 people working here and couch surfing’ - The Irish Times",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbDZKQm9vTzFCc1FsSy1RMThZeTVxYnF3QVl0cGItbUdVOW51MFZndFBtRzJZZU1mNnVqc0N6R0xsdTRzellCV3hMT1NNYXRGRkl0cVVLSXdVY3hfazhpeUNQUDQ1SU1wWDVULWhQOElZamJTTWtWd1NIbU1ZSHdqSVNVZXR0VHR2TkM2Q09TcUdhc05sOWFCOE5Tak5tY1hQVHJzdjZBZ2Utd0",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbDZKQm9vTzFCc1FsSy1RMThZeTVxYnF3QVl0cGItbUdVOW51MFZndFBtRzJZZU1mNnVqc0N6R0xsdTRzellCV3hMT1NNYXRGRkl0cVVLSXdVY3hfazhpeUNQUDQ1SU1wWDVULWhQOElZamJTTWtWd1NIbU1ZSHdqSVNVZXR0VHR2TkM2Q09TcUdhc05sOWFCOE5Tak5tY1hQVHJzdjZBZ2Utd0hidWhOVWZvbTFvLThtVGwzdXRqbDdxQUlIVS11cDRKZlcycW85QUxFYzJBMXk0aXlKV2NsQ1JHV01CUQ?oc=5",
-      "score": 32.4,
+      "score": 68.4,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "travel",
       "region": "UK",
-      "first_seen": "2026-12-05T07:30:43+00:00",
+      "first_seen": "2026-12-05T20:20:54+00:00",
       "raw_samples": [
         {
           "published": "Sat, 05 Dec 2026 06:01:57 GMT",
@@ -347,10 +147,210 @@
       ]
     },
     {
-      "id": "d8c419d008e8",
-      "title": "EU reveals plans for app-led digital travel system to ease EES pressures - TTG Media",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNMkpLRmdUZUpQWXVpbUFOSU9tUm5pX19jZ240cWhWSE4xMWczRXQ4UjRESDUtX0NJNjRHQ0VVVndXemhTUDQzem5UODlRS1JGUEMxZU5WMDF4X0RHdzBDSTVLckJPd3FLZ1lkUFowYUlrT1Q0THRuOE5hRU9Fd1Myb3BKU2NGY0htVDBieWwxU285Tk1UVkNzdlExTnAxakd2dUdzMUZaZ1d5Y3",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMkpLRmdUZUpQWXVpbUFOSU9tUm5pX19jZ240cWhWSE4xMWczRXQ4UjRESDUtX0NJNjRHQ0VVVndXemhTUDQzem5UODlRS1JGUEMxZU5WMDF4X0RHdzBDSTVLckJPd3FLZ1lkUFowYUlrT1Q0THRuOE5hRU9Fd1Myb3BKU2NGY0htVDBieWwxU285Tk1UVkNzdlExTnAxakd2dUdzMUZaZ1d5Y3VaVzBYcA?oc=5",
+      "id": "a53e2232b57a",
+      "title": "Rush hour buses travel below 10 miles an hour - The Telegraph",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOampDOXhQSWxJeFFqQzYwcm5TdzVtVE04ODRoaEZkeVBDWjNaTGxXSU84ZWNWU3YxU2xHM3lRbnVNSUZnZlFTREt1WjlQMFIzLXdaTWw0OGpwWHJPR2pyZWJlU3NzcTYyZWQ4RTNwVndnNUxaYnNCaWV0TC1lakpEMHktV2g2X0VwTUZMZmJ4czZ5c2ZQ?oc=5\" target=\"_blank\">Rush ho",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOampDOXhQSWxJeFFqQzYwcm5TdzVtVE04ODRoaEZkeVBDWjNaTGxXSU84ZWNWU3YxU2xHM3lRbnVNSUZnZlFTREt1WjlQMFIzLXdaTWw0OGpwWHJPR2pyZWJlU3NzcTYyZWQ4RTNwVndnNUxaYnNCaWV0TC1lakpEMHktV2g2X0VwTUZMZmJ4czZ5c2ZQ?oc=5",
+      "score": 64.8,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "UK",
+      "first_seen": "2026-12-05T20:20:54+00:00",
+      "raw_samples": [
+        {
+          "published": "Sat, 05 Dec 2026 14:50:00 GMT",
+          "source": "The Telegraph"
+        }
+      ]
+    },
+    {
+      "id": "a9538b1869c8",
+      "title": "Inflammatory bowel disease leaves Aberystwyth woman fighting for her life - BBC",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mc2JtRnpkbXZ5djBZRWVDcnlicllIdnR2WkczczUyZjk3NGtaQ1NkVC1IZzZzSlEyM2ViUW9rbE5famFzdHBlMDlab3Y1dWE2T1FPaEVPaV9TM2c?oc=5\" target=\"_blank\">Inflammatory bowel disease leaves Aberystwyth woman fighting for her life</a>&nbsp;&",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mc2JtRnpkbXZ5djBZRWVDcnlicllIdnR2WkczczUyZjk3NGtaQ1NkVC1IZzZzSlEyM2ViUW9rbE5famFzdHBlMDlab3Y1dWE2T1FPaEVPaV9TM2c?oc=5",
+      "score": 61.2,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "UK",
+      "first_seen": "2026-12-05T20:20:54+00:00",
+      "raw_samples": [
+        {
+          "published": "Sat, 05 Dec 2026 07:19:53 GMT",
+          "source": "BBC"
+        }
+      ]
+    },
+    {
+      "id": "7f6692594a5b",
+      "title": "Emirates opens new Travel Store in Amman - Breaking Travel News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQVTl2TGdpWktwLWFuRkJmWGtielRiNHFMSmo4N2M4T1NsX19wTnhhRlRuTXA5anpKbnh0NnlaLXV1dnlpVTEzVjhOalVvWVFoN1hqS0RPLXljWEFaQ0N5cEEwQV9qalNjelcyNE9TN2RMU09OYVhTNFZDdHVsbDNzM241cFEzYk9yZkF0NGJEeWY2U0E?oc=5\" target=\"_blank\">Emirates",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVTl2TGdpWktwLWFuRkJmWGtielRiNHFMSmo4N2M4T1NsX19wTnhhRlRuTXA5anpKbnh0NnlaLXV1dnlpVTEzVjhOalVvWVFoN1hqS0RPLXljWEFaQ0N5cEEwQV9qalNjelcyNE9TN2RMU09OYVhTNFZDdHVsbDNzM241cFEzYk9yZkF0NGJEeWY2U0E?oc=5",
+      "score": 57.6,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "UK",
+      "first_seen": "2026-12-05T20:20:54+00:00",
+      "raw_samples": [
+        {
+          "published": "Sat, 05 Dec 2026 12:32:13 GMT",
+          "source": "Breaking Travel News"
+        }
+      ]
+    },
+    {
+      "id": "ff586a5d64cf",
+      "title": "Forget Mallorca. The 10 unexpected destinations Brits are booking for 2027 - Red magazine",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQeHYwYzNsQ0xiQUxWVC1INWdZYUZMZEY2THlHUUF4TVFjYV9BS1JPN0lXTUxSUXJfUEVoeERRUUNTd3Q3Z1Y4ZE5kVl9vRmhzNEM5N2c1ZWJDZGh5ejdvZ092Q1Z0M2FDdEpmd1NuR0wwMXhIb1Z0Q2h3MGxZcEN0eGVmX0w?oc=5\" target=\"_blank\">Forget Mallorca. The 10 unex",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeHYwYzNsQ0xiQUxWVC1INWdZYUZMZEY2THlHUUF4TVFjYV9BS1JPN0lXTUxSUXJfUEVoeERRUUNTd3Q3Z1Y4ZE5kVl9vRmhzNEM5N2c1ZWJDZGh5ejdvZ092Q1Z0M2FDdEpmd1NuR0wwMXhIb1Z0Q2h3MGxZcEN0eGVmX0w?oc=5",
+      "score": 54.0,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "UK",
+      "first_seen": "2026-12-05T20:20:54+00:00",
+      "raw_samples": [
+        {
+          "published": "Sat, 05 Dec 2026 08:06:56 GMT",
+          "source": "Red magazine"
+        }
+      ]
+    },
+    {
+      "id": "4329fa8261c2",
+      "title": "Warning: Weather Delays Could Cost You More Than Travel Insurance Pays - Forbes",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQWtvb2hLbWVDaWl3Rm5IMlpwa0JVWEc4dUJ6UlVDc2I4Y1RDMk4tLXpROGxqeC1JMnNndEMzN1lfR3ZEbEtiUlFVemhqQUlva1pKQ3ItOUdnQTlxZ2hrc29NNXBNaWNXRTNNUjhYaFAzMXlaQldFcUlZWGJxZy13UGphMmNIdW4wVUZXMGpRdHVrQWIwUnpkUEZTYVN6a0xtMm1PS1JjWnozMS",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQWtvb2hLbWVDaWl3Rm5IMlpwa0JVWEc4dUJ6UlVDc2I4Y1RDMk4tLXpROGxqeC1JMnNndEMzN1lfR3ZEbEtiUlFVemhqQUlva1pKQ3ItOUdnQTlxZ2hrc29NNXBNaWNXRTNNUjhYaFAzMXlaQldFcUlZWGJxZy13UGphMmNIdW4wVUZXMGpRdHVrQWIwUnpkUEZTYVN6a0xtMm1PS1JjWnozMS10RXFXeHREQkYteVZpdk9VOFZwRXdVUllOU0FiRg?oc=5",
+      "score": 50.4,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "UK",
+      "first_seen": "2026-12-05T20:20:54+00:00",
+      "raw_samples": [
+        {
+          "published": "Sat, 05 Dec 2026 12:00:00 GMT",
+          "source": "Forbes"
+        }
+      ]
+    },
+    {
+      "id": "100475adccce",
+      "title": "Our relationship ended after 7 months. So far, our friendship has lasted a decade. - Business Insider",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPWk4tN2tFTTRhMnBoUUI4NmJRc00zTlN2eGhCRkludm41bHQ1SlhSWVF2SGgxUTVPT2xlNUQ5OTloOVRiWmZ0RHlybjJwazE4dmd3blJDaFljdkVSZUFnS1FpZnkxT2dtS21jTEJtTXd5dm5nUmtuWE1jT3V0YVlHaUR0Nnk0Z2MwdGp3U2RjOHA2Y3FYOU4tUVpyeGxJYjg?oc=5\" target=\"",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWk4tN2tFTTRhMnBoUUI4NmJRc00zTlN2eGhCRkludm41bHQ1SlhSWVF2SGgxUTVPT2xlNUQ5OTloOVRiWmZ0RHlybjJwazE4dmd3blJDaFljdkVSZUFnS1FpZnkxT2dtS21jTEJtTXd5dm5nUmtuWE1jT3V0YVlHaUR0Nnk0Z2MwdGp3U2RjOHA2Y3FYOU4tUVpyeGxJYjg?oc=5",
+      "score": 46.8,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "UK",
+      "first_seen": "2026-12-05T20:20:54+00:00",
+      "raw_samples": [
+        {
+          "published": "Sat, 05 Dec 2026 15:43:00 GMT",
+          "source": "Business Insider"
+        }
+      ]
+    },
+    {
+      "id": "2c312a90757e",
+      "title": "Important travel information: Swansea City - Bristol City FC",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQUHV4ZkNtYV91QjNJV0ltTlRUcVY4cmFoLUUyUFg4Rl90TmI4c3dyZmtoMHdaTFVYa2VPX09MZFgyTDdxb2RoX0lRUVpYSHcycWFzbVRKeEg0RnZsa1F5QlR0Nnk0TkdQdmtvLXhubjN3ZFRVcHhGdFdTamxGd0xabi1OTXc0VUgxbWc?oc=5\" target=\"_blank\">Important travel inf",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUHV4ZkNtYV91QjNJV0ltTlRUcVY4cmFoLUUyUFg4Rl90TmI4c3dyZmtoMHdaTFVYa2VPX09MZFgyTDdxb2RoX0lRUVpYSHcycWFzbVRKeEg0RnZsa1F5QlR0Nnk0TkdQdmtvLXhubjN3ZFRVcHhGdFdTamxGd0xabi1OTXc0VUgxbWc?oc=5",
+      "score": 43.2,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "UK",
+      "first_seen": "2026-12-05T20:20:54+00:00",
+      "raw_samples": [
+        {
+          "published": "Wed, 02 Dec 2026 16:46:21 GMT",
+          "source": "Bristol City FC"
+        }
+      ]
+    },
+    {
+      "id": "6046d78fb5b0",
+      "title": "Travel warning ahead of Liverpool events - Yahoo",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeVFxSzZGUnZIeU5iXzB1dWItazd2WlFLUzVCNlZwM1FEOXdIYnlxaHJnRFIwNmJPekZhOWFISVFCVldiMjJmOUJVOGY0bUZ5YUhqNDdGR3VOa014MUlVSVdvM0lUaWE2cnlEU2Zobl9pcjBZaTNFSk1xVEhhRG5VZ2xGc3ZFeXFVcE1IREJNLU5DdHhmNzdHNzlyNGxnREFUZmVqZENleEc?oc",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeVFxSzZGUnZIeU5iXzB1dWItazd2WlFLUzVCNlZwM1FEOXdIYnlxaHJnRFIwNmJPekZhOWFISVFCVldiMjJmOUJVOGY0bUZ5YUhqNDdGR3VOa014MUlVSVdvM0lUaWE2cnlEU2Zobl9pcjBZaTNFSk1xVEhhRG5VZ2xGc3ZFeXFVcE1IREJNLU5DdHhmNzdHNzlyNGxnREFUZmVqZENleEc?oc=5",
+      "score": 39.6,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "UK",
+      "first_seen": "2026-12-05T20:20:54+00:00",
+      "raw_samples": [
+        {
+          "published": "Sat, 05 Dec 2026 07:24:30 GMT",
+          "source": "Yahoo"
+        }
+      ]
+    },
+    {
+      "id": "c02fb8981fc5",
+      "title": "The seven Somerset pubs named the best by a national travel writer - Somerset County Gazette",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGxSaU9RajB6QTd5czhyOFY1cjdqRms3LTZPSlI0anZBMmZlcXFFMmhuN002WnJOZV9SVlA1MXU3TDc5WGk4OGowM0hHQ0N3dHNWdGxGdDREQnMzMW1hSjN5elJjQlozemU5U1EyNVdXc2l1cnVvSEpabXMtZWVNbEtablhZSVVlcUFMVlFRamNNc2FVUEh6TEVfSzRzejBxQkJlclNpbFk0WE",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGxSaU9RajB6QTd5czhyOFY1cjdqRms3LTZPSlI0anZBMmZlcXFFMmhuN002WnJOZV9SVlA1MXU3TDc5WGk4OGowM0hHQ0N3dHNWdGxGdDREQnMzMW1hSjN5elJjQlozemU5U1EyNVdXc2l1cnVvSEpabXMtZWVNbEtablhZSVVlcUFMVlFRamNNc2FVUEh6TEVfSzRzejBxQkJlclNpbFk0WExnY3c?oc=5",
+      "score": 36.0,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "UK",
+      "first_seen": "2026-12-05T20:20:54+00:00",
+      "raw_samples": [
+        {
+          "published": "Sat, 05 Dec 2026 12:00:00 GMT",
+          "source": "Somerset County Gazette"
+        }
+      ]
+    },
+    {
+      "id": "4049da32032e",
+      "title": "New Wiltshire map shows current and planned cycle routes - Salisbury Journal",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLUdHV19naUM0SUROYUZ1V3U2bmRvNVVlSkk4QUxuLXF4T1NoT0dNUjN1c01hZXN5ajJVb1dXWFJXNFNYXzU0MmRmcmxsVVNxQzRsMkEtZHZjdGpPT1l5aWlrdEl3eTgxRGRUWVRTYWNKMkVuTW9tTzhMQ204SmR4bDdCdWhZbFBpZnpleFpmbHB4bUxPNlUyaGpVNTZ0Y000NlpSSE1Hbjh1Zw",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLUdHV19naUM0SUROYUZ1V3U2bmRvNVVlSkk4QUxuLXF4T1NoT0dNUjN1c01hZXN5ajJVb1dXWFJXNFNYXzU0MmRmcmxsVVNxQzRsMkEtZHZjdGpPT1l5aWlrdEl3eTgxRGRUWVRTYWNKMkVuTW9tTzhMQ204SmR4bDdCdWhZbFBpZnpleFpmbHB4bUxPNlUyaGpVNTZ0Y000NlpSSE1Hbjh1Zw?oc=5",
+      "score": 32.4,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "UK",
+      "first_seen": "2026-12-05T20:20:54+00:00",
+      "raw_samples": [
+        {
+          "published": "Sat, 05 Dec 2026 12:00:00 GMT",
+          "source": "Salisbury Journal"
+        }
+      ]
+    },
+    {
+      "id": "4ce225220669",
+      "title": "Potential Government Shutdown Looms Ahead of Holiday Travel Season - Travel Pulse",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOYUZKMzNoV3dVaE5tcEprbEVVYVhsVWtWSkF0dXJucGFUTXI5b2drc0VHbmlhWGVyRXVaVHM4WXFsMzJibVRBM2tIbHRjaFNaTEVXanFoVENPYlFzVlZ6SHJmNHFfaXhIYV9kOHN2Ry1HMEFQN21pYy12S2RLUWZYdnZjNGVpN0xNVjRCaDNVRnU5ZmVSeGs4OXV0MzVNZmQ2cm40TnBWYnNSdV",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYUZKMzNoV3dVaE5tcEprbEVVYVhsVWtWSkF0dXJucGFUTXI5b2drc0VHbmlhWGVyRXVaVHM4WXFsMzJibVRBM2tIbHRjaFNaTEVXanFoVENPYlFzVlZ6SHJmNHFfaXhIYV9kOHN2Ry1HMEFQN21pYy12S2RLUWZYdnZjNGVpN0xNVjRCaDNVRnU5ZmVSeGs4OXV0MzVNZmQ2cm40TnBWYnNSdVpOZC1ST0FCUF9Tbzg?oc=5",
       "score": 28.8,
       "sources": [
         "google_news"
@@ -358,19 +358,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "UK",
-      "first_seen": "2026-12-05T07:30:43+00:00",
+      "first_seen": "2026-12-05T20:20:54+00:00",
       "raw_samples": [
         {
-          "published": "Fri, 04 Dec 2026 16:15:19 GMT",
-          "source": "TTG Media"
+          "published": "Sat, 05 Dec 2026 12:47:00 GMT",
+          "source": "Travel Pulse"
         }
       ]
     },
     {
-      "id": "8b35edceb0c5",
-      "title": "Co-op Travel Consortium outlines plans to help members grow - Travel Weekly - Home",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQenRXdTU4UXZfQVV2OTVLbFVVUTBLYmpkUkNWemtTYkgxaU90cGNkOV9wWlIzM281ZHlnZ3RCdG5TMHQxSTFzSUVvWGNlYjJaOU9hdEtLRklpY09CODVPbXhHVlZZQ3dkUktnNWlzdkJvMDJvYUFBeXFUcTNKakVaTUF0Q0pCYS1ndmhEQU13VHZFS0xxbWc?oc=5\" target=\"_blank\">Co-o",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQenRXdTU4UXZfQVV2OTVLbFVVUTBLYmpkUkNWemtTYkgxaU90cGNkOV9wWlIzM281ZHlnZ3RCdG5TMHQxSTFzSUVvWGNlYjJaOU9hdEtLRklpY09CODVPbXhHVlZZQ3dkUktnNWlzdkJvMDJvYUFBeXFUcTNKakVaTUF0Q0pCYS1ndmhEQU13VHZFS0xxbWc?oc=5",
+      "id": "b1040711cec4",
+      "title": "Active travel budget cut puts Edinburgh projects at risk - Edinburgh News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN216dXhjcDNwRVVhMGpyOEo1QllPdWZUUDVnay1yTmtYSzNUTE1WZE4zUWxjbmV2TUFfRUtoRnpKVnhsaDZpZ05ZR1k4MDEtSXRNUWd6dFY3WWhKUUdjMWF0Uko1Tl96WHItejFkc2pEeEVWSGNaMHNnZHM1TktmUFlfRGhiTUNxdVd5MkVnVVdTVjZQdVJJYWR3OV9rNUFSTzJUYmNtSS1GSD",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN216dXhjcDNwRVVhMGpyOEo1QllPdWZUUDVnay1yTmtYSzNUTE1WZE4zUWxjbmV2TUFfRUtoRnpKVnhsaDZpZ05ZR1k4MDEtSXRNUWd6dFY3WWhKUUdjMWF0Uko1Tl96WHItejFkc2pEeEVWSGNaMHNnZHM1TktmUFlfRGhiTUNxdVd5MkVnVVdTVjZQdVJJYWR3OV9rNUFSTzJUYmNtSS1GSDJPMWtvMndxT183cDNabmV1R0hyOW9UWWpmQ1M3dV9uendobVhNSTdnclRn?oc=5",
       "score": 25.2,
       "sources": [
         "google_news"
@@ -378,19 +378,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "UK",
-      "first_seen": "2026-12-05T07:30:43+00:00",
+      "first_seen": "2026-12-05T20:20:54+00:00",
       "raw_samples": [
         {
-          "published": "Fri, 04 Dec 2026 12:50:00 GMT",
-          "source": "Travel Weekly - Home"
+          "published": "Sat, 05 Dec 2026 06:00:00 GMT",
+          "source": "Edinburgh News"
         }
       ]
     },
     {
-      "id": "5968f7576ee0",
-      "title": "Travel Counsellors agent credits AI with securing £82,000 booking - Travel Weekly - Home",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQejFCSWRCaktSWEJZZVJKU0htVTc1Z0N0ZDRNeGhUWFpaQ0hfeEF2cGl2RFFpRFhaeXRGN3lKS3poSl9EblVmaHVRZnJhX1N4Q1hOVDdMUVNyZjVtQU9RWGdYM2gwaTd1b1RYa09vU3c3cFhhUGlNVGR1SHJSOThmUkhLSzloZTBwcDZoZk1vb01Ic0xnTW9Db3NCcw?oc=5\" target=\"_blan",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQejFCSWRCaktSWEJZZVJKU0htVTc1Z0N0ZDRNeGhUWFpaQ0hfeEF2cGl2RFFpRFhaeXRGN3lKS3poSl9EblVmaHVRZnJhX1N4Q1hOVDdMUVNyZjVtQU9RWGdYM2gwaTd1b1RYa09vU3c3cFhhUGlNVGR1SHJSOThmUkhLSzloZTBwcDZoZk1vb01Ic0xnTW9Db3NCcw?oc=5",
+      "id": "3dd28fdaea12",
+      "title": "WTTC Becomes Founding Member of Global Accessible Travel Alliance - Travel Pulse",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNZEdJaFp5Q3hlQVcwWk9aVE5rS2prUjBLQTFrcDRWSXpmM013NFRLUkFra3FaMmYzNGU2MW9ZRjhyQlVTcHZBZFh0dmV0Y29yWVlBNk1pcXV4Y3BKRXVidVYzM3pTdHVjV2hLeWlod3JOWk45Y0poN3NLaE5HWTFnZFA4YjZjYmFfeFlPTDYwbzdYZFhjXzNkLUU2X2lEUmh1dTRfSXNGalFRV2",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZEdJaFp5Q3hlQVcwWk9aVE5rS2prUjBLQTFrcDRWSXpmM013NFRLUkFra3FaMmYzNGU2MW9ZRjhyQlVTcHZBZFh0dmV0Y29yWVlBNk1pcXV4Y3BKRXVidVYzM3pTdHVjV2hLeWlod3JOWk45Y0poN3NLaE5HWTFnZFA4YjZjYmFfeFlPTDYwbzdYZFhjXzNkLUU2X2lEUmh1dTRfSXNGalFRV2Z4ZV9SWkRRbjViUQ?oc=5",
       "score": 21.6,
       "sources": [
         "google_news"
@@ -398,11 +398,11 @@
       "source_count": 1,
       "niche": "travel",
       "region": "UK",
-      "first_seen": "2026-12-05T07:30:43+00:00",
+      "first_seen": "2026-12-05T20:20:54+00:00",
       "raw_samples": [
         {
-          "published": "Fri, 04 Dec 2026 12:30:00 GMT",
-          "source": "Travel Weekly - Home"
+          "published": "Sat, 05 Dec 2026 13:39:00 GMT",
+          "source": "Travel Pulse"
         }
       ]
     }
