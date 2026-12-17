@@ -2,15 +2,15 @@
   "schema_version": 1,
   "niche": "travel",
   "region": "AU",
-  "generated_at": "2026-12-17T05:49:30+00:00",
+  "generated_at": "2026-12-17T13:00:39+00:00",
   "cache_ttl_hours": 6,
   "count": 20,
   "trends": [
     {
-      "id": "44813ac968a6",
-      "title": "Summer travel impacts for Light Rail Stage 2A - ACT Government",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR1BySnlHeFV3T1VHdElqNXVBNWZTV3hiN215UldiRkJLaXVyNmRzYmh2LWlnZGdxMDJZd2IwQkRMZVRfZnV1elZiX1I0eGdtaWtVSmZiMWRNRHVRZlU5VUxmTDJUTEJyTXNpUGlPWTZhLXBQU3QzbDBuRWpYeG1DeEZBWmFfbUhBQi0yUWFScVhCT2JabzFZdE9NMDBIVXFZckJLV1FNQnZxa0",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR1BySnlHeFV3T1VHdElqNXVBNWZTV3hiN215UldiRkJLaXVyNmRzYmh2LWlnZGdxMDJZd2IwQkRMZVRfZnV1elZiX1I0eGdtaWtVSmZiMWRNRHVRZlU5VUxmTDJUTEJyTXNpUGlPWTZhLXBQU3QzbDBuRWpYeG1DeEZBWmFfbUhBQi0yUWFScVhCT2JabzFZdE9NMDBIVXFZckJLV1FNQnZxa0k?oc=5",
+      "id": "249ae3064c8f",
+      "title": "Tourism lobby headed for crash landing - AFR",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNajRPX09DZmM5U2wtTGNwcVRXejNjQ19OMTVkekVPREh6WElqUWxESXJpOWpqT1ZBSHJkMUtrc1dyazNFV0VaaGU0OFYwd28yZVc2Q2I3MVFJTEl2WXpvbEx0MU1ycjdmSUQ2NWctLTJuSnp6b1o4UUNObUYyLWp1Q3hvRUo5SlFab0x1RnhZbw?oc=5\" target=\"_blank\">Tourism lobby",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNajRPX09DZmM5U2wtTGNwcVRXejNjQ19OMTVkekVPREh6WElqUWxESXJpOWpqT1ZBSHJkMUtrc1dyazNFV0VaaGU0OFYwd28yZVc2Q2I3MVFJTEl2WXpvbEx0MU1ycjdmSUQ2NWctLTJuSnp6b1o4UUNObUYyLWp1Q3hvRUo5SlFab0x1RnhZbw?oc=5",
       "score": 90.0,
       "sources": [
         "google_news"
@@ -18,7 +18,27 @@
       "source_count": 1,
       "niche": "travel",
       "region": "AU",
-      "first_seen": "2026-12-17T05:40:27+00:00",
+      "first_seen": "2026-12-17T12:51:50+00:00",
+      "raw_samples": [
+        {
+          "published": "Thu, 17 Dec 2026 05:42:00 GMT",
+          "source": "AFR"
+        }
+      ]
+    },
+    {
+      "id": "44813ac968a6",
+      "title": "Summer travel impacts for Light Rail Stage 2A - ACT Government",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR1BySnlHeFV3T1VHdElqNXVBNWZTV3hiN215UldiRkJLaXVyNmRzYmh2LWlnZGdxMDJZd2IwQkRMZVRfZnV1elZiX1I0eGdtaWtVSmZiMWRNRHVRZlU5VUxmTDJUTEJyTXNpUGlPWTZhLXBQU3QzbDBuRWpYeG1DeEZBWmFfbUhBQi0yUWFScVhCT2JabzFZdE9NMDBIVXFZckJLV1FNQnZxa0",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR1BySnlHeFV3T1VHdElqNXVBNWZTV3hiN215UldiRkJLaXVyNmRzYmh2LWlnZGdxMDJZd2IwQkRMZVRfZnV1elZiX1I0eGdtaWtVSmZiMWRNRHVRZlU5VUxmTDJUTEJyTXNpUGlPWTZhLXBQU3QzbDBuRWpYeG1DeEZBWmFfbUhBQi0yUWFScVhCT2JabzFZdE9NMDBIVXFZckJLV1FNQnZxa0k?oc=5",
+      "score": 86.4,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "AU",
+      "first_seen": "2026-12-17T12:51:50+00:00",
       "raw_samples": [
         {
           "published": "Wed, 16 Dec 2026 20:03:28 GMT",
@@ -27,18 +47,58 @@
       ]
     },
     {
-      "id": "4ce0a22f5c7c",
-      "title": "AFL Tickets on sale today for two huge Territory showdowns - Tourism and Events NT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPd01KeUs5NUNNdzNUenNJRTEwRk0xb1pfZXhLZV9VNDRpSjlhUk1PTWlpa2s2WnBiMEhkaVRLeFdNX0o5SnZvVzgxeTJMUnNYVWYtdmNqTWUyMklkazZPemw5Tnl3ZF9Vc0RzMmo2MFhTeVNkNU56N2RhU2dRREVZeS1kVTA4VU1OVEQzYjkxZ1ZKM0c3bm1OTVpxREhUdERaT1ZZ?oc=5\" tar",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd01KeUs5NUNNdzNUenNJRTEwRk0xb1pfZXhLZV9VNDRpSjlhUk1PTWlpa2s2WnBiMEhkaVRLeFdNX0o5SnZvVzgxeTJMUnNYVWYtdmNqTWUyMklkazZPemw5Tnl3ZF9Vc0RzMmo2MFhTeVNkNU56N2RhU2dRREVZeS1kVTA4VU1OVEQzYjkxZ1ZKM0c3bm1OTVpxREhUdERaT1ZZ?oc=5",
-      "score": 86.4,
+      "id": "94e6303dd5e2",
+      "title": "Planning The Perfect Euro Summer Is Easy, If You Use These Travel Tips - Refinery29",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xYzZYQV9DZWp4WmFvQkljNlpqaTNZQkFCNDV0cHJNVndFNDNhc21CUWJEMENHZ0dla2JuNVl1akZmREctcUlvNG14VHhpd2hfZWpZMjk5SXNJUkNycUx1S2ZiUG5Tbkk?oc=5\" target=\"_blank\">Planning The Perfect Euro Summer Is Easy, If You Use These Travel Ti",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xYzZYQV9DZWp4WmFvQkljNlpqaTNZQkFCNDV0cHJNVndFNDNhc21CUWJEMENHZ0dla2JuNVl1akZmREctcUlvNG14VHhpd2hfZWpZMjk5SXNJUkNycUx1S2ZiUG5Tbkk?oc=5",
+      "score": 82.8,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "travel",
       "region": "AU",
-      "first_seen": "2026-12-17T05:40:27+00:00",
+      "first_seen": "2026-12-17T12:51:50+00:00",
+      "raw_samples": [
+        {
+          "published": "Thu, 17 Dec 2026 01:10:00 GMT",
+          "source": "Refinery29"
+        }
+      ]
+    },
+    {
+      "id": "199c1653adbe",
+      "title": "From Sound Tourism to Analog Breaks—These Are the Travel Trends for 2027 - National Geographic",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNMENkclNKUEZYZFJpcWFRMHlJOGtjeUNHUjg2cmUzQ3daRlN2WTJBVV9rT1JHbEVrRDNEbVFTMEdraDZmT0ZYbjk2bzMzdkNwOXVkWUhxNTFGSlE0WVl0SDh5R25YeThfWGp3UVBDd0w0bWdZT283bVotYi02SmlYQlp6YXVPNGM?oc=5\" target=\"_blank\">From Sound Tourism to An",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMENkclNKUEZYZFJpcWFRMHlJOGtjeUNHUjg2cmUzQ3daRlN2WTJBVV9rT1JHbEVrRDNEbVFTMEdraDZmT0ZYbjk2bzMzdkNwOXVkWUhxNTFGSlE0WVl0SDh5R25YeThfWGp3UVBDd0w0bWdZT283bVotYi02SmlYQlp6YXVPNGM?oc=5",
+      "score": 79.2,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "AU",
+      "first_seen": "2026-12-17T12:51:50+00:00",
+      "raw_samples": [
+        {
+          "published": "Thu, 17 Dec 2026 09:05:57 GMT",
+          "source": "National Geographic"
+        }
+      ]
+    },
+    {
+      "id": "4ce0a22f5c7c",
+      "title": "AFL Tickets on sale today for two huge Territory showdowns - Tourism and Events NT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPd01KeUs5NUNNdzNUenNJRTEwRk0xb1pfZXhLZV9VNDRpSjlhUk1PTWlpa2s2WnBiMEhkaVRLeFdNX0o5SnZvVzgxeTJMUnNYVWYtdmNqTWUyMklkazZPemw5Tnl3ZF9Vc0RzMmo2MFhTeVNkNU56N2RhU2dRREVZeS1kVTA4VU1OVEQzYjkxZ1ZKM0c3bm1OTVpxREhUdERaT1ZZ?oc=5\" tar",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd01KeUs5NUNNdzNUenNJRTEwRk0xb1pfZXhLZV9VNDRpSjlhUk1PTWlpa2s2WnBiMEhkaVRLeFdNX0o5SnZvVzgxeTJMUnNYVWYtdmNqTWUyMklkazZPemw5Tnl3ZF9Vc0RzMmo2MFhTeVNkNU56N2RhU2dRREVZeS1kVTA4VU1OVEQzYjkxZ1ZKM0c3bm1OTVpxREhUdERaT1ZZ?oc=5",
+      "score": 75.6,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "AU",
+      "first_seen": "2026-12-17T12:51:50+00:00",
       "raw_samples": [
         {
           "published": "Thu, 17 Dec 2026 00:32:42 GMT",
@@ -47,18 +107,38 @@
       ]
     },
     {
-      "id": "bd96806ea9f4",
-      "title": "Bells Rapids bridge replacement to support local tourism and jobs - Western Australian Government",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQalc1Z0x2OEJ5T0cwLS1IcVNHSFhtdEtpMUotOEFsTkhLT2V3cXBqM2psUzlRWUpwRnNYVXcxN0RCY19nOFJyWnVRVFg3aG1QZklheEJmS3FnRW1iVWtmanFpa2lCMk12UTVURUJsYldfQ1hZQTJHb0I1SDBXVEoxQU5FeXVHcThpdWVELUhLSVVYcjliRmZlX2NpNEh0aWFhaEJ2WWJqRHdFRU",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQalc1Z0x2OEJ5T0cwLS1IcVNHSFhtdEtpMUotOEFsTkhLT2V3cXBqM2psUzlRWUpwRnNYVXcxN0RCY19nOFJyWnVRVFg3aG1QZklheEJmS3FnRW1iVWtmanFpa2lCMk12UTVURUJsYldfQ1hZQTJHb0I1SDBXVEoxQU5FeXVHcThpdWVELUhLSVVYcjliRmZlX2NpNEh0aWFhaEJ2WWJqRHdFRUlJZnc?oc=5",
-      "score": 82.8,
+      "id": "6fa4b5eae459",
+      "title": "Luxury Escapes signs first 3-year MOU with Singapore Tourism Board - Karryon",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTFBMU0g4THdsZmNOMnV1NVkyOGJJVUIyek5iSFpyUjJqUFRBQmZPajR2cHFjdk1za1VEY0JWeXdQOFMxdmpucHJRMHBudk9WYWlQdzhEUl9fb0pZX0VJZnppd1BWZDBDN1FwbmxIWGxmOExMMjlLRjc2enlzYko?oc=5\" target=\"_blank\">Luxury Escapes signs first 3-year MOU wi",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMU0g4THdsZmNOMnV1NVkyOGJJVUIyek5iSFpyUjJqUFRBQmZPajR2cHFjdk1za1VEY0JWeXdQOFMxdmpucHJRMHBudk9WYWlQdzhEUl9fb0pZX0VJZnppd1BWZDBDN1FwbmxIWGxmOExMMjlLRjc2enlzYko?oc=5",
+      "score": 72.0,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "travel",
       "region": "AU",
-      "first_seen": "2026-12-17T05:40:27+00:00",
+      "first_seen": "2026-12-17T12:51:50+00:00",
+      "raw_samples": [
+        {
+          "published": "Thu, 17 Dec 2026 08:00:46 GMT",
+          "source": "Karryon"
+        }
+      ]
+    },
+    {
+      "id": "bd96806ea9f4",
+      "title": "Bells Rapids bridge replacement to support local tourism and jobs - Western Australian Government",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQalc1Z0x2OEJ5T0cwLS1IcVNHSFhtdEtpMUotOEFsTkhLT2V3cXBqM2psUzlRWUpwRnNYVXcxN0RCY19nOFJyWnVRVFg3aG1QZklheEJmS3FnRW1iVWtmanFpa2lCMk12UTVURUJsYldfQ1hZQTJHb0I1SDBXVEoxQU5FeXVHcThpdWVELUhLSVVYcjliRmZlX2NpNEh0aWFhaEJ2WWJqRHdFRU",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQalc1Z0x2OEJ5T0cwLS1IcVNHSFhtdEtpMUotOEFsTkhLT2V3cXBqM2psUzlRWUpwRnNYVXcxN0RCY19nOFJyWnVRVFg3aG1QZklheEJmS3FnRW1iVWtmanFpa2lCMk12UTVURUJsYldfQ1hZQTJHb0I1SDBXVEoxQU5FeXVHcThpdWVELUhLSVVYcjliRmZlX2NpNEh0aWFhaEJ2WWJqRHdFRUlJZnc?oc=5",
+      "score": 68.4,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "AU",
+      "first_seen": "2026-12-17T12:51:50+00:00",
       "raw_samples": [
         {
           "published": "Thu, 17 Dec 2026 03:49:58 GMT",
@@ -71,14 +151,14 @@
       "title": "‘In two years of travel writing these are the top 50 things I’ve learned’ - Nine.com.au",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQZWh5ZUh0M3lmaFBYMnZPV25vRHJIelJYdlZTRjlpQ1hucE1GOWlLd0VNeFJhMXh3R195WDBtNWsweGJEQVhrNWNLMWpOUnY0WTdwY1pGWjdHSjFEeklodTFmR2NhWF9vZ3VGay1QODZsTGFzR3JvLUZacDJYaUg3QzJ3dUN3YUpidWNZRHpCRml2TkRaaENIQklOMlo5ZnkxT3VONnVCT1pyNj",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZWh5ZUh0M3lmaFBYMnZPV25vRHJIelJYdlZTRjlpQ1hucE1GOWlLd0VNeFJhMXh3R195WDBtNWsweGJEQVhrNWNLMWpOUnY0WTdwY1pGWjdHSjFEeklodTFmR2NhWF9vZ3VGay1QODZsTGFzR3JvLUZacDJYaUg3QzJ3dUN3YUpidWNZRHpCRml2TkRaaENIQklOMlo5ZnkxT3VONnVCT1pyNjktakJ6d3NFOWd4WWN3aHVKQkZaSDJzaXNxSzJ3TG9sU0g?oc=5",
-      "score": 79.2,
+      "score": 64.8,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "travel",
       "region": "AU",
-      "first_seen": "2026-12-17T05:40:27+00:00",
+      "first_seen": "2026-12-17T12:51:50+00:00",
       "raw_samples": [
         {
           "published": "Wed, 16 Dec 2026 23:11:21 GMT",
@@ -87,90 +167,10 @@
       ]
     },
     {
-      "id": "94e6303dd5e2",
-      "title": "Planning The Perfect Euro Summer Is Easy, If You Use These Travel Tips - Refinery29",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xYzZYQV9DZWp4WmFvQkljNlpqaTNZQkFCNDV0cHJNVndFNDNhc21CUWJEMENHZ0dla2JuNVl1akZmREctcUlvNG14VHhpd2hfZWpZMjk5SXNJUkNycUx1S2ZiUG5Tbkk?oc=5\" target=\"_blank\">Planning The Perfect Euro Summer Is Easy, If You Use These Travel Ti",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xYzZYQV9DZWp4WmFvQkljNlpqaTNZQkFCNDV0cHJNVndFNDNhc21CUWJEMENHZ0dla2JuNVl1akZmREctcUlvNG14VHhpd2hfZWpZMjk5SXNJUkNycUx1S2ZiUG5Tbkk?oc=5",
-      "score": 75.6,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "AU",
-      "first_seen": "2026-12-17T05:40:27+00:00",
-      "raw_samples": [
-        {
-          "published": "Thu, 17 Dec 2026 01:10:00 GMT",
-          "source": "Refinery29"
-        }
-      ]
-    },
-    {
-      "id": "c2e100060337",
-      "title": "Councils Seek EOIs for Lake Illawarra Tourism Expo - Mirage News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbmdJOW5WVDBpMXp2ck93WmJwRDliMEZQdmt4bTQ0dGh1RFl2ajU2M2RVSXVkNDhXMF9qMHhrSzNiZXU0SEpkYmZuUWdBTEtnSk5ZWFZOZFVScFlTZzAzdm15VDNCVzhRTFQxY1BBUmkzYm53NHRPWHVKeW1VMmg3NTMtbk1wU3Bx?oc=5\" target=\"_blank\">Councils Seek EOIs for ",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbmdJOW5WVDBpMXp2ck93WmJwRDliMEZQdmt4bTQ0dGh1RFl2ajU2M2RVSXVkNDhXMF9qMHhrSzNiZXU0SEpkYmZuUWdBTEtnSk5ZWFZOZFVScFlTZzAzdm15VDNCVzhRTFQxY1BBUmkzYm53NHRPWHVKeW1VMmg3NTMtbk1wU3Bx?oc=5",
-      "score": 72.0,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "AU",
-      "first_seen": "2026-12-17T05:40:27+00:00",
-      "raw_samples": [
-        {
-          "published": "Thu, 17 Dec 2026 03:31:00 GMT",
-          "source": "Mirage News"
-        }
-      ]
-    },
-    {
-      "id": "56e0d834c019",
-      "title": "How QantasLink industrial action could impact your domestic Christmas travel - SBS",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPWmZ0d0wyYVNWT2Q4N0pwTTU3cHVhZWZ1bXZpRzZkci16b2ZzRGdnbG5Pd2dJbl9Qb0doNk9rWGI4RUtHMFgwVGprX1dCZUs4MThLMm41X3BoQ1pDbENoeE8wVU92QjZHVmJNbzFYSkRlYUFuaUNNams2dWtXaU9EN1k0dW9vMXZVeUZaRkZXQmJPQ2xRVDBTZGhCRWo5LThGS3RRVGt5ckxoQl",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWmZ0d0wyYVNWT2Q4N0pwTTU3cHVhZWZ1bXZpRzZkci16b2ZzRGdnbG5Pd2dJbl9Qb0doNk9rWGI4RUtHMFgwVGprX1dCZUs4MThLMm41X3BoQ1pDbENoeE8wVU92QjZHVmJNbzFYSkRlYUFuaUNNams2dWtXaU9EN1k0dW9vMXZVeUZaRkZXQmJPQ2xRVDBTZGhCRWo5LThGS3RRVGt5ckxoQlh1bXJIX1d5eWRiSDJscE1QRDB5NA?oc=5",
-      "score": 68.4,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "AU",
-      "first_seen": "2026-12-17T05:40:27+00:00",
-      "raw_samples": [
-        {
-          "published": "Thu, 17 Dec 2026 03:06:57 GMT",
-          "source": "SBS"
-        }
-      ]
-    },
-    {
-      "id": "1d08f56b7848",
-      "title": "The human firewall: How cybercrime could reshape the role of travel advisors - Karryon",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZTZGOUNZR01HY3FvMVhNM2pyaTYtNVNYR29RWkRZNF9WT3pTWlRzWGhjZzBsT1RqN3NZaXE0d0xLVDZ4TE9wajZPUG1qd0ZxdzBid2ctUHliaTVXeGRfcTBKQ0ZqU3FDVFM2dW1lSFUxQ3ZqYlV0YzRpTGs5S0wyekkwZHpwdTV0a25B?oc=5\" target=\"_blank\">The human firewall:",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZTZGOUNZR01HY3FvMVhNM2pyaTYtNVNYR29RWkRZNF9WT3pTWlRzWGhjZzBsT1RqN3NZaXE0d0xLVDZ4TE9wajZPUG1qd0ZxdzBid2ctUHliaTVXeGRfcTBKQ0ZqU3FDVFM2dW1lSFUxQ3ZqYlV0YzRpTGs5S0wyekkwZHpwdTV0a25B?oc=5",
-      "score": 64.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "AU",
-      "first_seen": "2026-12-17T05:40:27+00:00",
-      "raw_samples": [
-        {
-          "published": "Thu, 17 Dec 2026 03:30:51 GMT",
-          "source": "Karryon"
-        }
-      ]
-    },
-    {
-      "id": "7372776ef806",
-      "title": "How environmental concern has reshaped tourism research over three decades - Phys.org",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE93aVpRcU9HTVpKUkVWOTZPNlptdWI5OTBvLXVxeVRLNGhkdmVVTlY1V3o0elIyeTNBSjMzc0x5YzNKaVotbWZ4VElVd3Y1b1VybFZmb1VWdHQzQlVpVVVMTnN5TU53ZlRiUTFkVHBpOUpRbUZNNkdtbFlLSzdGUQ?oc=5\" target=\"_blank\">How environmental concern has reshape",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93aVpRcU9HTVpKUkVWOTZPNlptdWI5OTBvLXVxeVRLNGhkdmVVTlY1V3o0elIyeTNBSjMzc0x5YzNKaVotbWZ4VElVd3Y1b1VybFZmb1VWdHQzQlVpVVVMTnN5TU53ZlRiUTFkVHBpOUpRbUZNNkdtbFlLSzdGUQ?oc=5",
+      "id": "778ad842aa98",
+      "title": "10 Korean Tourism Award winners include beach, fireworks display - Korea.net",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1hSEFXRl90OVBJZDgzQ0ladEpqQnotVlFkMXpUWFZldU1lRDlrVXBsQVgtcERCNkNhUWlFeFJmSGRmSFNlWmozeTVpUDQxaVFtWnlhRTVnODRTRXpaSlM1YmFDTGp1TzdGVUhfdzl2SEJKdw?oc=5\" target=\"_blank\">10 Korean Tourism Award winners include beach, firewo",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hSEFXRl90OVBJZDgzQ0ladEpqQnotVlFkMXpUWFZldU1lRDlrVXBsQVgtcERCNkNhUWlFeFJmSGRmSFNlWmozeTVpUDQxaVFtWnlhRTVnODRTRXpaSlM1YmFDTGp1TzdGVUhfdzl2SEJKdw?oc=5",
       "score": 61.2,
       "sources": [
         "google_news"
@@ -178,11 +178,51 @@
       "source_count": 1,
       "niche": "travel",
       "region": "AU",
-      "first_seen": "2026-12-17T05:40:27+00:00",
+      "first_seen": "2026-12-17T12:51:50+00:00",
       "raw_samples": [
         {
-          "published": "Thu, 17 Dec 2026 01:40:01 GMT",
-          "source": "Phys.org"
+          "published": "Thu, 17 Dec 2026 09:34:38 GMT",
+          "source": "Korea.net"
+        }
+      ]
+    },
+    {
+      "id": "ad29dfabcf88",
+      "title": "Indie Campers drives closer to Tourism Holdings buyout - The Australian",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcXFsallPSVpVQUxsZEVSZzdHUl9pOUxhRGdSZFVFbFhPcEx5SjM3U3VabERRbjFIM0o3dkZEckx3WXdKa0FBLUpfUHFNRlZvQTZoX2tsMHJQUEdYRC1oNnBWdWk4WFZEX0VnTmVKU0tPMEY3cmh3Y0hPcHBKLVJrNlEyVE0wQU1xMVZncGd4SmNiUlBwNEFkZWRldDRWSWx2SHdhYWdBWC1nek",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcXFsallPSVpVQUxsZEVSZzdHUl9pOUxhRGdSZFVFbFhPcEx5SjM3U3VabERRbjFIM0o3dkZEckx3WXdKa0FBLUpfUHFNRlZvQTZoX2tsMHJQUEdYRC1oNnBWdWk4WFZEX0VnTmVKU0tPMEY3cmh3Y0hPcHBKLVJrNlEyVE0wQU1xMVZncGd4SmNiUlBwNEFkZWRldDRWSWx2SHdhYWdBWC1nek1YSlBmc0JTTlBuV3pSNUtrQjRnV3A5Y0xaTU5EQ0JJbTVhOG5PaHNDSVptQ01OVFVmdzFicTM3S0dFaEJlYnphczNzTW51b0ZCcmFLeUZ3?oc=5",
+      "score": 57.6,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "AU",
+      "first_seen": "2026-12-17T12:51:50+00:00",
+      "raw_samples": [
+        {
+          "published": "Thu, 17 Dec 2026 08:35:34 GMT",
+          "source": "The Australian"
+        }
+      ]
+    },
+    {
+      "id": "c52085a1fb11",
+      "title": "What Do Helloworld Travel's (ASX:HLO) FY26 Results and FY27 Guidance Mean for the Travel Group? - Kalkine",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPYllBeVB6cG9NS3ZRZmk3SFZSYVdGWWRDUlk4QnliMVJLRjh0LU1vUE9fZy13Tk1YY2RpdVVoYlFNRmNlYmNoenI4bmhyTmRHVGVLRG9yM3VTcmlKU1pTWE5ISDVOakIwRERCWHdCc0pLU2twel81T0RmRVAyaGJOV1VBaGREaGhkNGp2THl4MThMbEZpNHhvV3lNaXpRejRMU0JIMVZteVFHVU",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYllBeVB6cG9NS3ZRZmk3SFZSYVdGWWRDUlk4QnliMVJLRjh0LU1vUE9fZy13Tk1YY2RpdVVoYlFNRmNlYmNoenI4bmhyTmRHVGVLRG9yM3VTcmlKU1pTWE5ISDVOakIwRERCWHdCc0pLU2twel81T0RmRVAyaGJOV1VBaGREaGhkNGp2THl4MThMbEZpNHhvV3lNaXpRejRMU0JIMVZteVFHVUtObEExZjdPTGw3TXJJb2xqZTJVQW1CbThkLWc?oc=5",
+      "score": 54.0,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "AU",
+      "first_seen": "2026-12-17T12:51:50+00:00",
+      "raw_samples": [
+        {
+          "published": "Thu, 17 Dec 2026 09:12:00 GMT",
+          "source": "Kalkine"
         }
       ]
     },
@@ -191,14 +231,14 @@
       "title": "Australians travelled more in 2026 despite airfare hikes - ABC News & Headlines – Australian Broadcasting Corporation",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWnBZVlBZcS1ZaTNXclRVeHNTczVYLTdfUWdxZU52RUdGbDNkbndobm56ZnRwX2pZbVlfYk16ak9ydHpVQUl5MWRHZDROdHhVQ1JWT0hpR2RCS2tIYU9BczVyNGswV2tKWXFuYjNITjZTZnFTZWg2RVRFdEpUdGp2YkFPVzRYMjJxZ1ZfUklwMlo3bjEwQVFMdTNfOHhVN3BxSVoxWmdGdllNQU",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWnBZVlBZcS1ZaTNXclRVeHNTczVYLTdfUWdxZU52RUdGbDNkbndobm56ZnRwX2pZbVlfYk16ak9ydHpVQUl5MWRHZDROdHhVQ1JWT0hpR2RCS2tIYU9BczVyNGswV2tKWXFuYjNITjZTZnFTZWg2RVRFdEpUdGp2YkFPVzRYMjJxZ1ZfUklwMlo3bjEwQVFMdTNfOHhVN3BxSVoxWmdGdllNQUU?oc=5",
-      "score": 57.6,
+      "score": 50.4,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "travel",
       "region": "AU",
-      "first_seen": "2026-12-17T05:40:27+00:00",
+      "first_seen": "2026-12-17T12:51:50+00:00",
       "raw_samples": [
         {
           "published": "Tue, 15 Dec 2026 18:00:00 GMT",
@@ -207,50 +247,10 @@
       ]
     },
     {
-      "id": "d243ccd9c314",
-      "title": "Broadening China's tourism appeal - chinadailyhk",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NVXRtcTcwSE9WZ0FMbEJ4ZGtlM3V2MjlZcnNfQXhFYXR4QTlxNi1pYUFHRm94VVRsT1FORWZXbnc4S2NMZDVpWUVBbXJYUWd1WUFEV3B3ZjU?oc=5\" target=\"_blank\">Broadening China's tourism appeal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">chinadailyhk</fon",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NVXRtcTcwSE9WZ0FMbEJ4ZGtlM3V2MjlZcnNfQXhFYXR4QTlxNi1pYUFHRm94VVRsT1FORWZXbnc4S2NMZDVpWUVBbXJYUWd1WUFEV3B3ZjU?oc=5",
-      "score": 54.0,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "AU",
-      "first_seen": "2026-12-17T05:40:27+00:00",
-      "raw_samples": [
-        {
-          "published": "Thu, 17 Dec 2026 02:48:17 GMT",
-          "source": "chinadailyhk"
-        }
-      ]
-    },
-    {
-      "id": "286eab18d49d",
-      "title": "Tourism Queensland rethinks approach to destination marketing - AdNews",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOb1lGVFNSTVkwbDdrYmtPMXcybXl5M2gwOUdlU2k4cVRQUGdPc2FvODcxYmdlTkNEM2E2bHptSndSdnUwYVNERkhHdnRMc0NfV3dBZDRRQXh2aWxwSzZFS21KcDdKWXRCTlpKbWpxd2dFODZYNVY3b0xSbjdtTlBkcnFyNF9DYVBCRTE4QkZsWUMtdHZMN2x3?oc=5\" target=\"_blank\">Tou",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOb1lGVFNSTVkwbDdrYmtPMXcybXl5M2gwOUdlU2k4cVRQUGdPc2FvODcxYmdlTkNEM2E2bHptSndSdnUwYVNERkhHdnRMc0NfV3dBZDRRQXh2aWxwSzZFS21KcDdKWXRCTlpKbWpxd2dFODZYNVY3b0xSbjdtTlBkcnFyNF9DYVBCRTE4QkZsWUMtdHZMN2x3?oc=5",
-      "score": 50.4,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "AU",
-      "first_seen": "2026-12-17T05:40:27+00:00",
-      "raw_samples": [
-        {
-          "published": "Wed, 16 Dec 2026 19:54:45 GMT",
-          "source": "AdNews"
-        }
-      ]
-    },
-    {
-      "id": "a322dfe9be6f",
-      "title": "Ukraine war briefing: US envoys Witkoff and Kushner travel to Belarus to witness prisoner exchange - The Guardian",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTXJkTUctLUpDZzN1VEo0eDRNVTVFSkh3SjItRHpFS1lEZHBtMUhIa0RqMVNhQVRvRXoyZFJSbE81Sm5ZQ0F4cU5ab1k2QXE5WkNmczJjTGlXemR0dDRicEJzeGM0MzlDMFBMcnNMdXNiN1MwVFluWjE2V2FOVlNiZk90UG53ME5sYktQR19VeWhlM2pNNWlBVnNLQUw0QmtvYjlMd0o3TEd4WH",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTXJkTUctLUpDZzN1VEo0eDRNVTVFSkh3SjItRHpFS1lEZHBtMUhIa0RqMVNhQVRvRXoyZFJSbE81Sm5ZQ0F4cU5ab1k2QXE5WkNmczJjTGlXemR0dDRicEJzeGM0MzlDMFBMcnNMdXNiN1MwVFluWjE2V2FOVlNiZk90UG53ME5sYktQR19VeWhlM2pNNWlBVnNLQUw0QmtvYjlMd0o3TEd4WHBOSExIYWszNUtsWlVpVHlvdU12VnAwVHpsWGpYZTZ1S2g5XzNrVEs2VEhzWV9UdTg?oc=5",
+      "id": "c2e100060337",
+      "title": "Councils Seek EOIs for Lake Illawarra Tourism Expo - Mirage News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbmdJOW5WVDBpMXp2ck93WmJwRDliMEZQdmt4bTQ0dGh1RFl2ajU2M2RVSXVkNDhXMF9qMHhrSzNiZXU0SEpkYmZuUWdBTEtnSk5ZWFZOZFVScFlTZzAzdm15VDNCVzhRTFQxY1BBUmkzYm53NHRPWHVKeW1VMmg3NTMtbk1wU3Bx?oc=5\" target=\"_blank\">Councils Seek EOIs for ",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbmdJOW5WVDBpMXp2ck93WmJwRDliMEZQdmt4bTQ0dGh1RFl2ajU2M2RVSXVkNDhXMF9qMHhrSzNiZXU0SEpkYmZuUWdBTEtnSk5ZWFZOZFVScFlTZzAzdm15VDNCVzhRTFQxY1BBUmkzYm53NHRPWHVKeW1VMmg3NTMtbk1wU3Bx?oc=5",
       "score": 46.8,
       "sources": [
         "google_news"
@@ -258,19 +258,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "AU",
-      "first_seen": "2026-12-17T05:40:27+00:00",
+      "first_seen": "2026-12-17T12:51:50+00:00",
       "raw_samples": [
         {
-          "published": "Thu, 17 Dec 2026 04:18:00 GMT",
-          "source": "The Guardian"
+          "published": "Thu, 17 Dec 2026 03:31:00 GMT",
+          "source": "Mirage News"
         }
       ]
     },
     {
-      "id": "72ef51ab219a",
-      "title": "Citigroup Discloses Initial Substantial Holding of 5.0030% in Flight Centre Travel Group - Kalkine",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQWnFkSzJDbnZ1ck9OSmsya1E0c0J5aWlyakk4OWxYam9tMUNVZXdhMnN3cVpGZm1abEIzTmRGaGJmZzVUUVFkaUREOG41VkdmM0dMYVZtWWtwZkJ6YlBiaExwZ2g0SDVCdndtbHJkcDlCaFdFX1pGYVNRZjhyWXRXZzBFb2tva0k3MW9KNGpkcGZYT1N4Z0VNSjNhaDhxUzhCZnpISEZWeVBpNl",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWnFkSzJDbnZ1ck9OSmsya1E0c0J5aWlyakk4OWxYam9tMUNVZXdhMnN3cVpGZm1abEIzTmRGaGJmZzVUUVFkaUREOG41VkdmM0dMYVZtWWtwZkJ6YlBiaExwZ2g0SDVCdndtbHJkcDlCaFdFX1pGYVNRZjhyWXRXZzBFb2tva0k3MW9KNGpkcGZYT1N4Z0VNSjNhaDhxUzhCZnpISEZWeVBpNldEaGM1OG1icU15eTNUaHZMZ0VsQ0swc1BqSU9B?oc=5",
+      "id": "b0d5df8cdb9a",
+      "title": "Hong Kong Tourism Board turns family trip into agent incentive - travelweekly.com.au",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQWTM1SEo1clJwQlk3d3FoLURsZFRGNDhXZThLN3g5N3Z3djJMalVFaU5mQUREMWs4Wi1faHFtRzBwWnFmMEcyVzE3M1JBZENkcGk2SXNtaFdOUmFjV2ZfNUJQX01Td0NrZlFTSExSTzdsRl81ank1cUNWZGhhbVpFZ1VXYTNHU1BMZjdjd3Z4T0d1eWRwakE?oc=5\" target=\"_blank\">Hong",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWTM1SEo1clJwQlk3d3FoLURsZFRGNDhXZThLN3g5N3Z3djJMalVFaU5mQUREMWs4Wi1faHFtRzBwWnFmMEcyVzE3M1JBZENkcGk2SXNtaFdOUmFjV2ZfNUJQX01Td0NrZlFTSExSTzdsRl81ank1cUNWZGhhbVpFZ1VXYTNHU1BMZjdjd3Z4T0d1eWRwakE?oc=5",
       "score": 43.2,
       "sources": [
         "google_news"
@@ -278,19 +278,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "AU",
-      "first_seen": "2026-12-17T05:40:27+00:00",
+      "first_seen": "2026-12-17T12:51:50+00:00",
       "raw_samples": [
         {
-          "published": "Thu, 17 Dec 2026 05:21:03 GMT",
-          "source": "Kalkine"
+          "published": "Wed, 16 Dec 2026 23:09:30 GMT",
+          "source": "travelweekly.com.au"
         }
       ]
     },
     {
-      "id": "2f2b07d3eee4",
-      "title": "Hackers breach NIB travel insurance business, access customer data - AFR",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQTHZJYWlBVVZ4STZGM2I1T1cyc1l0NnhHbGIyNERqTy1kNjZxaVR6SkVySnZfdHZhYkp5ZHltSlU3NHE1TVoyakpkdUsyR0ZnaGN3MzZsR2hrR0M3YndJczFNb1hnd3BfVUZxWUtEanB5VlZtLVBITGNJQWVqamhTdDAwbHJidlRWS2VlTDh0aU44M3N0NlowMlJZT0V2R0dnMWFabmNxMm1Jcj",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTHZJYWlBVVZ4STZGM2I1T1cyc1l0NnhHbGIyNERqTy1kNjZxaVR6SkVySnZfdHZhYkp5ZHltSlU3NHE1TVoyakpkdUsyR0ZnaGN3MzZsR2hrR0M3YndJczFNb1hnd3BfVUZxWUtEanB5VlZtLVBITGNJQWVqamhTdDAwbHJidlRWS2VlTDh0aU44M3N0NlowMlJZT0V2R0dnMWFabmNxMm1JcjhUVVhOMFJn?oc=5",
+      "id": "56e0d834c019",
+      "title": "How QantasLink industrial action could impact your domestic Christmas travel - SBS",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPWmZ0d0wyYVNWT2Q4N0pwTTU3cHVhZWZ1bXZpRzZkci16b2ZzRGdnbG5Pd2dJbl9Qb0doNk9rWGI4RUtHMFgwVGprX1dCZUs4MThLMm41X3BoQ1pDbENoeE8wVU92QjZHVmJNbzFYSkRlYUFuaUNNams2dWtXaU9EN1k0dW9vMXZVeUZaRkZXQmJPQ2xRVDBTZGhCRWo5LThGS3RRVGt5ckxoQl",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWmZ0d0wyYVNWT2Q4N0pwTTU3cHVhZWZ1bXZpRzZkci16b2ZzRGdnbG5Pd2dJbl9Qb0doNk9rWGI4RUtHMFgwVGprX1dCZUs4MThLMm41X3BoQ1pDbENoeE8wVU92QjZHVmJNbzFYSkRlYUFuaUNNams2dWtXaU9EN1k0dW9vMXZVeUZaRkZXQmJPQ2xRVDBTZGhCRWo5LThGS3RRVGt5ckxoQlh1bXJIX1d5eWRiSDJscE1QRDB5NA?oc=5",
       "score": 39.6,
       "sources": [
         "google_news"
@@ -298,19 +298,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "AU",
-      "first_seen": "2026-12-17T05:40:27+00:00",
+      "first_seen": "2026-12-17T12:51:50+00:00",
       "raw_samples": [
         {
-          "published": "Tue, 15 Dec 2026 08:01:00 GMT",
-          "source": "AFR"
+          "published": "Thu, 17 Dec 2026 03:06:57 GMT",
+          "source": "SBS"
         }
       ]
     },
     {
-      "id": "aa9833c68fc3",
-      "title": "Embrace slow travel on The Canadian train - The Daily Advertiser",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPSHlyMWZGZGNYeXAtYS13dS04WnhSX1lPcF9IRkl2Q0Q0QTRzTHRaTlQxNDNlY3dwN3R1ZFNWLTdsRDdUTEpPRXg2NjA4MTlFZ2FTeHZEeGZRUTVJVHB2bGdaVjROcG9jOFhGWjJoQldXTjNmYVBsM2YzaGZoeFVPa2FEeXUzc2lLSUYzZFA2XzVfNS1GSHNyMzN2MU4tQTg?oc=5\" target=\"",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSHlyMWZGZGNYeXAtYS13dS04WnhSX1lPcF9IRkl2Q0Q0QTRzTHRaTlQxNDNlY3dwN3R1ZFNWLTdsRDdUTEpPRXg2NjA4MTlFZ2FTeHZEeGZRUTVJVHB2bGdaVjROcG9jOFhGWjJoQldXTjNmYVBsM2YzaGZoeFVPa2FEeXUzc2lLSUYzZFA2XzVfNS1GSHNyMzN2MU4tQTg?oc=5",
+      "id": "698d9bba1009",
+      "title": "Tourism Holdings (ASX:THL): What Does the December Exclusivity Deal Mean for Its Takeover Process? - Kalkine",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQSVY1TjdJck1mRXBHMkROdC1TN0hRNlRlcURwMDU2VVpyVVRIZklxcGEtQk5XMzNXaWc4S2VsT2t3XzNrRVItVEN0NHhZUG04Q0dhQi1ndldlSzRtbEN4SlB3MHBWN2Q1bHhCRmRsbHZGLVZMN0JSYmtYdDNtdE8xLWFBLVRDV0ZUamU5UUJteE56WlpSVmJTbWdGb0RCZHJDelpkdm1QeHY4Yl",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSVY1TjdJck1mRXBHMkROdC1TN0hRNlRlcURwMDU2VVpyVVRIZklxcGEtQk5XMzNXaWc4S2VsT2t3XzNrRVItVEN0NHhZUG04Q0dhQi1ndldlSzRtbEN4SlB3MHBWN2Q1bHhCRmRsbHZGLVZMN0JSYmtYdDNtdE8xLWFBLVRDV0ZUamU5UUJteE56WlpSVmJTbWdGb0RCZHJDelpkdm1QeHY4YlpNNEYzelFJd0l1Qjh0aHhSQlBwRWpCbGhyTlBJ?oc=5",
       "score": 36.0,
       "sources": [
         "google_news"
@@ -318,11 +318,11 @@
       "source_count": 1,
       "niche": "travel",
       "region": "AU",
-      "first_seen": "2026-12-17T05:40:27+00:00",
+      "first_seen": "2026-12-17T12:51:50+00:00",
       "raw_samples": [
         {
-          "published": "Thu, 17 Dec 2026 03:19:00 GMT",
-          "source": "The Daily Advertiser"
+          "published": "Thu, 17 Dec 2026 09:40:00 GMT",
+          "source": "Kalkine"
         }
       ]
     },
@@ -338,7 +338,7 @@
       "source_count": 1,
       "niche": "travel",
       "region": "AU",
-      "first_seen": "2026-12-17T05:40:27+00:00",
+      "first_seen": "2026-12-17T12:51:50+00:00",
       "raw_samples": [
         {
           "published": "Thu, 17 Dec 2026 02:38:37 GMT",
@@ -347,10 +347,10 @@
       ]
     },
     {
-      "id": "156cc196ea28",
-      "title": "Bells Rapids Bridge Replacement to Boost Tourism, Jobs - Mirage News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOSTZmQmYxaU9QZEZXdG4xNnJWMU9XUFlyM3BRUUFkTWc3NFdlZVItVHFheWxTMVZ0Z0xYeWlhcjlXRHpYcXg2ZFJFUmdrcW54UFlJZ1N1ZGNMTlBTQ29qem5MT0xxOXFoemJ2REtpNGRHanBZOEFQdS1Ld2tPZURMek53?oc=5\" target=\"_blank\">Bells Rapids Bridge Replacement",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSTZmQmYxaU9QZEZXdG4xNnJWMU9XUFlyM3BRUUFkTWc3NFdlZVItVHFheWxTMVZ0Z0xYeWlhcjlXRHpYcXg2ZFJFUmdrcW54UFlJZ1N1ZGNMTlBTQ29qem5MT0xxOXFoemJ2REtpNGRHanBZOEFQdS1Ld2tPZURMek53?oc=5",
+      "id": "131bf523fbd9",
+      "title": "Two months on: The real impact of GX Cambodia - travelweekly.com.au",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5Qei1QalN3cTIxeVZBOUpNcmdvSzA2LXNQTHZjRjUzZEJGYXA5dFFTVlNMRUdqZ2lDZklMeG5mQjQtX0FhM0tUMV9MbkJhdmlabkFudWFiNFF2WVh0LV94UUJGd3lYT3pxQ0NYQ1ZYMGdEZWtjT2t4LUNPanZ4dw?oc=5\" target=\"_blank\">Two months on: The real impact of GX ",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Qei1QalN3cTIxeVZBOUpNcmdvSzA2LXNQTHZjRjUzZEJGYXA5dFFTVlNMRUdqZ2lDZklMeG5mQjQtX0FhM0tUMV9MbkJhdmlabkFudWFiNFF2WVh0LV94UUJGd3lYT3pxQ0NYQ1ZYMGdEZWtjT2t4LUNPanZ4dw?oc=5",
       "score": 28.8,
       "sources": [
         "google_news"
@@ -358,19 +358,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "AU",
-      "first_seen": "2026-12-17T05:40:27+00:00",
+      "first_seen": "2026-12-17T12:51:50+00:00",
       "raw_samples": [
         {
-          "published": "Thu, 17 Dec 2026 02:27:00 GMT",
-          "source": "Mirage News"
+          "published": "Thu, 17 Dec 2026 00:45:11 GMT",
+          "source": "travelweekly.com.au"
         }
       ]
     },
     {
-      "id": "a70e48216b71",
-      "title": "Cyber-attacks affect NIB travel, NSW police website, Tafe and Legal Aid as hacking crisis continues - The Guardian",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRW9VYjVCOVJXamRoMW1YZzhzdDNwaDg0Z29rVkVvVFBMRG5FWmxUUE0wRXNRZmU3UjRKaElwWTJwMldrbkFrdkxBOHcwUEpwVUtrbkhmYU5uUTdCa3l6anllUU5CQlVVVGIxSElqb2llbjl0Tkt0UnVTNkllb0czd0hMNXFlX0hRalZSUUdQN1JHY1U4VTgxY1JDVGVvZ2FBYURQVEFWOUdxUz",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRW9VYjVCOVJXamRoMW1YZzhzdDNwaDg0Z29rVkVvVFBMRG5FWmxUUE0wRXNRZmU3UjRKaElwWTJwMldrbkFrdkxBOHcwUEpwVUtrbkhmYU5uUTdCa3l6anllUU5CQlVVVGIxSElqb2llbjl0Tkt0UnVTNkllb0czd0hMNXFlX0hRalZSUUdQN1JHY1U4VTgxY1JDVGVvZ2FBYURQVEFWOUdxUzdOX1lGcUY4ajFsVXc5?oc=5",
+      "id": "49abcad0b737",
+      "title": "Kelsian Group (ASX:KLS): What Changes After the Tourism Portfolio Exit? - Kalkine",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUk1PWFh2WEg2LXl4SEduX2M3TVU1QkV3eWJXX0xsUDR1WXVOd0NId1JIQmduWjNfTmtCTGVmWFI4X2dPQVU1VVJrUUo4VGY4cHlqRTdlWjlnelY1RFcySVBDaUNxUnIzWW8zVjdNSnRIWmFVNUc1X0RWd0kwdVVfRHRsM2VNcVA0Ul92S0lTTTJQbHRULWNiWlBMVDhwNEZYZ05fNjNnd3ZEdw",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUk1PWFh2WEg2LXl4SEduX2M3TVU1QkV3eWJXX0xsUDR1WXVOd0NId1JIQmduWjNfTmtCTGVmWFI4X2dPQVU1VVJrUUo4VGY4cHlqRTdlWjlnelY1RFcySVBDaUNxUnIzWW8zVjdNSnRIWmFVNUc1X0RWd0kwdVVfRHRsM2VNcVA0Ul92S0lTTTJQbHRULWNiWlBMVDhwNEZYZ05fNjNnd3ZEdw?oc=5",
       "score": 25.2,
       "sources": [
         "google_news"
@@ -378,19 +378,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "AU",
-      "first_seen": "2026-12-17T05:40:27+00:00",
+      "first_seen": "2026-12-17T12:51:50+00:00",
       "raw_samples": [
         {
-          "published": "Tue, 15 Dec 2026 08:12:00 GMT",
-          "source": "The Guardian"
+          "published": "Thu, 17 Dec 2026 09:40:00 GMT",
+          "source": "Kalkine"
         }
       ]
     },
     {
-      "id": "fafef8d667d5",
-      "title": "Unforgettable Travel has created an entire AI division - Karryon",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQZG1TeGt2Nmt0MjlqaVkwdmxTakg3SmpGbWlIbWU1T0VLTDM5UC1Kd1ZoZkdkQ2FnYmVGVUNuU2MxMnpRaWgwdV95UUl1VEk4WWN2Y3lQelB4UF9lQUpIeHhaYmlPQXhXNjFkbzZsYnpOVmp0SmkzOEN3NjJKR3JBSA?oc=5\" target=\"_blank\">Unforgettable Travel has created ",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZG1TeGt2Nmt0MjlqaVkwdmxTakg3SmpGbWlIbWU1T0VLTDM5UC1Kd1ZoZkdkQ2FnYmVGVUNuU2MxMnpRaWgwdV95UUl1VEk4WWN2Y3lQelB4UF9lQUpIeHhaYmlPQXhXNjFkbzZsYnpOVmp0SmkzOEN3NjJKR3JBSA?oc=5",
+      "id": "39bd3ba301ef",
+      "title": "What Do Corporate Travel Management's (ASX:CTD) FY26 Results Mean After Its Trading Suspension? - Kalkine",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQUm9adTFIUUJHQVBzVDU2ajhlNDN5RUZTUTh1ZTBkV214bjJZaDBZbHNJMFEwMVVmTk0xNXUzeE1XejA5bXNHX2dKSFFFTUQ2aW5zcVh6clFjQ3JFNUJWeVN2dXFaUGpOM28yN3VpWmJ5cERBaUw0MTZtRU5YV3VVZ2VuQ0lUd25DX1hBNTBudXhMUVN6VHBoYzRMSjFHWVMxb3dLS0dYTVl3QW",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUm9adTFIUUJHQVBzVDU2ajhlNDN5RUZTUTh1ZTBkV214bjJZaDBZbHNJMFEwMVVmTk0xNXUzeE1XejA5bXNHX2dKSFFFTUQ2aW5zcVh6clFjQ3JFNUJWeVN2dXFaUGpOM28yN3VpWmJ5cERBaUw0MTZtRU5YV3VVZ2VuQ0lUd25DX1hBNTBudXhMUVN6VHBoYzRMSjFHWVMxb3dLS0dYTVl3QWhVSktGUkQtSGcyRURVWHJHcDFxbm9zNjUwLXc?oc=5",
       "score": 21.6,
       "sources": [
         "google_news"
@@ -398,11 +398,11 @@
       "source_count": 1,
       "niche": "travel",
       "region": "AU",
-      "first_seen": "2026-12-17T05:40:27+00:00",
+      "first_seen": "2026-12-17T12:51:50+00:00",
       "raw_samples": [
         {
-          "published": "Thu, 17 Dec 2026 03:07:36 GMT",
-          "source": "Karryon"
+          "published": "Thu, 17 Dec 2026 09:12:00 GMT",
+          "source": "Kalkine"
         }
       ]
     }
