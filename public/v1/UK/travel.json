@@ -2,15 +2,15 @@
   "schema_version": 1,
   "niche": "travel",
   "region": "UK",
-  "generated_at": "2026-12-20T17:21:57+00:00",
+  "generated_at": "2026-12-20T21:38:05+00:00",
   "cache_ttl_hours": 6,
   "count": 20,
   "trends": [
     {
-      "id": "617a51563239",
-      "title": "‘It’s booming’: coach travel to step into its own this Christmas as rail services grind to a halt - The Guardian",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdC1PZWRBUzZKZHJCTUlRbktFRUNkc3pZT25KVXhWLXU0bFAtUHJjNDhibXd4U0txVkRjNm84QTl2ZHNubWhLajY4MmVacGE3V0VvZlFJLU1SSVdNQlowMmtKVXBiT3M4XzBVdWlOeHdud1dHRmZTMGJJbnN1WGdLTHh3SGxfcUZPWkowb29vZVRHSUd2ZGR4azhyUF9VRHV6b09UMWFla3NzOE",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdC1PZWRBUzZKZHJCTUlRbktFRUNkc3pZT25KVXhWLXU0bFAtUHJjNDhibXd4U0txVkRjNm84QTl2ZHNubWhLajY4MmVacGE3V0VvZlFJLU1SSVdNQlowMmtKVXBiT3M4XzBVdWlOeHdud1dHRmZTMGJJbnN1WGdLTHh3SGxfcUZPWkowb29vZVRHSUd2ZGR4azhyUF9VRHV6b09UMWFla3NzOEJfeWNPTzlaVGpnVDdkWW1IeGh2TzNCQWV2cGpxMktITUtXRkpGTmYyM2F5SQ?oc=5",
+      "id": "9688f51b0884",
+      "title": "Travel disruption expected as millions make their Christmas journeys - BBC",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWOHROZ0psaHZyLXlGbC1KeWZyZWxPV2pvS3ZTVXJkU2Zrc0ZteVBsWHltNUxOVkZhM1dvUmhrUThtT3UwbXAwZk0yYkgxdWx5LUUyYXpKNGJmWDg?oc=5\" target=\"_blank\">Travel disruption expected as millions make their Christmas journeys</a>&nbsp;&nbsp;",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWOHROZ0psaHZyLXlGbC1KeWZyZWxPV2pvS3ZTVXJkU2Zrc0ZteVBsWHltNUxOVkZhM1dvUmhrUThtT3UwbXAwZk0yYkgxdWx5LUUyYXpKNGJmWDg?oc=5",
       "score": 90.0,
       "sources": [
         "google_news"
@@ -18,7 +18,27 @@
       "source_count": 1,
       "niche": "travel",
       "region": "UK",
-      "first_seen": "2026-12-20T17:13:02+00:00",
+      "first_seen": "2026-12-20T21:29:14+00:00",
+      "raw_samples": [
+        {
+          "published": "Sun, 20 Dec 2026 17:12:21 GMT",
+          "source": "BBC"
+        }
+      ]
+    },
+    {
+      "id": "617a51563239",
+      "title": "‘It’s booming’: coach travel to step into its own this Christmas as rail services grind to a halt - The Guardian",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdC1PZWRBUzZKZHJCTUlRbktFRUNkc3pZT25KVXhWLXU0bFAtUHJjNDhibXd4U0txVkRjNm84QTl2ZHNubWhLajY4MmVacGE3V0VvZlFJLU1SSVdNQlowMmtKVXBiT3M4XzBVdWlOeHdud1dHRmZTMGJJbnN1WGdLTHh3SGxfcUZPWkowb29vZVRHSUd2ZGR4azhyUF9VRHV6b09UMWFla3NzOE",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdC1PZWRBUzZKZHJCTUlRbktFRUNkc3pZT25KVXhWLXU0bFAtUHJjNDhibXd4U0txVkRjNm84QTl2ZHNubWhLajY4MmVacGE3V0VvZlFJLU1SSVdNQlowMmtKVXBiT3M4XzBVdWlOeHdud1dHRmZTMGJJbnN1WGdLTHh3SGxfcUZPWkowb29vZVRHSUd2ZGR4azhyUF9VRHV6b09UMWFla3NzOEJfeWNPTzlaVGpnVDdkWW1IeGh2TzNCQWV2cGpxMktITUtXRkpGTmYyM2F5SQ?oc=5",
+      "score": 86.4,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "UK",
+      "first_seen": "2026-12-20T21:29:14+00:00",
       "raw_samples": [
         {
           "published": "Sun, 20 Dec 2026 10:00:00 GMT",
@@ -31,14 +51,14 @@
       "title": "My best and worst travel experiences of 2026 - The Telegraph",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPS196b2NVWFAxck1OeGZqWGVKR2VnZk9Cbl80SXBSOVFjZWNiM3pPYVZXN0FkWHYwN2hfMDNXSzNidlE2WmYwLURwQkhDMFBsaW5zS2loQlBvX3RGMkx3OWhiR19zNUR0YVRkR2tweVMzbk1UdWJIRFdkYjR5SGQtRTFOaWszOThCUjA0cERJTjZudw?oc=5\" target=\"_blank\">My best a",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS196b2NVWFAxck1OeGZqWGVKR2VnZk9Cbl80SXBSOVFjZWNiM3pPYVZXN0FkWHYwN2hfMDNXSzNidlE2WmYwLURwQkhDMFBsaW5zS2loQlBvX3RGMkx3OWhiR19zNUR0YVRkR2tweVMzbk1UdWJIRFdkYjR5SGQtRTFOaWszOThCUjA0cERJTjZudw?oc=5",
-      "score": 86.4,
+      "score": 82.8,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "travel",
       "region": "UK",
-      "first_seen": "2026-12-20T17:13:02+00:00",
+      "first_seen": "2026-12-20T21:29:14+00:00",
       "raw_samples": [
         {
           "published": "Sun, 20 Dec 2026 13:00:00 GMT",
@@ -51,14 +71,14 @@
       "title": "London is One of the World’s Must-Visit Travel Destinations in 2027 - Time Out Worldwide",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQajZFNnNTREpDNENMUXJLdW85MVgxS09BR3JfWkZvcXJoMEpVSHp1X1dpSUFKdFZ2QWFzYkNxQUMxWEhHNHpLYXlaMHlWVkF6ek0wUzBHcDdZX2NfUlFHbUdhWXV0VE51UjJHNlB0VDlidXJLbjhtWmJaLXhsNm5VRENVTDNIekN2TWNseGZsQkNpT0gxQUlnQ3BTU3plTEFCVHc?oc=5\" targ",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQajZFNnNTREpDNENMUXJLdW85MVgxS09BR3JfWkZvcXJoMEpVSHp1X1dpSUFKdFZ2QWFzYkNxQUMxWEhHNHpLYXlaMHlWVkF6ek0wUzBHcDdZX2NfUlFHbUdhWXV0VE51UjJHNlB0VDlidXJLbjhtWmJaLXhsNm5VRENVTDNIekN2TWNseGZsQkNpT0gxQUlnQ3BTU3plTEFCVHc?oc=5",
-      "score": 82.8,
+      "score": 79.2,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "travel",
       "region": "UK",
-      "first_seen": "2026-12-20T17:13:02+00:00",
+      "first_seen": "2026-12-20T21:29:14+00:00",
       "raw_samples": [
         {
           "published": "Sun, 20 Dec 2026 07:23:00 GMT",
@@ -71,26 +91,6 @@
       "title": "Huge storm threatening Christmas travel on US East Coast: What to know - Al Jazeera",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYXdNbVRZTm9hSllsYW5uYUg2TXN6Q1pFZU4zM3pUZURpLXJMVTBOVHJrMGd4dFNUTnZJWHZhZi1yMDl3UTJ6bmVqTkU5XzdRT1UtR1FYVm5VVGdIQjJoUDdYN29RbnZRbmhFdGRvU1RwM0VPVDBWSlZYMXdROU9zaDRFazIycFB6SUE3ZkhfRjZ5dVY0OFdHOFhIa0RXN09ObWFKWTlJaUhiWm",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYXdNbVRZTm9hSllsYW5uYUg2TXN6Q1pFZU4zM3pUZURpLXJMVTBOVHJrMGd4dFNUTnZJWHZhZi1yMDl3UTJ6bmVqTkU5XzdRT1UtR1FYVm5VVGdIQjJoUDdYN29RbnZRbmhFdGRvU1RwM0VPVDBWSlZYMXdROU9zaDRFazIycFB6SUE3ZkhfRjZ5dVY0OFdHOFhIa0RXN09ObWFKWTlJaUhiWm_SAbABQVVfeXFMTk5xVjZnNGtQOUMwT1ZoUFREeHROc3E4QzNTajJUOXRseFJzYjVKSzBkSldCdlFOZDhjZXB1dlVtMmNGMWpfMVpOZ1ZIVkdFUzduTU02TDJJTTZvWlFITVc3N2V3RzEyT3ZEZjN5NTV6UVBkQ2lEam52TlpKYUJxVGY3QjlCdmNMcFFqU1JsOW84R1h5TGhTT2Q0NXlDU1dyelBUeDVhU0RkLTVDUzEtbm0?oc=5",
-      "score": 79.2,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "UK",
-      "first_seen": "2026-12-20T17:13:02+00:00",
-      "raw_samples": [
-        {
-          "published": "Sun, 20 Dec 2026 12:14:12 GMT",
-          "source": "Al Jazeera"
-        }
-      ]
-    },
-    {
-      "id": "9688f51b0884",
-      "title": "Travel disruption expected as millions make their Christmas journeys - BBC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWOHROZ0psaHZyLXlGbC1KeWZyZWxPV2pvS3ZTVXJkU2Zrc0ZteVBsWHltNUxOVkZhM1dvUmhrUThtT3UwbXAwZk0yYkgxdWx5LUUyYXpKNGJmWDg?oc=5\" target=\"_blank\">Travel disruption expected as millions make their Christmas journeys</a>&nbsp;&nbsp;",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWOHROZ0psaHZyLXlGbC1KeWZyZWxPV2pvS3ZTVXJkU2Zrc0ZteVBsWHltNUxOVkZhM1dvUmhrUThtT3UwbXAwZk0yYkgxdWx5LUUyYXpKNGJmWDg?oc=5",
       "score": 75.6,
       "sources": [
         "google_news"
@@ -98,11 +98,11 @@
       "source_count": 1,
       "niche": "travel",
       "region": "UK",
-      "first_seen": "2026-12-20T17:13:02+00:00",
+      "first_seen": "2026-12-20T21:29:14+00:00",
       "raw_samples": [
         {
-          "published": "Sun, 20 Dec 2026 07:34:41 GMT",
-          "source": "BBC"
+          "published": "Sun, 20 Dec 2026 12:14:12 GMT",
+          "source": "Al Jazeera"
         }
       ]
     },
@@ -118,7 +118,7 @@
       "source_count": 1,
       "niche": "travel",
       "region": "UK",
-      "first_seen": "2026-12-20T17:13:02+00:00",
+      "first_seen": "2026-12-20T21:29:14+00:00",
       "raw_samples": [
         {
           "published": "Sun, 20 Dec 2026 16:56:00 GMT",
@@ -127,10 +127,10 @@
       ]
     },
     {
-      "id": "7744c3721e62",
-      "title": "Here Are The Travel Trends Set To Take Over In 2027 – And How To Get In On Them - BuzzFeed",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOZjg5MzcxLUdCdVdzTUtCd3FZUXMwQ2VXWlZzNTVsVkpsNGw0bEdqSkdsLU9sNnlBY3c0WlVuSG0wM3NqZmZfeU9iZ3RpYXN3NXVzRFNIN2U4cUtHd3E2dmZUZXduWVNVc0VwUFVzWmktbncyeXBBU3Y1YXpqMFpsUw?oc=5\" target=\"_blank\">Here Are The Travel Trends Set To",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZjg5MzcxLUdCdVdzTUtCd3FZUXMwQ2VXWlZzNTVsVkpsNGw0bEdqSkdsLU9sNnlBY3c0WlVuSG0wM3NqZmZfeU9iZ3RpYXN3NXVzRFNIN2U4cUtHd3E2dmZUZXduWVNVc0VwUFVzWmktbncyeXBBU3Y1YXpqMFpsUw?oc=5",
+      "id": "32ae33dcbb4d",
+      "title": "The six travel destinations you need to add to your 2027 itinerary - The Independent",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQT2dOQ2VHV2dRb1AxU1VKMXEzN085UWFOd1JMZlVTdmI5cGhHbmoyWkVQU0RMMmRFcjlxT0VvakpTdWs1TXlkcjhNWU9rWGViNDEwNGt0RzFLWkNKQ3dCYWExZnlQaVRtLXRqZFdvZ3M4YVd0MFJrWU53dV9seFRLUGJVNlV4a0NkTEstb01DNG1FOHBtN2tGelpNMDYyS0pSVG9YQnVQZWdlRn",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT2dOQ2VHV2dRb1AxU1VKMXEzN085UWFOd1JMZlVTdmI5cGhHbmoyWkVQU0RMMmRFcjlxT0VvakpTdWs1TXlkcjhNWU9rWGViNDEwNGt0RzFLWkNKQ3dCYWExZnlQaVRtLXRqZFdvZ3M4YVd0MFJrWU53dV9seFRLUGJVNlV4a0NkTEstb01DNG1FOHBtN2tGelpNMDYyS0pSVG9YQnVQZWdlRnZPNnREOXV5ZTM?oc=5",
       "score": 68.4,
       "sources": [
         "google_news"
@@ -138,27 +138,7 @@
       "source_count": 1,
       "niche": "travel",
       "region": "UK",
-      "first_seen": "2026-12-20T17:13:02+00:00",
-      "raw_samples": [
-        {
-          "published": "Sun, 20 Dec 2026 15:34:02 GMT",
-          "source": "BuzzFeed"
-        }
-      ]
-    },
-    {
-      "id": "32ae33dcbb4d",
-      "title": "The six travel destinations you need to add to your 2027 itinerary - The Independent",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQT2dOQ2VHV2dRb1AxU1VKMXEzN085UWFOd1JMZlVTdmI5cGhHbmoyWkVQU0RMMmRFcjlxT0VvakpTdWs1TXlkcjhNWU9rWGViNDEwNGt0RzFLWkNKQ3dCYWExZnlQaVRtLXRqZFdvZ3M4YVd0MFJrWU53dV9seFRLUGJVNlV4a0NkTEstb01DNG1FOHBtN2tGelpNMDYyS0pSVG9YQnVQZWdlRn",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT2dOQ2VHV2dRb1AxU1VKMXEzN085UWFOd1JMZlVTdmI5cGhHbmoyWkVQU0RMMmRFcjlxT0VvakpTdWs1TXlkcjhNWU9rWGViNDEwNGt0RzFLWkNKQ3dCYWExZnlQaVRtLXRqZFdvZ3M4YVd0MFJrWU53dV9seFRLUGJVNlV4a0NkTEstb01DNG1FOHBtN2tGelpNMDYyS0pSVG9YQnVQZWdlRnZPNnREOXV5ZTM?oc=5",
-      "score": 64.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "UK",
-      "first_seen": "2026-12-20T17:13:02+00:00",
+      "first_seen": "2026-12-20T21:29:14+00:00",
       "raw_samples": [
         {
           "published": "Thu, 17 Dec 2026 08:19:00 GMT",
@@ -171,14 +151,14 @@
       "title": "Road closure report - National Highways",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNMVZoVTRhTkdxSDAwcW5wQUZjdDc1MVMwNkRyZ085dlN6N3pJd29ZMl9UWXJscGtmOHNXOFZyMFpqc0FDVWZheXhEZXFPUFd6b3pqZmpsSFBPSXJhclNjcHU4dEkzbHlkZGc4cHlJaW5mVF9sRmNzekdZNURHVURzVFExdzNRTnd6dGk2QVV2ZERHQQ?oc=5\" target=\"_blank\">Road clos",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMVZoVTRhTkdxSDAwcW5wQUZjdDc1MVMwNkRyZ085dlN6N3pJd29ZMl9UWXJscGtmOHNXOFZyMFpqc0FDVWZheXhEZXFPUFd6b3pqZmpsSFBPSXJhclNjcHU4dEkzbHlkZGc4cHlJaW5mVF9sRmNzekdZNURHVURzVFExdzNRTnd6dGk2QVV2ZERHQQ?oc=5",
-      "score": 61.2,
+      "score": 64.8,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "travel",
       "region": "UK",
-      "first_seen": "2026-12-20T17:13:02+00:00",
+      "first_seen": "2026-12-20T21:29:14+00:00",
       "raw_samples": [
         {
           "published": "Fri, 18 Dec 2026 08:00:00 GMT",
@@ -187,10 +167,30 @@
       ]
     },
     {
-      "id": "1346dd96f8dd",
-      "title": "Scotland braced for travel disruption amid weather warning for ice - STV News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNkhEa0JEbmdnRnNjRGVUcFJYRnZySkFiT0xHNVNJQ0JCdkMxdWVWZ3FKblBYYVVPTU0xdVNjdW1IUTRlOVJfbEJyMTFEZXg5b0JhSFRJTE1BRDJTNnFVS1Exdm1xaWM3ZHlwMUFZS09xaW1mU2M2SVR4bWVrdGkzYlpMelBDTWphbkJ4WnlGZUlwbkJXSmx1M0E0aHd5eHktcWFIaHBoMDFFek",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNkhEa0JEbmdnRnNjRGVUcFJYRnZySkFiT0xHNVNJQ0JCdkMxdWVWZ3FKblBYYVVPTU0xdVNjdW1IUTRlOVJfbEJyMTFEZXg5b0JhSFRJTE1BRDJTNnFVS1Exdm1xaWM3ZHlwMUFZS09xaW1mU2M2SVR4bWVrdGkzYlpMelBDTWphbkJ4WnlGZUlwbkJXSmx1M0E0aHd5eHktcWFIaHBoMDFFekVnRkdFSDRiQXR6ZUlx?oc=5",
+      "id": "7744c3721e62",
+      "title": "Here Are The Travel Trends Set To Take Over In 2027 – And How To Get In On Them - BuzzFeed",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOZjg5MzcxLUdCdVdzTUtCd3FZUXMwQ2VXWlZzNTVsVkpsNGw0bEdqSkdsLU9sNnlBY3c0WlVuSG0wM3NqZmZfeU9iZ3RpYXN3NXVzRFNIN2U4cUtHd3E2dmZUZXduWVNVc0VwUFVzWmktbncyeXBBU3Y1YXpqMFpsUw?oc=5\" target=\"_blank\">Here Are The Travel Trends Set To",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZjg5MzcxLUdCdVdzTUtCd3FZUXMwQ2VXWlZzNTVsVkpsNGw0bEdqSkdsLU9sNnlBY3c0WlVuSG0wM3NqZmZfeU9iZ3RpYXN3NXVzRFNIN2U4cUtHd3E2dmZUZXduWVNVc0VwUFVzWmktbncyeXBBU3Y1YXpqMFpsUw?oc=5",
+      "score": 61.2,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "UK",
+      "first_seen": "2026-12-20T21:29:14+00:00",
+      "raw_samples": [
+        {
+          "published": "Sun, 20 Dec 2026 15:34:02 GMT",
+          "source": "BuzzFeed"
+        }
+      ]
+    },
+    {
+      "id": "f7f5666ea289",
+      "title": "US: Watch weather forecast in run-up to Christmas - BBC",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtVUJFbTl2RWNxR01DVFNiTUp4bDA3QXdqczIydDYxdE9CeFpQZXBzQUFNUjg3MnVkTjBEQjByb2ZlNElCWXJmd1paSmlmbmg1TkQ4MUVNZmxtYW8?oc=5\" target=\"_blank\">US: Watch weather forecast in run-up to Christmas</a>&nbsp;&nbsp;<font color=\"#6f6f6",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtVUJFbTl2RWNxR01DVFNiTUp4bDA3QXdqczIydDYxdE9CeFpQZXBzQUFNUjg3MnVkTjBEQjByb2ZlNElCWXJmd1paSmlmbmg1TkQ4MUVNZmxtYW8?oc=5",
       "score": 57.6,
       "sources": [
         "google_news"
@@ -198,7 +198,47 @@
       "source_count": 1,
       "niche": "travel",
       "region": "UK",
-      "first_seen": "2026-12-20T17:13:02+00:00",
+      "first_seen": "2026-12-20T21:29:14+00:00",
+      "raw_samples": [
+        {
+          "published": "Sun, 20 Dec 2026 18:20:30 GMT",
+          "source": "BBC"
+        }
+      ]
+    },
+    {
+      "id": "cc5cb9164abc",
+      "title": "Judge opens the way for trial of two Mallorca anti-tourism activists - Majorca Daily Bulletin",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSUdxM0thRXNJaFFHNDBuWGhoVDRFMjdiQkFfT0hFbmYyOFVvc2tCTllKVldiX1hQcXlFVE5POUNTX09fU0NSLWh3ZlB4OHl4dnNsMFEwcDlxcFRJYWV4SDV0STdfUGdkazE5RGxLWkJSOUN5Z1FsSF9ia2pmUENjUHI1NFptcFBlQnMtTHJkeHRuQTV3aDhEa29yOHFnQ3Z1b0stS19RTVdIZE",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSUdxM0thRXNJaFFHNDBuWGhoVDRFMjdiQkFfT0hFbmYyOFVvc2tCTllKVldiX1hQcXlFVE5POUNTX09fU0NSLWh3ZlB4OHl4dnNsMFEwcDlxcFRJYWV4SDV0STdfUGdkazE5RGxLWkJSOUN5Z1FsSF9ia2pmUENjUHI1NFptcFBlQnMtTHJkeHRuQTV3aDhEa29yOHFnQ3Z1b0stS19RTVdIZEx3MkhSS3Y4N19HQ3VkZWl2ekN6ZnFuOU1ESHM0VzhQekdLQzhuc0HSAdIBQVVfeXFMTVA2dHpjTGJWWXVPZUMtYXJpcU5rY01Mc1BaTThpenNSX0JKZmZPeTI5cWxWTjBGMTExQThrY0tKck1mb2x3TXhzQ1NsdG9jVENmcDNoTEdCNU9QS1lvSlNKSFpqa2daZlBsT25sSnk0VGRhMEZRaXZxbUdwbTZENGZiOUVLakRibkNBcmNoM2NKNnhJaDY0TVZJZGNINmN5aXpsQzJORG10MVd2TFY1ZUZUNVl3UnVsUHY2dUw4Q3Yyc3VxSHQ5MThxenpQRk9kZ0x3?oc=5",
+      "score": 54.0,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "UK",
+      "first_seen": "2026-12-20T21:29:14+00:00",
+      "raw_samples": [
+        {
+          "published": "Sun, 20 Dec 2026 11:28:00 GMT",
+          "source": "Majorca Daily Bulletin"
+        }
+      ]
+    },
+    {
+      "id": "1346dd96f8dd",
+      "title": "Scotland braced for travel disruption amid weather warning for ice - STV News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNkhEa0JEbmdnRnNjRGVUcFJYRnZySkFiT0xHNVNJQ0JCdkMxdWVWZ3FKblBYYVVPTU0xdVNjdW1IUTRlOVJfbEJyMTFEZXg5b0JhSFRJTE1BRDJTNnFVS1Exdm1xaWM3ZHlwMUFZS09xaW1mU2M2SVR4bWVrdGkzYlpMelBDTWphbkJ4WnlGZUlwbkJXSmx1M0E0aHd5eHktcWFIaHBoMDFFek",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNkhEa0JEbmdnRnNjRGVUcFJYRnZySkFiT0xHNVNJQ0JCdkMxdWVWZ3FKblBYYVVPTU0xdVNjdW1IUTRlOVJfbEJyMTFEZXg5b0JhSFRJTE1BRDJTNnFVS1Exdm1xaWM3ZHlwMUFZS09xaW1mU2M2SVR4bWVrdGkzYlpMelBDTWphbkJ4WnlGZUlwbkJXSmx1M0E0aHd5eHktcWFIaHBoMDFFekVnRkdFSDRiQXR6ZUlx?oc=5",
+      "score": 50.4,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "UK",
+      "first_seen": "2026-12-20T21:29:14+00:00",
       "raw_samples": [
         {
           "published": "Sun, 20 Dec 2026 11:30:29 GMT",
@@ -211,46 +251,6 @@
       "title": "Cornish sister agencies win four national travel awards - Falmouth Packet",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxONDJQRFQ5cWFReHZrbkxWM0RjeV9mdTVKWGpQdjI1US1aX0hFYy0wZ1ZJc2k1eWg2bVdCZlVTcUVlNjJsZjhST01JUjRGcGkzNHFkT3VsdUFEM1RWc3ROZy1jVlZfUmhkenFkYjFHV2JJUk16TlpCWHh5MzZkTldIOHM0NTFmemxFTWNzcUI5enVxYXFDcEkydERUZlZocDRqRmFvV094UQ?oc=",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONDJQRFQ5cWFReHZrbkxWM0RjeV9mdTVKWGpQdjI1US1aX0hFYy0wZ1ZJc2k1eWg2bVdCZlVTcUVlNjJsZjhST01JUjRGcGkzNHFkT3VsdUFEM1RWc3ROZy1jVlZfUmhkenFkYjFHV2JJUk16TlpCWHh5MzZkTldIOHM0NTFmemxFTWNzcUI5enVxYXFDcEkydERUZlZocDRqRmFvV094UQ?oc=5",
-      "score": 54.0,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "UK",
-      "first_seen": "2026-12-20T17:13:02+00:00",
-      "raw_samples": [
-        {
-          "published": "Sun, 20 Dec 2026 15:00:00 GMT",
-          "source": "Falmouth Packet"
-        }
-      ]
-    },
-    {
-      "id": "ed8a00c97ccc",
-      "title": "Last minute travel-themed Christmas gifts you can STILL get in time from £5 - The Sun",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNbkFSXzhPRHV5ZHM4Z1g4MHpWSm1Qbld5QXdMUzY3cTNDSGI4bmIzNlpHbmVxTmttRm51eWlXeGh1cXVvcHVoRzdBVUdRcVR5Ni1wRmNjYUtjRVFpQWlVT19TZ3hKNG5HWVV1bFVlcXYwUi02QmRndmNCb3MzT1JMTFJ3?oc=5\" target=\"_blank\">Last minute travel-themed Chris",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbkFSXzhPRHV5ZHM4Z1g4MHpWSm1Qbld5QXdMUzY3cTNDSGI4bmIzNlpHbmVxTmttRm51eWlXeGh1cXVvcHVoRzdBVUdRcVR5Ni1wRmNjYUtjRVFpQWlVT19TZ3hKNG5HWVV1bFVlcXYwUi02QmRndmNCb3MzT1JMTFJ3?oc=5",
-      "score": 50.4,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "UK",
-      "first_seen": "2026-12-20T17:13:02+00:00",
-      "raw_samples": [
-        {
-          "published": "Sun, 20 Dec 2026 14:00:00 GMT",
-          "source": "The Sun"
-        }
-      ]
-    },
-    {
-      "id": "cc5cb9164abc",
-      "title": "Judge opens the way for trial of two Mallorca anti-tourism activists - Majorca Daily Bulletin",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSUdxM0thRXNJaFFHNDBuWGhoVDRFMjdiQkFfT0hFbmYyOFVvc2tCTllKVldiX1hQcXlFVE5POUNTX09fU0NSLWh3ZlB4OHl4dnNsMFEwcDlxcFRJYWV4SDV0STdfUGdkazE5RGxLWkJSOUN5Z1FsSF9ia2pmUENjUHI1NFptcFBlQnMtTHJkeHRuQTV3aDhEa29yOHFnQ3Z1b0stS19RTVdIZE",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSUdxM0thRXNJaFFHNDBuWGhoVDRFMjdiQkFfT0hFbmYyOFVvc2tCTllKVldiX1hQcXlFVE5POUNTX09fU0NSLWh3ZlB4OHl4dnNsMFEwcDlxcFRJYWV4SDV0STdfUGdkazE5RGxLWkJSOUN5Z1FsSF9ia2pmUENjUHI1NFptcFBlQnMtTHJkeHRuQTV3aDhEa29yOHFnQ3Z1b0stS19RTVdIZEx3MkhSS3Y4N19HQ3VkZWl2ekN6ZnFuOU1ESHM0VzhQekdLQzhuc0HSAdIBQVVfeXFMTVA2dHpjTGJWWXVPZUMtYXJpcU5rY01Mc1BaTThpenNSX0JKZmZPeTI5cWxWTjBGMTExQThrY0tKck1mb2x3TXhzQ1NsdG9jVENmcDNoTEdCNU9QS1lvSlNKSFpqa2daZlBsT25sSnk0VGRhMEZRaXZxbUdwbTZENGZiOUVLakRibkNBcmNoM2NKNnhJaDY0TVZJZGNINmN5aXpsQzJORG10MVd2TFY1ZUZUNVl3UnVsUHY2dUw4Q3Yyc3VxSHQ5MThxenpQRk9kZ0x3?oc=5",
       "score": 46.8,
       "sources": [
         "google_news"
@@ -258,11 +258,11 @@
       "source_count": 1,
       "niche": "travel",
       "region": "UK",
-      "first_seen": "2026-12-20T17:13:02+00:00",
+      "first_seen": "2026-12-20T21:29:14+00:00",
       "raw_samples": [
         {
-          "published": "Sun, 20 Dec 2026 11:28:00 GMT",
-          "source": "Majorca Daily Bulletin"
+          "published": "Sun, 20 Dec 2026 15:00:00 GMT",
+          "source": "Falmouth Packet"
         }
       ]
     },
@@ -278,7 +278,7 @@
       "source_count": 1,
       "niche": "travel",
       "region": "UK",
-      "first_seen": "2026-12-20T17:13:02+00:00",
+      "first_seen": "2026-12-20T21:29:14+00:00",
       "raw_samples": [
         {
           "published": "Fri, 18 Dec 2026 23:09:46 GMT",
@@ -287,10 +287,10 @@
       ]
     },
     {
-      "id": "254c1d1bf742",
-      "title": "Sleet and snow could hit travel across northern UK as ice warning issued - London Evening Standard",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOU2dkVkF0RThjNGVoMEpQNTU3RV82RkRob3NrVC1HUWZiUzR2LURyVF9STnV6eVdMdVhSVHJEeENBV2x1MXYyRkRTQVRmSlJyVkZ6d3lSN0VlVmF3bGZUdGlkMDN1N2ZPRnJTN0I4dy1rdjEzUXF4VWd5QjdtX29CUVdvQU4yRXVZSXVjV0pFZGlwZXRqOG43ZW13dkNLWU9qQ01rMA?oc=5\" t",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU2dkVkF0RThjNGVoMEpQNTU3RV82RkRob3NrVC1HUWZiUzR2LURyVF9STnV6eVdMdVhSVHJEeENBV2x1MXYyRkRTQVRmSlJyVkZ6d3lSN0VlVmF3bGZUdGlkMDN1N2ZPRnJTN0I4dy1rdjEzUXF4VWd5QjdtX29CUVdvQU4yRXVZSXVjV0pFZGlwZXRqOG43ZW13dkNLWU9qQ01rMA?oc=5",
+      "id": "772df7ec9387",
+      "title": "Travel warning issued across northern UK amid risk of sleet and snow - Manchester Evening News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOTTFmODRFNmdodlFfX1h4RloxbjIzcHowZ1MzQWh0UVRSaHNNeEhYcEJMQzREWXRVaTBReHVSZ2t1NWRzdUpTaDFIMzktUFJIanktdExGdTN3VnVyT28yMF95YkpPRVh5TFJXUmcxM21ZTXFWOVZwWFVwNUJiaUZic2taZ0ZMMUdKU2JoaTNmOGtvVDR6QXBGSmN3ZUV4alJP0gGmAUFVX3lxTE",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTTFmODRFNmdodlFfX1h4RloxbjIzcHowZ1MzQWh0UVRSaHNNeEhYcEJMQzREWXRVaTBReHVSZ2t1NWRzdUpTaDFIMzktUFJIanktdExGdTN3VnVyT28yMF95YkpPRVh5TFJXUmcxM21ZTXFWOVZwWFVwNUJiaUZic2taZ0ZMMUdKU2JoaTNmOGtvVDR6QXBGSmN3ZUV4alJP0gGmAUFVX3lxTE9Ic1RBSzM1SE9xbmxQbEdmTXN2SlJ4LVNrdUlUOG1jVWpLb1Q3Snk3SUVQUTRjTzRFOGVrZVRJYlFVNm1aaTJhRjRYcUk2eFk4THpMTHNjYm0xWlM1dGxzZkJwdFZWZ0pxMXk1cFhNbXBIcl9TNGd4LU5PWEk1YlA4LTNYNHhZeWtRVFRRaUprU29UTEpRakNRaDdSZ25fSTBEdFNCTkE?oc=5",
       "score": 39.6,
       "sources": [
         "google_news"
@@ -298,19 +298,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "UK",
-      "first_seen": "2026-12-20T17:13:02+00:00",
+      "first_seen": "2026-12-20T21:29:14+00:00",
       "raw_samples": [
         {
-          "published": "Sun, 20 Dec 2026 11:23:23 GMT",
-          "source": "London Evening Standard"
+          "published": "Sun, 20 Dec 2026 15:59:00 GMT",
+          "source": "Manchester Evening News"
         }
       ]
     },
     {
-      "id": "3b4804618acf",
-      "title": "Dedicated day of action at Piccadilly Station focusing on helping passengers travel in Greater Manchester safely - Greater Manchester Police",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgJBVV95cUxPZWQ4azhlNkR6ekE4YWNxNFNmajJVWldEbVlxbjU1WVdEYzFlNnVHLVhaazUxWDZ0S2ZYUWpubDdQdUpMVlBlRHYwS1VrTXFWMWdoOUZpbFFCdnRCSmdSZDFXVjdDdU0tLThsUFVROW8yMU5wN00yR01Id2Q5a2d4bElyTWhYMDVzUFlYZFBaS1BTZ0tCcWxKZ3Flbl9JVTFOUllwNHk3aHRMeX",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPZWQ4azhlNkR6ekE4YWNxNFNmajJVWldEbVlxbjU1WVdEYzFlNnVHLVhaazUxWDZ0S2ZYUWpubDdQdUpMVlBlRHYwS1VrTXFWMWdoOUZpbFFCdnRCSmdSZDFXVjdDdU0tLThsUFVROW8yMU5wN00yR01Id2Q5a2d4bElyTWhYMDVzUFlYZFBaS1BTZ0tCcWxKZ3Flbl9JVTFOUllwNHk3aHRMeXZ1Z1RBM0hRR3AxRFZNcWJvek02N1JVSGZpTEZTOTFIeDgzbTc4V0tlTnRyT2RGSmxyQW84TkU3cHdPOUFZSU5pNjFfREtLM2hYVjBkNG9mdmdIT25pVGpOMGRJMV9QMWx5VTRETXBBOWdXZw?oc=5",
+      "id": "ed8a00c97ccc",
+      "title": "Last minute travel-themed Christmas gifts you can STILL get in time from £5 - The Sun",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNbkFSXzhPRHV5ZHM4Z1g4MHpWSm1Qbld5QXdMUzY3cTNDSGI4bmIzNlpHbmVxTmttRm51eWlXeGh1cXVvcHVoRzdBVUdRcVR5Ni1wRmNjYUtjRVFpQWlVT19TZ3hKNG5HWVV1bFVlcXYwUi02QmRndmNCb3MzT1JMTFJ3?oc=5\" target=\"_blank\">Last minute travel-themed Chris",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbkFSXzhPRHV5ZHM4Z1g4MHpWSm1Qbld5QXdMUzY3cTNDSGI4bmIzNlpHbmVxTmttRm51eWlXeGh1cXVvcHVoRzdBVUdRcVR5Ni1wRmNjYUtjRVFpQWlVT19TZ3hKNG5HWVV1bFVlcXYwUi02QmRndmNCb3MzT1JMTFJ3?oc=5",
       "score": 36.0,
       "sources": [
         "google_news"
@@ -318,51 +318,11 @@
       "source_count": 1,
       "niche": "travel",
       "region": "UK",
-      "first_seen": "2026-12-20T17:13:02+00:00",
+      "first_seen": "2026-12-20T21:29:14+00:00",
       "raw_samples": [
         {
-          "published": "Wed, 16 Dec 2026 09:18:00 GMT",
-          "source": "Greater Manchester Police"
-        }
-      ]
-    },
-    {
-      "id": "b6f98d8d28f6",
-      "title": "Flying home for Christmas: The festive travel costs facing Scotland's islanders - BBC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HUUhKUUlBVDlLczY0eDV3czhRLThDd0RoaHo0dzhsZ1lFQnVPLXhyVlh1Q2tnajBHc3Q1azN6NFBCYXZmX3VqclB1LVlrcFZfZGRSYU9sLXpsTjA?oc=5\" target=\"_blank\">Flying home for Christmas: The festive travel costs facing Scotland's islanders</a>&",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HUUhKUUlBVDlLczY0eDV3czhRLThDd0RoaHo0dzhsZ1lFQnVPLXhyVlh1Q2tnajBHc3Q1azN6NFBCYXZmX3VqclB1LVlrcFZfZGRSYU9sLXpsTjA?oc=5",
-      "score": 32.4,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "UK",
-      "first_seen": "2026-12-20T17:13:02+00:00",
-      "raw_samples": [
-        {
-          "published": "Sun, 20 Dec 2026 09:25:23 GMT",
-          "source": "BBC"
-        }
-      ]
-    },
-    {
-      "id": "ba45a75d59f8",
-      "title": "Our 26 favourite travel discoveries of 2026 - The Guardian",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOZUR2cHZaaURDNGtUUXdYRzVVYnJhSkZUang1ZExXRGNRWUctZXdTbFJnWHZYeWZ6eGRJY3p6Q05LZ2hMWnZDZmQ5MTlkdkgyc2xfWXFKVm9xYkxMQ05nek84REl2dXEyaS1LUWlLTmRUcTRpY1NyNE5uT0tNa2ktdw?oc=5\" target=\"_blank\">Our 26 favourite travel discoveri",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZUR2cHZaaURDNGtUUXdYRzVVYnJhSkZUang1ZExXRGNRWUctZXdTbFJnWHZYeWZ6eGRJY3p6Q05LZ2hMWnZDZmQ5MTlkdkgyc2xfWXFKVm9xYkxMQ05nek84REl2dXEyaS1LUWlLTmRUcTRpY1NyNE5uT0tNa2ktdw?oc=5",
-      "score": 28.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "UK",
-      "first_seen": "2026-12-20T17:13:02+00:00",
-      "raw_samples": [
-        {
-          "published": "Sat, 19 Dec 2026 20:12:00 GMT",
-          "source": "The Guardian"
+          "published": "Sun, 20 Dec 2026 14:00:00 GMT",
+          "source": "The Sun"
         }
       ]
     },
@@ -371,14 +331,14 @@
       "title": "How Tulum's 'barefoot-luxury' tourism boom went bust - BBC",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE40dmJLcjR3elZWOVZnZFVfcUNLZzlfWGhIZ2dma0J6dy1mS2VlVTNxRS03LThuajgwcF95UDJqZlhRWXNwQ0U1UkZQOXFoNGI2WXdiM29sdzd4ck0?oc=5\" target=\"_blank\">How Tulum's 'barefoot-luxury' tourism boom went bust</a>&nbsp;&nbsp;<font color=\"#6f",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40dmJLcjR3elZWOVZnZFVfcUNLZzlfWGhIZ2dma0J6dy1mS2VlVTNxRS03LThuajgwcF95UDJqZlhRWXNwQ0U1UkZQOXFoNGI2WXdiM29sdzd4ck0?oc=5",
-      "score": 25.2,
+      "score": 32.4,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "travel",
       "region": "UK",
-      "first_seen": "2026-12-20T17:13:02+00:00",
+      "first_seen": "2026-12-20T21:29:14+00:00",
       "raw_samples": [
         {
           "published": "Sat, 19 Dec 2026 01:58:10 GMT",
@@ -387,10 +347,50 @@
       ]
     },
     {
-      "id": "9547aa762001",
-      "title": "BBC Travel's favourite stories of 2026 - BBC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUkRMOVVCeThLcFpEaFJIaTRWTGlISExWS19lTjNlVVJqRUFrMTF6anpCaGxvcmRWeFRRVXp3ckJHYXl3R053RGpHbUdycWZJYjcwcGtMUHhGVUZ5OFFPUjhtYjBGdVZ2a0p5dS01V0pCeGhQeTdrcFI1ZWhNNVF4UkU4NExxbjA5?oc=5\" target=\"_blank\">BBC Travel's favourite ",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUkRMOVVCeThLcFpEaFJIaTRWTGlISExWS19lTjNlVVJqRUFrMTF6anpCaGxvcmRWeFRRVXp3ckJHYXl3R053RGpHbUdycWZJYjcwcGtMUHhGVUZ5OFFPUjhtYjBGdVZ2a0p5dS01V0pCeGhQeTdrcFI1ZWhNNVF4UkU4NExxbjA5?oc=5",
+      "id": "0089c1f15cba",
+      "title": "NY community sues Trump over renaming Lake Ontario saying it hurts tourism - The Independent",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQY3pXRUF6SjhRaHctcGJOVkFqRjg1aWpjNE9QZ1RRYUw1Y25oOVVaVUR2cndzRHNyeXhSanBybUYycllXZms5VmEzYW96SHZDb2F3d2RhcmY5UUs2XzVJQ0VJVmlJX1ZVSEJScWJlUi14VkxLY2dWS2kzUGVTeHBNT29mZ1NpNWM3RHVVa0VMZVFwTjBXbFdsLUZZUXdzVmxOSE8yalc5alQ2UD",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQY3pXRUF6SjhRaHctcGJOVkFqRjg1aWpjNE9QZ1RRYUw1Y25oOVVaVUR2cndzRHNyeXhSanBybUYycllXZms5VmEzYW96SHZDb2F3d2RhcmY5UUs2XzVJQ0VJVmlJX1ZVSEJScWJlUi14VkxLY2dWS2kzUGVTeHBNT29mZ1NpNWM3RHVVa0VMZVFwTjBXbFdsLUZZUXdzVmxOSE8yalc5alQ2UDRqQjMwOXgtT2NhaDQ?oc=5",
+      "score": 28.8,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "UK",
+      "first_seen": "2026-12-20T21:29:14+00:00",
+      "raw_samples": [
+        {
+          "published": "Sun, 20 Dec 2026 21:19:00 GMT",
+          "source": "The Independent"
+        }
+      ]
+    },
+    {
+      "id": "b6f98d8d28f6",
+      "title": "Flying home for Christmas: The festive travel costs facing Scotland's islanders - BBC",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HUUhKUUlBVDlLczY0eDV3czhRLThDd0RoaHo0dzhsZ1lFQnVPLXhyVlh1Q2tnajBHc3Q1azN6NFBCYXZmX3VqclB1LVlrcFZfZGRSYU9sLXpsTjA?oc=5\" target=\"_blank\">Flying home for Christmas: The festive travel costs facing Scotland's islanders</a>&",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HUUhKUUlBVDlLczY0eDV3czhRLThDd0RoaHo0dzhsZ1lFQnVPLXhyVlh1Q2tnajBHc3Q1azN6NFBCYXZmX3VqclB1LVlrcFZfZGRSYU9sLXpsTjA?oc=5",
+      "score": 25.2,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "UK",
+      "first_seen": "2026-12-20T21:29:14+00:00",
+      "raw_samples": [
+        {
+          "published": "Sun, 20 Dec 2026 09:25:23 GMT",
+          "source": "BBC"
+        }
+      ]
+    },
+    {
+      "id": "5ab9af2b0f27",
+      "title": "A storm sweeping the country could disrupt Christmas travel - Scripps News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNN21xY2NWaDF3TDhZai00QzlNMHlFVlZNNzh6eHR3dURFVHpMRHVOWnp4S0E2Ty1NcmxVRkdaOGEtWVZiRmlEeHhHVDl5ZkNRU1NwdjdaTVJvek9uVXhuaVFZYUhYY2FiOUItODhwTlVrcFJQMzJyeTlMQ2pDZE1RVjlUMzJ2Yl9aT1dBVGVPTGlsR3JRMGxMMzZKYw?oc=5\" target=\"_blan",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN21xY2NWaDF3TDhZai00QzlNMHlFVlZNNzh6eHR3dURFVHpMRHVOWnp4S0E2Ty1NcmxVRkdaOGEtWVZiRmlEeHhHVDl5ZkNRU1NwdjdaTVJvek9uVXhuaVFZYUhYY2FiOUItODhwTlVrcFJQMzJyeTlMQ2pDZE1RVjlUMzJ2Yl9aT1dBVGVPTGlsR3JRMGxMMzZKYw?oc=5",
       "score": 21.6,
       "sources": [
         "google_news"
@@ -398,11 +398,11 @@
       "source_count": 1,
       "niche": "travel",
       "region": "UK",
-      "first_seen": "2026-12-20T17:13:02+00:00",
+      "first_seen": "2026-12-20T21:29:14+00:00",
       "raw_samples": [
         {
-          "published": "Fri, 18 Dec 2026 13:00:00 GMT",
-          "source": "BBC"
+          "published": "Sun, 20 Dec 2026 19:54:44 GMT",
+          "source": "Scripps News"
         }
       ]
     }
