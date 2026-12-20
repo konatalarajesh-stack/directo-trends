@@ -2,9 +2,9 @@
   "schema_version": 1,
   "niche": "travel",
   "region": "US",
-  "generated_at": "2026-12-20T04:56:21+00:00",
+  "generated_at": "2026-12-20T12:08:35+00:00",
   "cache_ttl_hours": 6,
-  "count": 19,
+  "count": 20,
   "trends": [
     {
       "id": "9770f4f4664e",
@@ -18,7 +18,7 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-20T04:47:31+00:00",
+      "first_seen": "2026-12-20T11:59:43+00:00",
       "raw_samples": [
         {
           "published": "Sat, 19 Dec 2026 22:31:42 GMT",
@@ -27,10 +27,10 @@
       ]
     },
     {
-      "id": "e50d35d1002e",
-      "title": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S. - PBS",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxORk5mUEVjWHRwNUtoNFhvb3lSY3AxUFNYQ3FRTDRBNm4wdzg4QmRCcXU3V3ltdHJNanU5b0lyckMyUlYzX3VtYnMxeHBQRllhRmJoTFRwMHZRRmpjSDc1bEFyMXR2WmJZVWFPNFhwVi1oN1kxNGJHbUs2LVFnMk43WmxtR2pSNlktcmg5U1Y2YW5VMTY2SzNkRXFGUUViV281SHZaSmg3ekhkbF",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORk5mUEVjWHRwNUtoNFhvb3lSY3AxUFNYQ3FRTDRBNm4wdzg4QmRCcXU3V3ltdHJNanU5b0lyckMyUlYzX3VtYnMxeHBQRllhRmJoTFRwMHZRRmpjSDc1bEFyMXR2WmJZVWFPNFhwVi1oN1kxNGJHbUs2LVFnMk43WmxtR2pSNlktcmg5U1Y2YW5VMTY2SzNkRXFGUUViV281SHZaSmg3ekhkbFRlelVjNFdJUGUyTlFnYTBfOA?oc=5",
+      "id": "8302fbb146f5",
+      "title": "Travel Photos: Jaguars vs. Texans Week 15 - Jacksonville Jaguars",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE55MVBONTJqOVA2WFNFalZ1dlRWZG9PUEtVUlUtQy10RHRLam9FMV9WSlc4WjFSVmxTcTdyQ25KTGFoSndHTnFjTWZDZWZjc0NMcUxZck83M0NfMHV2NWZ1aG5FajV1LW01Rnd1dDYxSTJIYzZGV2ZVY21B?oc=5\" target=\"_blank\">Travel Photos: Jaguars vs. Texans Week 15</",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55MVBONTJqOVA2WFNFalZ1dlRWZG9PUEtVUlUtQy10RHRLam9FMV9WSlc4WjFSVmxTcTdyQ25KTGFoSndHTnFjTWZDZWZjc0NMcUxZck83M0NfMHV2NWZ1aG5FajV1LW01Rnd1dDYxSTJIYzZGV2ZVY21B?oc=5",
       "score": 86.4,
       "sources": [
         "google_news"
@@ -38,11 +38,31 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-20T04:47:31+00:00",
+      "first_seen": "2026-12-20T11:59:43+00:00",
       "raw_samples": [
         {
-          "published": "Sat, 19 Dec 2026 19:06:56 GMT",
-          "source": "PBS"
+          "published": "Sun, 20 Dec 2026 03:20:01 GMT",
+          "source": "Jacksonville Jaguars"
+        }
+      ]
+    },
+    {
+      "id": "f06a8457e47f",
+      "title": "This Multicultural Texas City Is a Must-visit, With 13,000 Restaurants, Top Museums, and the World’s Biggest Rodeo - Travel + Leisure",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5jMWVhNDVjOURKT3dvWnFnNTZ2RjNyc0JQNThPQVVTRVdDaDJBUW5WR01qeXB1ekR4ckhNWEtaemotODdzQVpjd0RmcTdoZ3lTZTN5MHJ4OHp2R1MxUERGb0hESXRxR1k5bGs3aTBR?oc=5\" target=\"_blank\">This Multicultural Texas City Is a Must-visit, With 13,000 ",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jMWVhNDVjOURKT3dvWnFnNTZ2RjNyc0JQNThPQVVTRVdDaDJBUW5WR01qeXB1ekR4ckhNWEtaemotODdzQVpjd0RmcTdoZ3lTZTN5MHJ4OHp2R1MxUERGb0hESXRxR1k5bGs3aTBR?oc=5",
+      "score": 82.8,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-20T11:59:43+00:00",
+      "raw_samples": [
+        {
+          "published": "Sun, 20 Dec 2026 07:33:21 GMT",
+          "source": "Travel + Leisure"
         }
       ]
     },
@@ -51,26 +71,6 @@
       "title": "Potential cross-country storm threatens holiday travel ahead of Christmas. Maps show latest forecast - CBS News",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE43bUZieVhwRVJwRmJseGRHLTFDSXlvNW5pVnRoS3RaUndEUFdWcjR0ZEIwRVZSUWp6Rmh6Qjdib3RraFRHNWx1TXpxT3p1NHlucE8yVTJYOWxMLUhtbXo0RHkxNEp5WE5YNUJ4RmozLWNJdUZjSkdTSmxybw?oc=5\" target=\"_blank\">Potential cross-country storm threatens h",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43bUZieVhwRVJwRmJseGRHLTFDSXlvNW5pVnRoS3RaUndEUFdWcjR0ZEIwRVZSUWp6Rmh6Qjdib3RraFRHNWx1TXpxT3p1NHlucE8yVTJYOWxMLUhtbXo0RHkxNEp5WE5YNUJ4RmozLWNJdUZjSkdTSmxybw?oc=5",
-      "score": 82.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-20T04:47:31+00:00",
-      "raw_samples": [
-        {
-          "published": "Sat, 19 Dec 2026 21:50:38 GMT",
-          "source": "CBS News"
-        }
-      ]
-    },
-    {
-      "id": "3728a1b2b912",
-      "title": "2026 Week 15 Travel Photos: Jaguars vs. Texans - Jacksonville Jaguars",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE55MVBONTJqOVA2WFNFalZ1dlRWZG9PUEtVUlUtQy10RHRLam9FMV9WSlc4WjFSVmxTcTdyQ25KTGFoSndHTnFjTWZDZWZjc0NMcUxZck83M0NfMHV2NWZ1aG5FajV1LW01Rnd1dDYxSTJIYzZGV2ZVY21B?oc=5\" target=\"_blank\">2026 Week 15 Travel Photos: Jaguars vs. Tex",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55MVBONTJqOVA2WFNFalZ1dlRWZG9PUEtVUlUtQy10RHRLam9FMV9WSlc4WjFSVmxTcTdyQ25KTGFoSndHTnFjTWZDZWZjc0NMcUxZck83M0NfMHV2NWZ1aG5FajV1LW01Rnd1dDYxSTJIYzZGV2ZVY21B?oc=5",
       "score": 79.2,
       "sources": [
         "google_news"
@@ -78,11 +78,11 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-20T04:47:31+00:00",
+      "first_seen": "2026-12-20T11:59:43+00:00",
       "raw_samples": [
         {
-          "published": "Sun, 20 Dec 2026 03:20:01 GMT",
-          "source": "Jacksonville Jaguars"
+          "published": "Sat, 19 Dec 2026 21:50:38 GMT",
+          "source": "CBS News"
         }
       ]
     },
@@ -98,7 +98,7 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-20T04:47:31+00:00",
+      "first_seen": "2026-12-20T11:59:43+00:00",
       "raw_samples": [
         {
           "published": "Sat, 19 Dec 2026 21:21:58 GMT",
@@ -107,10 +107,10 @@
       ]
     },
     {
-      "id": "200cf9bf191e",
-      "title": "Skyhawks Travel To Samford Sunday - UTM Athletics",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPV0RaR1NPS1Y4SjFTTVA3bmxKRDVScXdmRlpraHBpVnJxbjN3NTNyMUZFRlZjZGI0LVFCdl91YUN2cVJjbDhZOHFvRnF2eGZIMFJkd0NBSFJtZ19NZ0NUZWVjQ1dIM3VBQVRsRmR5d0t5SncydkluX2hFSkVvZmZQWURTWkZZZkpUejJmVXhyWHNLWnM?oc=5\" target=\"_blank\">Skyhawks",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV0RaR1NPS1Y4SjFTTVA3bmxKRDVScXdmRlpraHBpVnJxbjN3NTNyMUZFRlZjZGI0LVFCdl91YUN2cVJjbDhZOHFvRnF2eGZIMFJkd0NBSFJtZ19NZ0NUZWVjQ1dIM3VBQVRsRmR5d0t5SncydkluX2hFSkVvZmZQWURTWkZZZkpUejJmVXhyWHNLWnM?oc=5",
+      "id": "489d87d28fa1",
+      "title": "Travel disruption expected as millions make their Christmas journeys - BBC",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWOHROZ0psaHZyLXlGbC1KeWZyZWxPV2pvS3ZTVXJkU2Zrc0ZteVBsWHltNUxOVkZhM1dvUmhrUThtT3UwbXAwZk0yYkgxdWx5LUUyYXpKNGJmWDg?oc=5\" target=\"_blank\">Travel disruption expected as millions make their Christmas journeys</a>&nbsp;&nbsp;",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWOHROZ0psaHZyLXlGbC1KeWZyZWxPV2pvS3ZTVXJkU2Zrc0ZteVBsWHltNUxOVkZhM1dvUmhrUThtT3UwbXAwZk0yYkgxdWx5LUUyYXpKNGJmWDg?oc=5",
       "score": 72.0,
       "sources": [
         "google_news"
@@ -118,7 +118,47 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-20T04:47:31+00:00",
+      "first_seen": "2026-12-20T11:59:43+00:00",
+      "raw_samples": [
+        {
+          "published": "Sun, 20 Dec 2026 07:34:41 GMT",
+          "source": "BBC"
+        }
+      ]
+    },
+    {
+      "id": "0f002a6e3e77",
+      "title": "Holiday travel underway at Sacramento International Airport ahead of Christmas - KCRA",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNSElrTzQ1aGI4QzV3djdtRS1xcnVzNXM5YV9fcXY1QXFLLUc0VnVNTE5WWWgyQjExQnptZHdtbUlPeHhaTFBCSkd1YU8tUnNoWWZvMU5zTkR3Z01OOGg5YTdnbjhjWklJMTAtY1BvNHEwYXJGcVFkbVBLUTNab2M1N0VoUXdsUDZkYkVab0ZZTQ?oc=5\" target=\"_blank\">Holiday trave",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSElrTzQ1aGI4QzV3djdtRS1xcnVzNXM5YV9fcXY1QXFLLUc0VnVNTE5WWWgyQjExQnptZHdtbUlPeHhaTFBCSkd1YU8tUnNoWWZvMU5zTkR3Z01OOGg5YTdnbjhjWklJMTAtY1BvNHEwYXJGcVFkbVBLUTNab2M1N0VoUXdsUDZkYkVab0ZZTQ?oc=5",
+      "score": 68.4,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-20T11:59:43+00:00",
+      "raw_samples": [
+        {
+          "published": "Sun, 20 Dec 2026 07:19:00 GMT",
+          "source": "KCRA"
+        }
+      ]
+    },
+    {
+      "id": "200cf9bf191e",
+      "title": "Skyhawks Travel To Samford Sunday - UTM Athletics",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPV0RaR1NPS1Y4SjFTTVA3bmxKRDVScXdmRlpraHBpVnJxbjN3NTNyMUZFRlZjZGI0LVFCdl91YUN2cVJjbDhZOHFvRnF2eGZIMFJkd0NBSFJtZ19NZ0NUZWVjQ1dIM3VBQVRsRmR5d0t5SncydkluX2hFSkVvZmZQWURTWkZZZkpUejJmVXhyWHNLWnM?oc=5\" target=\"_blank\">Skyhawks",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV0RaR1NPS1Y4SjFTTVA3bmxKRDVScXdmRlpraHBpVnJxbjN3NTNyMUZFRlZjZGI0LVFCdl91YUN2cVJjbDhZOHFvRnF2eGZIMFJkd0NBSFJtZ19NZ0NUZWVjQ1dIM3VBQVRsRmR5d0t5SncydkluX2hFSkVvZmZQWURTWkZZZkpUejJmVXhyWHNLWnM?oc=5",
+      "score": 64.8,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-20T11:59:43+00:00",
       "raw_samples": [
         {
           "published": "Sun, 20 Dec 2026 03:20:22 GMT",
@@ -131,14 +171,14 @@
       "title": "A coming storm system could impact preholiday travel: See a day-by-day forecast - The Washington Post",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUXo1Qi1WRzlqZTk0eXZDWERyaTNkN0U4SkROZ2tGWmtRQ1JrbzV3QTBtVHd2UmxjbWVnSEJWUjdoT1J3RGxqTmFKWllLNXlxdDBiUDY2NTZDbEZQdWFBYnVaMno3cUYwWUFOMnZKNTMwajBUZTA3X0xxYVZmbUVfcTI1T1pnWnNYN1ZKV2MzOU5nZTdtTEhaUXpTM3VydGtwTUxzcGxEZVF5dl",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUXo1Qi1WRzlqZTk0eXZDWERyaTNkN0U4SkROZ2tGWmtRQ1JrbzV3QTBtVHd2UmxjbWVnSEJWUjdoT1J3RGxqTmFKWllLNXlxdDBiUDY2NTZDbEZQdWFBYnVaMno3cUYwWUFOMnZKNTMwajBUZTA3X0xxYVZmbUVfcTI1T1pnWnNYN1ZKV2MzOU5nZTdtTEhaUXpTM3VydGtwTUxzcGxEZVF5dlU?oc=5",
-      "score": 68.4,
+      "score": 61.2,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-20T04:47:31+00:00",
+      "first_seen": "2026-12-20T11:59:43+00:00",
       "raw_samples": [
         {
           "published": "Sun, 20 Dec 2026 00:09:05 GMT",
@@ -151,14 +191,14 @@
       "title": "Holiday travel rush underway at Bay Area airports ahead of Christmas - NBC Bay Area",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOQW5SWlN0aDFRdjJrdnFFOWtOVTdPNjBkYWpoeW9tc0JkU0JQUHlWalVVM3hyR3JxVERLYmk5S3dYbFhqMlRHR0tPX2ZCWXdkTE5JbGlOV2hrZ1hIR25wU1IwdE5JUjEzdW42Nnd3QlFIT2docTRkSEZ6R29GSTNEeHEyclRwSVpEOXppc9IBlAFBVV95cUxOOW5lOVN6b1BId0t5SnFZYzhSd2",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQW5SWlN0aDFRdjJrdnFFOWtOVTdPNjBkYWpoeW9tc0JkU0JQUHlWalVVM3hyR3JxVERLYmk5S3dYbFhqMlRHR0tPX2ZCWXdkTE5JbGlOV2hrZ1hIR25wU1IwdE5JUjEzdW42Nnd3QlFIT2docTRkSEZ6R29GSTNEeHEyclRwSVpEOXppc9IBlAFBVV95cUxOOW5lOVN6b1BId0t5SnFZYzhSd2FpNTdHdjBZSGFZMmprS1pUaHBjQk9WaWxBRzdueVBqZkFPVjJZMUlYS1VCRDRBMjNoNVY3c0dXNGJ4eUJ2OGpONjVKSmpKSkJxYVRaajZGX2NHREJKUkZCWjd5X0pnRFpNbGhzQlpPaVo0Z1JkeDZNRnoyakZaREZE?oc=5",
-      "score": 64.8,
+      "score": 57.6,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-20T04:47:31+00:00",
+      "first_seen": "2026-12-20T11:59:43+00:00",
       "raw_samples": [
         {
           "published": "Sun, 20 Dec 2026 02:38:57 GMT",
@@ -167,30 +207,10 @@
       ]
     },
     {
-      "id": "cecaac89e8b9",
-      "title": "KPAX Missoula Area Weather: Heavy mountain snow and dangerous travel ahead - KPAX News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNU3g2RUFEU0taNWtncUp6QlhUTDR1R0J3Sng2OHZHbjVEbEFJR1FrQlFHeFNMTkdReVo2WGRSYnJCaEMwNEo3dnhfUlpRcVAyRDUxc0I0YnZ3c3lhUUJNNFotUVl2QWd1WFk0Z0gybUFWcWhoeUxBaXVxWjIteGdSSE94SXdfbjhPQzZDN091RFowMU1TSDZLSHNERFppeWU3bjNHNHRPOE56ck",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU3g2RUFEU0taNWtncUp6QlhUTDR1R0J3Sng2OHZHbjVEbEFJR1FrQlFHeFNMTkdReVo2WGRSYnJCaEMwNEo3dnhfUlpRcVAyRDUxc0I0YnZ3c3lhUUJNNFotUVl2QWd1WFk0Z0gybUFWcWhoeUxBaXVxWjIteGdSSE94SXdfbjhPQzZDN091RFowMU1TSDZLSHNERFppeWU3bjNHNHRPOE56ckF2NGtnV29uWkw4T1c2QVE?oc=5",
-      "score": 57.6,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-20T04:47:31+00:00",
-      "raw_samples": [
-        {
-          "published": "Sun, 20 Dec 2026 00:34:18 GMT",
-          "source": "KPAX News"
-        }
-      ]
-    },
-    {
-      "id": "e3662d3c6f18",
-      "title": "Thousands gather for AmericaFest; storm warnings hit holiday travel rush | Nightly Roundup - FOX 10 Phoenix",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVEpHTmxRcm9VMnQ5TWUwRC1hanBUMjFOcDdDaVVpUTVaR2xYZ2ZqOWIxcjcxQ2FndUJxeERLS0F3SFVhc29GQ1ZmUkFRQmx4X0dDYTNDLTRaTjc0MERTNElzSUNUT0dBZGYzeGZLVEZaUjRwTVh6QVEwUFptcTVreFRXUWtfcGNQUjA2UTA0NDg5dFVBM082QWVEZzNIVE01R3liTWVnSWdCck",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVEpHTmxRcm9VMnQ5TWUwRC1hanBUMjFOcDdDaVVpUTVaR2xYZ2ZqOWIxcjcxQ2FndUJxeERLS0F3SFVhc29GQ1ZmUkFRQmx4X0dDYTNDLTRaTjc0MERTNElzSUNUT0dBZGYzeGZLVEZaUjRwTVh6QVEwUFptcTVreFRXUWtfcGNQUjA2UTA0NDg5dFVBM082QWVEZzNIVE01R3liTWVnSWdCckJHQ1E0c2cyZUdoLTMt0gG-AUFVX3lxTFAxdWRITUV3TzU5a05lamVtaXBJV1hvaEp3NEdfOGtod1FqN1docm4wY3g0SDNEcTFQZEFvOUh4M3lpUFpPek45WGwtUXN5MU9FOTFyYkVRQUVKZGRpTVpUN1RIRENwcnRGMmQ4MzdBdmhmcFM3WDh0R1lWb0lmWnFrTDlYbExzcnotWlgzR2RqeVYwZGQ5WG9aMmJBdVJHcXJNaDJscWNZQjVLZU1qZHUzdVYyT05PX1NoZGlZLXc?oc=5",
+      "id": "9ef89275e7dd",
+      "title": "A tale of two cities — from Bath to Cardiff — posh to economy travel; what a bucket list this is! - Northern Kentucky Tribune",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZWFWLVNpMjZzNTFrclF4TjlxLVFPV0RoSWRlZk1fbmVUOHo2d1Q0a1BCOGlEaXUtcURYUTRkTGlTZ2pWOTFuQkxPSzBwaEpwQmxXRzd0ZE93NkZaU2o5SzdJaHpQc2wzc1ZnR2ZVOVQ3S0I0MzhnUmhwM2hQR1VBXzcwNU5ROUNYd05hNEwtT2JfUUEycjgwSUtGa0h5OW0tTDAyMWpJS01RY2",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZWFWLVNpMjZzNTFrclF4TjlxLVFPV0RoSWRlZk1fbmVUOHo2d1Q0a1BCOGlEaXUtcURYUTRkTGlTZ2pWOTFuQkxPSzBwaEpwQmxXRzd0ZE93NkZaU2o5SzdJaHpQc2wzc1ZnR2ZVOVQ3S0I0MzhnUmhwM2hQR1VBXzcwNU5ROUNYd05hNEwtT2JfUUEycjgwSUtGa0h5OW0tTDAyMWpJS01RY2ZVbzdWSldxZk1uVHhrdXVxNWN5UXI?oc=5",
       "score": 54.0,
       "sources": [
         "google_news"
@@ -198,11 +218,111 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-20T04:47:31+00:00",
+      "first_seen": "2026-12-20T11:59:43+00:00",
       "raw_samples": [
         {
-          "published": "Sun, 20 Dec 2026 01:03:58 GMT",
-          "source": "FOX 10 Phoenix"
+          "published": "Sun, 20 Dec 2026 05:50:28 GMT",
+          "source": "Northern Kentucky Tribune"
+        }
+      ]
+    },
+    {
+      "id": "5a2e3c0dfba4",
+      "title": "Hartsfield-Jackson expects millions of passengers during holiday travel rush - Atlanta News First",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQdkFnOEpGTnUwU1cwNFlqOC1mQ3pDR2ZLd0N1S2hRN01hMUNQeDVBNThXa0Z4UktUMnZyVEF5RFBhczdybUxReHdwY3hoUUxhTmgxYjktQnI1VmFPYTlrMXNWWVFXTDZoSDJLOGhmdEhkN3lCUXk4bHhMODAxb0JlZ2lxcE1HY1JGY1U1QnUtZEZNdVp6RHRrQzEwekxZSlhJSGRXcXhmb1czNk",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdkFnOEpGTnUwU1cwNFlqOC1mQ3pDR2ZLd0N1S2hRN01hMUNQeDVBNThXa0Z4UktUMnZyVEF5RFBhczdybUxReHdwY3hoUUxhTmgxYjktQnI1VmFPYTlrMXNWWVFXTDZoSDJLOGhmdEhkN3lCUXk4bHhMODAxb0JlZ2lxcE1HY1JGY1U1QnUtZEZNdVp6RHRrQzEwekxZSlhJSGRXcXhmb1czNklEZ2RQY0JNZFpuVGJQMWfSAc4BQVVfeXFMUHZwTW9XbXpCaFEzOWZnZDZfS0RNYVNGZTlMWWRVMWQ2S0ItYUlHN2c5LWhHZnA1QS15a1pUQWZMTHZ4N1ZNMWxuOU5QR2xTYXRQdXVkNEhNd1FWUjNQYzhVb2k3Qks0M1pvOVZ1VEdqTld4WmpMRjYtVVJodmhTcVNtODRoenZJZFY0cWotZ3p6Qi1rbkJTQlhEc1lrd2EzYnFnMy01NFJEalZLTGhTUU82VG45NDlqdHB6SzAxcUVaWGl0MzE3RXVsSmFRdHc?oc=5",
+      "score": 50.4,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-20T11:59:43+00:00",
+      "raw_samples": [
+        {
+          "published": "Sun, 20 Dec 2026 04:33:00 GMT",
+          "source": "Atlanta News First"
+        }
+      ]
+    },
+    {
+      "id": "a61e87c5e461",
+      "title": "6 ways to travel more for less in 2027, even if airfare stays high - USA Today",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOVE9QcU54T3AtZ0NwZ1JsSDFzdWcyMjM2aW9OWE5HMFMzdkRwOEZTTFF4UC1LZlBTakRxVnVoeHd1TEJsaGVzaGZhVDQ4blR1SUhmYzg0SDJQMjBYSGFsWWlOaVl3d0phblhERkRuS1JOWjdNTzY0ZlQtU0FuOEFLU3Bwd3dhWDhDY0dlZlhad08zUi1tRFR0ZjRB?oc=5\" target=\"_blank\"",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVE9QcU54T3AtZ0NwZ1JsSDFzdWcyMjM2aW9OWE5HMFMzdkRwOEZTTFF4UC1LZlBTakRxVnVoeHd1TEJsaGVzaGZhVDQ4blR1SUhmYzg0SDJQMjBYSGFsWWlOaVl3d0phblhERkRuS1JOWjdNTzY0ZlQtU0FuOEFLU3Bwd3dhWDhDY0dlZlhad08zUi1tRFR0ZjRB?oc=5",
+      "score": 46.8,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-20T11:59:43+00:00",
+      "raw_samples": [
+        {
+          "published": "Sun, 20 Dec 2026 10:03:00 GMT",
+          "source": "USA Today"
+        }
+      ]
+    },
+    {
+      "id": "fc42d003762f",
+      "title": "Travel: A long weekend in Washington’s Snohomish County - Christian Post",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOMkZVVS1ZV2M2YkNOazNnbFlwcGc5T3NsYmpRaWVIMmU5ZEY4V2kyTERtZ0tsdFBGYmc5aXlGcU43T0UtMlRlc3BfaGJnM1RxckNlZmQxa0dGOTNlZFljaUdaclhDT1lDYmhFMEdNR0FtNzI0cDE2UXl0MXJITE05dmtIMnExMW9adjdsSFFtYWJCdzFOc1dEWA?oc=5\" target=\"_blank\">T",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMkZVVS1ZV2M2YkNOazNnbFlwcGc5T3NsYmpRaWVIMmU5ZEY4V2kyTERtZ0tsdFBGYmc5aXlGcU43T0UtMlRlc3BfaGJnM1RxckNlZmQxa0dGOTNlZFljaUdaclhDT1lDYmhFMEdNR0FtNzI0cDE2UXl0MXJITE05dmtIMnExMW9adjdsSFFtYWJCdzFOc1dEWA?oc=5",
+      "score": 43.2,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-20T11:59:43+00:00",
+      "raw_samples": [
+        {
+          "published": "Sun, 20 Dec 2026 05:03:46 GMT",
+          "source": "Christian Post"
+        }
+      ]
+    },
+    {
+      "id": "dc2cfb414d4f",
+      "title": "MCO Christmas travel numbers - WFTV",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNSWxIZThHakFoYTJCN0doUVhwMGVibjJmNWQzV0htOUd0TXNZV1FKMkdyaXp5NmowNDFoWWw0UEJvaHRDMVA2RF9sM0k5LXljRkNEaDdyVDR1REhhZlNwRHI3Umh2YldNUEktdjlCRDZlSGl4SXlmT3U3NVhmQk9jcTBNckJjdzlkMm02MzAtMFRBa2VfOWhR?oc=5\" target=\"_blank\">MCO",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSWxIZThHakFoYTJCN0doUVhwMGVibjJmNWQzV0htOUd0TXNZV1FKMkdyaXp5NmowNDFoWWw0UEJvaHRDMVA2RF9sM0k5LXljRkNEaDdyVDR1REhhZlNwRHI3Umh2YldNUEktdjlCRDZlSGl4SXlmT3U3NVhmQk9jcTBNckJjdzlkMm02MzAtMFRBa2VfOWhR?oc=5",
+      "score": 39.6,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-20T11:59:43+00:00",
+      "raw_samples": [
+        {
+          "published": "Sun, 20 Dec 2026 00:18:25 GMT",
+          "source": "WFTV"
+        }
+      ]
+    },
+    {
+      "id": "28630f78b528",
+      "title": "Near-record holiday travel expected as gas prices fall across Mid-Missouri - ABC17NEWS",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQUkplM0VYVlNUZHRqVlA5dmVKaUlXQV9adkdGaXhWbldDTXFhRG1LdFVUR3hISHc0cWZWanhzOGFNUXVuZE1Dam1zRmRvOWc2b3J4SXBXWWVwbTFic3o4eVFYLXBLOXh0SDRlSGhqV1lCODhzQ1Z0SGtDaHpwQ0xHWU9JbVUwZG5iTS1TVjhpaGVmRFM5MlJUTDVXQzVJQXpTcHloZEllNllfV1",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUkplM0VYVlNUZHRqVlA5dmVKaUlXQV9adkdGaXhWbldDTXFhRG1LdFVUR3hISHc0cWZWanhzOGFNUXVuZE1Dam1zRmRvOWc2b3J4SXBXWWVwbTFic3o4eVFYLXBLOXh0SDRlSGhqV1lCODhzQ1Z0SGtDaHpwQ0xHWU9JbVUwZG5iTS1TVjhpaGVmRFM5MlJUTDVXQzVJQXpTcHloZEllNllfV1Jud3RfMnpRaw?oc=5",
+      "score": 36.0,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-20T11:59:43+00:00",
+      "raw_samples": [
+        {
+          "published": "Sun, 20 Dec 2026 11:01:04 GMT",
+          "source": "ABC17NEWS"
         }
       ]
     },
@@ -211,110 +331,6 @@
       "title": "Gas prices falling ahead of holiday travel - AZ Family",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQcGRrUmprVHE5Tkh0THpnZkR1cGxZeFZaWlJGQVU2TExQWVBqOUtQVHcySXI2Y2dxb0g2QjJPZzF2QVlRb2QtN0Eybi04QjU2VWhwaXNqLUM0X0dSM2xWdXA2SEhCU3hqd2RDdThXTHBDa0xPdHlIVTdqMkpybVZJdUNn0gGWAUFVX3lxTE9HRXVYSUFUcmJoZ08tcmI5T1FvdGlQSWNEVHFHX2",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcGRrUmprVHE5Tkh0THpnZkR1cGxZeFZaWlJGQVU2TExQWVBqOUtQVHcySXI2Y2dxb0g2QjJPZzF2QVlRb2QtN0Eybi04QjU2VWhwaXNqLUM0X0dSM2xWdXA2SEhCU3hqd2RDdThXTHBDa0xPdHlIVTdqMkpybVZJdUNn0gGWAUFVX3lxTE9HRXVYSUFUcmJoZ08tcmI5T1FvdGlQSWNEVHFHX2Nkdl9JLUtFUU14Nnp3N25tem83UlBtOU1tTXY3Mkl1LTV4cHJEQ28tZFlTTEdyQWVvQTdNblFZZG5Gc19LQVJrV3MzQmtvbGdGTy1kVnFKZmg1NTM5emZhYXppXzFnN3Z5ZHlPQmM4U0t4SU5EcGZQdw?oc=5",
-      "score": 52.2,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-20T04:47:31+00:00",
-      "raw_samples": [
-        {
-          "published": "Sat, 19 Dec 2026 23:31:00 GMT",
-          "source": "AZ Family"
-        },
-        {
-          "published": "Sat, 19 Dec 2026 23:30:00 GMT",
-          "source": "KSLA"
-        }
-      ]
-    },
-    {
-      "id": "da1d8e40b59d",
-      "title": "Fast-moving storm could disrupt Christmas travel across Great Lakes, Northeast - FOX Weather",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxORnRtbjhBTzIxTldTSTgxRnYxS2trSzgxaDRiR2FDVlN1RnZqdlh5WkdjVkZIUDkzaGVaRUl3Q3JGWVZoa2RvaURoVEROSGxzdDFQVFhMVkpEYk81SjVyZVVVcnRPaW9wUTIyMS01aGJnX0NnSEpBekNheGhrT3F5czB3dzQxMUFnSkN6cUpRTDRVdnktOS1GbGY0bVRWam1Vd2JyOC1JUW92Zk",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORnRtbjhBTzIxTldTSTgxRnYxS2trSzgxaDRiR2FDVlN1RnZqdlh5WkdjVkZIUDkzaGVaRUl3Q3JGWVZoa2RvaURoVEROSGxzdDFQVFhMVkpEYk81SjVyZVVVcnRPaW9wUTIyMS01aGJnX0NnSEpBekNheGhrT3F5czB3dzQxMUFnSkN6cUpRTDRVdnktOS1GbGY0bVRWam1Vd2JyOC1JUW92ZkhwY2I1ZmpSQU90dTZp0gG-AUFVX3lxTFB4amxaQV9NTk12c0pkdE4wd0J0SWxvQkM3R0lDWk9HckpkX3lnTTRELTRWM3JPc1lhM0pmTDlEcm5WSm1TaXBmWHBZdTZlQlA2N1hmR0M2dFBVcFdmdjlGMUgzdEd2WUY3cTZNdEdiOXdQdW0xTWVkVFhHbzREY3YtQlJmcDdxQnN2RS1rNlA1Ni10SExBWGdEb0xrVC1RdDdBcDNxUG5aMk13ZEJkNmdLUGJTeUZoTVN1a21JOFE?oc=5",
-      "score": 50.4,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-20T04:47:31+00:00",
-      "raw_samples": [
-        {
-          "published": "Sat, 19 Dec 2026 23:11:00 GMT",
-          "source": "FOX Weather"
-        }
-      ]
-    },
-    {
-      "id": "5f1b70591137",
-      "title": "Christmas week storm could snarl holiday travel for millions - The Weather Channel",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5nOEQwd1RwMlR5aHN1akRHcVQxdkxpcVVtMGJZWkxramxadnhBOWVheUwxNE9DVUx1SWVGYUpOekVkWC1UdVYxMGtiOXBobnBpV25NQ21HdllHWmhNb3N3S1AwYjAwX3pMS0h4UTFYYk5FcXJfZ2xqRQ?oc=5\" target=\"_blank\">Christmas week storm could snarl holiday trav",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nOEQwd1RwMlR5aHN1akRHcVQxdkxpcVVtMGJZWkxramxadnhBOWVheUwxNE9DVUx1SWVGYUpOekVkWC1UdVYxMGtiOXBobnBpV25NQ21HdllHWmhNb3N3S1AwYjAwX3pMS0h4UTFYYk5FcXJfZ2xqRQ?oc=5",
-      "score": 46.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-20T04:47:31+00:00",
-      "raw_samples": [
-        {
-          "published": "Sat, 19 Dec 2026 19:44:00 GMT",
-          "source": "The Weather Channel"
-        }
-      ]
-    },
-    {
-      "id": "fff7418405d1",
-      "title": "Holiday travel rush brings heavy traffic to Sea-Tac, snow to Washington mountain passes - KING5.com",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcDFEZHVkZWFVWnc4UjFGNktIYi0wdUtkSXVCTXdqeGR6UEZ6SXJxSWxxYm91MUZIc2lrdjlyVU5rZnQtLTg4YU5rRkZYUnZ1ekdEUjJjRGhWX2ZseDg1MXl2NE5WUy1BcEQ3VEZ4a3FmdGNjYXZuUTdqVWR0SGUtX3h6MkV2aTRrR0ZLdTVzNENjRUU3LXdPRXhFcExnQmxjcXgzUGZVdTBJak",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcDFEZHVkZWFVWnc4UjFGNktIYi0wdUtkSXVCTXdqeGR6UEZ6SXJxSWxxYm91MUZIc2lrdjlyVU5rZnQtLTg4YU5rRkZYUnZ1ekdEUjJjRGhWX2ZseDg1MXl2NE5WUy1BcEQ3VEZ4a3FmdGNjYXZuUTdqVWR0SGUtX3h6MkV2aTRrR0ZLdTVzNENjRUU3LXdPRXhFcExnQmxjcXgzUGZVdTBJakZfaDBKZldlUHl1QzlaWUhWbUs5SXltMW5wU3ZLamNSTGRISWc4c0dTOEw3cHVjQ3gtLVFIaDhYQ2pxdXlZWF91U0F0TWhHX1VqdU1nRk54c3o?oc=5",
-      "score": 39.6,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-20T04:47:31+00:00",
-      "raw_samples": [
-        {
-          "published": "Sun, 20 Dec 2026 00:07:00 GMT",
-          "source": "KING5.com"
-        }
-      ]
-    },
-    {
-      "id": "6448a313e302",
-      "title": "Holiday Travel Forecast: Busy Roads and Weather Delays - KIRO 7 News Seattle",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOWVlnbkFWalFTdHJRN3Z4SnZxc3YyNU9Vdl9GODVQS2N0RHVfVVMyS1NGT2ROcHhHVS02NEtVRHZnSVNyX21VbGhYT2wwcDYwT3VMRW90QW05MWZxOXFrLTQtX1dyQU9ibzQxaHV5em1LU1R2S2U1NWd1dHZiVUtMVkVqUWdTb0FfczVIRy15eE9sWUhSZTVCZGFnM0g4akVPVk9vcXpvUQ?oc=",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWVlnbkFWalFTdHJRN3Z4SnZxc3YyNU9Vdl9GODVQS2N0RHVfVVMyS1NGT2ROcHhHVS02NEtVRHZnSVNyX21VbGhYT2wwcDYwT3VMRW90QW05MWZxOXFrLTQtX1dyQU9ibzQxaHV5em1LU1R2S2U1NWd1dHZiVUtMVkVqUWdTb0FfczVIRy15eE9sWUhSZTVCZGFnM0g4akVPVk9vcXpvUQ?oc=5",
-      "score": 36.0,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-20T04:47:31+00:00",
-      "raw_samples": [
-        {
-          "published": "Sun, 20 Dec 2026 01:56:18 GMT",
-          "source": "KIRO 7 News Seattle"
-        }
-      ]
-    },
-    {
-      "id": "4fc373cc89e7",
-      "title": "Where to Go for an Accessible Luxury Vacation, According to a Travel Advisor - Yahoo",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQdzl1d09aS0g3OGw4ZGJSQmMtVE1xdWJwaWlEN21GY0JvMUxZNTJBeENCcTZ0Z2o3QUEtWGpnUnhOSTlCbTlnR2hxdG5FRUFyVUxSaFhiOVQ1WVowajJTSUZPV0JIT29WaXRJVzlVUHZHb1N4Sk1HUWd3b3BwaTlYSHVCMWdQdU00eUs1dDVaTWVrMC1YamxjLVNGUU44OWg1ck9iTEE0ZFA5Yk",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdzl1d09aS0g3OGw4ZGJSQmMtVE1xdWJwaWlEN21GY0JvMUxZNTJBeENCcTZ0Z2o3QUEtWGpnUnhOSTlCbTlnR2hxdG5FRUFyVUxSaFhiOVQ1WVowajJTSUZPV0JIT29WaXRJVzlVUHZHb1N4Sk1HUWd3b3BwaTlYSHVCMWdQdU00eUs1dDVaTWVrMC1YamxjLVNGUU44OWg1ck9iTEE0ZFA5YklW?oc=5",
       "score": 32.4,
       "sources": [
         "google_news"
@@ -322,19 +338,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-20T04:47:31+00:00",
+      "first_seen": "2026-12-20T11:59:43+00:00",
       "raw_samples": [
         {
-          "published": "Sun, 20 Dec 2026 02:00:00 GMT",
-          "source": "Yahoo"
+          "published": "Sat, 19 Dec 2026 23:31:00 GMT",
+          "source": "AZ Family"
         }
       ]
     },
     {
-      "id": "fae9a3dfcf74",
-      "title": "Rain, wind and snow may threaten Christmas travel as storms develop - USA Today",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOaEsxNVdwSko5TmFHcFh6RWd3cmdtdXowWGR3dHBLYVFfd2FRNnNHbXRvNDZfdXJ5MnJzU2FtMzA2T3VISWJfZXkxa3I3TmhUR1VrSGtNU0RYTkhPWTIwRVljbnhLYnBrUkxZOGhqTy04QmlpYzY0VDY3OVEzZVk1M1I5dkV4SXFwSFF3ZnJ6Ty1qZkpaNHMtakRWQ1p4VEJ4?oc=5\" target=",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaEsxNVdwSko5TmFHcFh6RWd3cmdtdXowWGR3dHBLYVFfd2FRNnNHbXRvNDZfdXJ5MnJzU2FtMzA2T3VISWJfZXkxa3I3TmhUR1VrSGtNU0RYTkhPWTIwRVljbnhLYnBrUkxZOGhqTy04QmlpYzY0VDY3OVEzZVk1M1I5dkV4SXFwSFF3ZnJ6Ty1qZkpaNHMtakRWQ1p4VEJ4?oc=5",
+      "id": "03bb67aaa99c",
+      "title": "2.9 million Tennesseans to travel for holidays. Here's what to know - WSMV",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQMzNZNEd1eGliZXM5MTRQTENxakFBbVQ3VVVvNE9oSDhFQjBmOFJlQTJyaFA1eWRwdkRkaGVYUzYxaTFZdk5CZzQ0ZHM4UTl6SFNuc1JoZnplZG1uR0VrdDhkelRRbUNhV0lRdEJWNmpFVWtwTEZTTWU4TjdNNkZmQldQOHllREgxR2lnamRyNzFtS3B4TmM1eg?oc=5\" target=\"_blank\">2",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMzNZNEd1eGliZXM5MTRQTENxakFBbVQ3VVVvNE9oSDhFQjBmOFJlQTJyaFA1eWRwdkRkaGVYUzYxaTFZdk5CZzQ0ZHM4UTl6SFNuc1JoZnplZG1uR0VrdDhkelRRbUNhV0lRdEJWNmpFVWtwTEZTTWU4TjdNNkZmQldQOHllREgxR2lnamRyNzFtS3B4TmM1eg?oc=5",
       "score": 28.8,
       "sources": [
         "google_news"
@@ -342,19 +358,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-20T04:47:31+00:00",
+      "first_seen": "2026-12-20T11:59:43+00:00",
       "raw_samples": [
         {
-          "published": "Sat, 19 Dec 2026 21:16:00 GMT",
-          "source": "USA Today"
+          "published": "Sun, 20 Dec 2026 00:12:13 GMT",
+          "source": "WSMV"
         }
       ]
     },
     {
-      "id": "6f7e5d342811",
-      "title": "Detroit Lions provide travel update for Jameson Williams before Vikings game - MLive.com",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNXzJraFRMWUkwcUtLNk93ZTNVSm1ncmNDYTdXaEZ1c3JEaTFIWEJCY1YtVDlUVEtKeUVTQl9SdW5TcjI1NzhyOHQzRmx2aElGSS1FeGlkWTYyZE5FZ0JQaEYxTVFoajh0cHpvLThvc0dLQUhTbV9hZkNfZEVkOUMxMG0zOEEwUnFTc1pURGIzWHhxMnh3QXdYSDJDMXYxSTRrMS1IaU5rTkVrY1",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNXzJraFRMWUkwcUtLNk93ZTNVSm1ncmNDYTdXaEZ1c3JEaTFIWEJCY1YtVDlUVEtKeUVTQl9SdW5TcjI1NzhyOHQzRmx2aElGSS1FeGlkWTYyZE5FZ0JQaEYxTVFoajh0cHpvLThvc0dLQUhTbV9hZkNfZEVkOUMxMG0zOEEwUnFTc1pURGIzWHhxMnh3QXdYSDJDMXYxSTRrMS1IaU5rTkVrY1c2dlI0X1ZGRDU1cGdR?oc=5",
+      "id": "f8c505c9a8f1",
+      "title": "RV Travel Newsletter for Sunday, December 20, 2026 - RVtravel",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDZS1zM3p1SUhoRkxNbW42azZqMUhIZ1Z3cy1QeldnZVpRRXR2T0tEa0JDUkxYelNLWVd4UW5iWml3SE9jTnR5d0d1SkhDYmVfNGpxZUJrUUoxeko3ODZrbHlVYlFTdlJ0?oc=5\" target=\"_blank\">RV Travel Newsletter for Sunday, December 20, 2026</a>&nbsp;&nbsp;<",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDZS1zM3p1SUhoRkxNbW42azZqMUhIZ1Z3cy1QeldnZVpRRXR2T0tEa0JDUkxYelNLWVd4UW5iWml3SE9jTnR5d0d1SkhDYmVfNGpxZUJrUUoxeko3ODZrbHlVYlFTdlJ0?oc=5",
       "score": 25.2,
       "sources": [
         "google_news"
@@ -362,19 +378,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-20T04:47:31+00:00",
+      "first_seen": "2026-12-20T11:59:43+00:00",
       "raw_samples": [
         {
-          "published": "Sat, 19 Dec 2026 20:44:00 GMT",
-          "source": "MLive.com"
+          "published": "Sun, 20 Dec 2026 09:35:07 GMT",
+          "source": "RVtravel"
         }
       ]
     },
     {
-      "id": "e164050c08c8",
-      "title": "Winter Storm Expected to Impact Travel in the Sierra - YubaNet",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNVzNTQjZYUzlFUzFVaWpNMl9UY0pCLXBmUkNhSFZxbm5xQlFRREY2MTVHUjlXTWhidkJQdlhCQUU1NHlHSUFsZVRrWmZNaFkzQjFZREFlck9xdEdmMmgyWjlWd29NODdva2xfX2Q0U3FhdGtzMmotRGdBRGlDelRhbE5FODdQRmo3ckE?oc=5\" target=\"_blank\">Winter Storm Expecte",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVzNTQjZYUzlFUzFVaWpNMl9UY0pCLXBmUkNhSFZxbm5xQlFRREY2MTVHUjlXTWhidkJQdlhCQUU1NHlHSUFsZVRrWmZNaFkzQjFZREFlck9xdEdmMmgyWjlWd29NODdva2xfX2Q0U3FhdGtzMmotRGdBRGlDelRhbE5FODdQRmo3ckE?oc=5",
+      "id": "3b37d1f2ba8a",
+      "title": "I’ve Been a Travel Writer for 4 Years—Here Are 12 Deals I’m Eyeing in Amazon’s Big Super Sunday Sale, From $10 - Travel + Leisure",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNeFB3SVVJZjFKSlRJWnNhaWJPYjVlMXZBcjc3djJYQ3dvSXRvR3BFZlJEOGpZeGVnbGdjQ1VoSEN0ZnNhS21PcC1kZnJYLUo5M3h5ZlYwMGc2bDZuUGRWNzdYUlJzR08yV3VMQkJodjRxSjd4d1FBbnFQaTFyWE5sV1Y1MEhEX091RGJ5VHYxbS1la2Zyc3RscWNudUY3Zw?oc=5\" target=\"_",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeFB3SVVJZjFKSlRJWnNhaWJPYjVlMXZBcjc3djJYQ3dvSXRvR3BFZlJEOGpZeGVnbGdjQ1VoSEN0ZnNhS21PcC1kZnJYLUo5M3h5ZlYwMGc2bDZuUGRWNzdYUlJzR08yV3VMQkJodjRxSjd4d1FBbnFQaTFyWE5sV1Y1MEhEX091RGJ5VHYxbS1la2Zyc3RscWNudUY3Zw?oc=5",
       "score": 21.6,
       "sources": [
         "google_news"
@@ -382,11 +398,11 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-20T04:47:31+00:00",
+      "first_seen": "2026-12-20T11:59:43+00:00",
       "raw_samples": [
         {
-          "published": "Sat, 19 Dec 2026 22:36:31 GMT",
-          "source": "YubaNet"
+          "published": "Sun, 20 Dec 2026 10:30:00 GMT",
+          "source": "Travel + Leisure"
         }
       ]
     }

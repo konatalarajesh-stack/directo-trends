@@ -2,15 +2,15 @@
   "schema_version": 1,
   "niche": "fitness",
   "region": "CA",
-  "generated_at": "2026-12-20T04:56:21+00:00",
+  "generated_at": "2026-12-20T12:08:35+00:00",
   "cache_ttl_hours": 6,
-  "count": 20,
+  "count": 25,
   "trends": [
     {
-      "id": "b8a2ff321fb7",
-      "title": "Column | New research reveals a surprising benefit of a high-protein breakfast - The Washington Post",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQTlVxZF9JcXExQ2F1Q0Z3dkI1Nm1rZXhTUkhaenExeXpfdG5kQTJ2ZVI5T1BPSTFqc0Q3STdjVkNvQURaYmVsdnRSLXlaQmNYbkU4eW9FR2dmTW5nSk85Y21RdkdsWlM1MkUyOGh0WkpzZXdPSEZQdjIxakUxYXBIV19Rc3hnUGNyRElWcXZNcFVDQkFVbVVSa1RrMDU1QmtUMkJpVmlB?oc=5\"",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTlVxZF9JcXExQ2F1Q0Z3dkI1Nm1rZXhTUkhaenExeXpfdG5kQTJ2ZVI5T1BPSTFqc0Q3STdjVkNvQURaYmVsdnRSLXlaQmNYbkU4eW9FR2dmTW5nSk85Y21RdkdsWlM1MkUyOGh0WkpzZXdPSEZQdjIxakUxYXBIV19Rc3hnUGNyRElWcXZNcFVDQkFVbVVSa1RrMDU1QmtUMkJpVmlB?oc=5",
+      "id": "6b1eee702905",
+      "title": "Fitness: The good, bad and ugly of fitness influencers - Montreal Gazette",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPSzQ0MHM1dXJLTm1HaTNRbTdmdnJQWnhqSUVKVkZNVUpiMjN2WHdMbG9rU0ttTmVwdlJiYVAyb2dTOHc4UlNSakQzZndjd2dnSUlXUGR3b1phOUl6cEdyRzFvSDI3Q0J3bGFuMHN5cUlwdnJRSVRaRzR3WVlIbjI4R1BmeUotT0s0bDgxTUQ4X2t5QQ?oc=5\" target=\"_blank\">Fitness: ",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSzQ0MHM1dXJLTm1HaTNRbTdmdnJQWnhqSUVKVkZNVUpiMjN2WHdMbG9rU0ttTmVwdlJiYVAyb2dTOHc4UlNSakQzZndjd2dnSUlXUGR3b1phOUl6cEdyRzFvSDI3Q0J3bGFuMHN5cUlwdnJRSVRaRzR3WVlIbjI4R1BmeUotT0s0bDgxTUQ4X2t5QQ?oc=5",
       "score": 90.0,
       "sources": [
         "google_news"
@@ -18,7 +18,27 @@
       "source_count": 1,
       "niche": "fitness",
       "region": "CA",
-      "first_seen": "2026-12-20T04:47:17+00:00",
+      "first_seen": "2026-12-20T11:59:29+00:00",
+      "raw_samples": [
+        {
+          "published": "Sun, 20 Dec 2026 11:15:00 GMT",
+          "source": "Montreal Gazette"
+        }
+      ]
+    },
+    {
+      "id": "b8a2ff321fb7",
+      "title": "Column | New research reveals a surprising benefit of a high-protein breakfast - The Washington Post",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQTlVxZF9JcXExQ2F1Q0Z3dkI1Nm1rZXhTUkhaenExeXpfdG5kQTJ2ZVI5T1BPSTFqc0Q3STdjVkNvQURaYmVsdnRSLXlaQmNYbkU4eW9FR2dmTW5nSk85Y21RdkdsWlM1MkUyOGh0WkpzZXdPSEZQdjIxakUxYXBIV19Rc3hnUGNyRElWcXZNcFVDQkFVbVVSa1RrMDU1QmtUMkJpVmlB?oc=5\"",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTlVxZF9JcXExQ2F1Q0Z3dkI1Nm1rZXhTUkhaenExeXpfdG5kQTJ2ZVI5T1BPSTFqc0Q3STdjVkNvQURaYmVsdnRSLXlaQmNYbkU4eW9FR2dmTW5nSk85Y21RdkdsWlM1MkUyOGh0WkpzZXdPSEZQdjIxakUxYXBIV19Rc3hnUGNyRElWcXZNcFVDQkFVbVVSa1RrMDU1QmtUMkJpVmlB?oc=5",
+      "score": 79.2,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "fitness",
+      "region": "CA",
+      "first_seen": "2026-12-20T11:59:29+00:00",
       "raw_samples": [
         {
           "published": "Sat, 19 Dec 2026 18:00:00 GMT",
@@ -31,14 +51,14 @@
       "title": "Arizona State staff described 'playing dumb' planning unapproved workout that led to Mayich's collapse: report - CBC",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQRF9ock1pdXAxX0tRSmdfWG9PLUVDd24teVhMUUljWFEyOWZFck1RMWRyRW95a0xMNml4UlI4SFgwVU53LXZrdGZXcTFQUFpycVZEaktIT1U2VkpjWUtwNU0xaW5NN3hJNmdGeFZlUnlhR3M3ODVhYlFKM28xNjJ4UWdHZGsyYk01dldBWjRqbFNiaE0wd201TE5B?oc=5\" target=\"_blank\"",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRF9ock1pdXAxX0tRSmdfWG9PLUVDd24teVhMUUljWFEyOWZFck1RMWRyRW95a0xMNml4UlI4SFgwVU53LXZrdGZXcTFQUFpycVZEaktIT1U2VkpjWUtwNU0xaW5NN3hJNmdGeFZlUnlhR3M3ODVhYlFKM28xNjJ4UWdHZGsyYk01dldBWjRqbFNiaE0wd201TE5B?oc=5",
-      "score": 86.4,
+      "score": 75.6,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "fitness",
       "region": "CA",
-      "first_seen": "2026-12-20T04:47:17+00:00",
+      "first_seen": "2026-12-20T11:59:29+00:00",
       "raw_samples": [
         {
           "published": "Fri, 18 Dec 2026 18:32:51 GMT",
@@ -47,18 +67,38 @@
       ]
     },
     {
-      "id": "1230a35f3658",
-      "title": "Fitness trackers can boost motivation and movement but at a surprising cost - The Brighter Side of News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQWF9Bc3RpcWJiWDZjcEhYN1BHdG1ZNTN5MjZXVnpiS1FCMFVjYUQ5TWhKcGxJSXVtc2hUUTc1Sk5wM3NDelpkdk9HNnp2LWVRS2lKMVM4OTZIaDZ0UHQwQXpMaEZta2VtYTNLc2g2Y3JIYmItSmcxSlNnMDVjMkVtOWp3aXVoRGxFcmNCVjVGc0FjYlZfUExETG5GMnJOZ01xRlMzSlA1X1hvYz",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWF9Bc3RpcWJiWDZjcEhYN1BHdG1ZNTN5MjZXVnpiS1FCMFVjYUQ5TWhKcGxJSXVtc2hUUTc1Sk5wM3NDelpkdk9HNnp2LWVRS2lKMVM4OTZIaDZ0UHQwQXpMaEZta2VtYTNLc2g2Y3JIYmItSmcxSlNnMDVjMkVtOWp3aXVoRGxFcmNCVjVGc0FjYlZfUExETG5GMnJOZ01xRlMzSlA1X1hvYzM5bFVkYzdLVnU?oc=5",
-      "score": 82.8,
+      "id": "592d0c20050a",
+      "title": "I tried Apple’s new Gym Strength feature and here’s what runners should know - Canadian Running Magazine",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNeXp2NTl4TFY4bDlMdkd3X0xtaFRsMmYtdUZuMFNBUnVwdGs4NWZpQnpXY2xfWmc1bzRkNzRMYkEyc0hYRVZSenNxMXhuRVRWXzJYdEtfeEVpdmRnaHdUeUxZcnhkVFE5S0QxV245TWdIb3BYWWI2LWVjWW9ISjJQR2N1eVotd3IxcXNpUnlNekVfVDBFMGtnMW5aekVKQ0ZBdG1pMGd4WlpfbG",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeXp2NTl4TFY4bDlMdkd3X0xtaFRsMmYtdUZuMFNBUnVwdGs4NWZpQnpXY2xfWmc1bzRkNzRMYkEyc0hYRVZSenNxMXhuRVRWXzJYdEtfeEVpdmRnaHdUeUxZcnhkVFE5S0QxV245TWdIb3BYWWI2LWVjWW9ISjJQR2N1eVotd3IxcXNpUnlNekVfVDBFMGtnMW5aekVKQ0ZBdG1pMGd4WlpfbGFpdllXNWZHc1UzMmVqSUktdg?oc=5",
+      "score": 72.0,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "fitness",
       "region": "CA",
-      "first_seen": "2026-12-20T04:47:17+00:00",
+      "first_seen": "2026-12-20T11:59:29+00:00",
+      "raw_samples": [
+        {
+          "published": "Fri, 18 Dec 2026 21:54:17 GMT",
+          "source": "Canadian Running Magazine"
+        }
+      ]
+    },
+    {
+      "id": "1230a35f3658",
+      "title": "Fitness trackers can boost motivation and movement but at a surprising cost - The Brighter Side of News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQWF9Bc3RpcWJiWDZjcEhYN1BHdG1ZNTN5MjZXVnpiS1FCMFVjYUQ5TWhKcGxJSXVtc2hUUTc1Sk5wM3NDelpkdk9HNnp2LWVRS2lKMVM4OTZIaDZ0UHQwQXpMaEZta2VtYTNLc2g2Y3JIYmItSmcxSlNnMDVjMkVtOWp3aXVoRGxFcmNCVjVGc0FjYlZfUExETG5GMnJOZ01xRlMzSlA1X1hvYz",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWF9Bc3RpcWJiWDZjcEhYN1BHdG1ZNTN5MjZXVnpiS1FCMFVjYUQ5TWhKcGxJSXVtc2hUUTc1Sk5wM3NDelpkdk9HNnp2LWVRS2lKMVM4OTZIaDZ0UHQwQXpMaEZta2VtYTNLc2g2Y3JIYmItSmcxSlNnMDVjMkVtOWp3aXVoRGxFcmNCVjVGc0FjYlZfUExETG5GMnJOZ01xRlMzSlA1X1hvYzM5bFVkYzdLVnU?oc=5",
+      "score": 68.4,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "fitness",
+      "region": "CA",
+      "first_seen": "2026-12-20T11:59:29+00:00",
       "raw_samples": [
         {
           "published": "Sat, 19 Dec 2026 23:07:00 GMT",
@@ -71,14 +111,14 @@
       "title": "Kerry Washington, 49, highlights abs in curve-hugging gym set as fans are left inspired: 'All the motivation I need' - HELLO!",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTVJ3VWtaWC0xMml1LVVrS1dmM0Zhc0JUaDVSd3hjdTVrSnBWYjB5MHd4a3JNV2VwY2N5QXVGWEhwU3NjVE41SFdDaUhJYks2a2NYWHNUbGQ0b2ZjTnc1TFhQd21xbmlXMk4tR1Z6Nmp5Z095SUM1ZnlaX25hVHl5R2N4M1g2dnBUNm9TMHhOX0FNWGdhWWhfNk1jY0RUdHppNDRzbkxSeVViNz",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTVJ3VWtaWC0xMml1LVVrS1dmM0Zhc0JUaDVSd3hjdTVrSnBWYjB5MHd4a3JNV2VwY2N5QXVGWEhwU3NjVE41SFdDaUhJYks2a2NYWHNUbGQ0b2ZjTnc1TFhQd21xbmlXMk4tR1Z6Nmp5Z095SUM1ZnlaX25hVHl5R2N4M1g2dnBUNm9TMHhOX0FNWGdhWWhfNk1jY0RUdHppNDRzbkxSeVViNzRxalVHakVTbUtBeHJrUHNYZ2lJNGpOTDVraXQ0NA?oc=5",
-      "score": 79.2,
+      "score": 64.8,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "fitness",
       "region": "CA",
-      "first_seen": "2026-12-20T04:47:17+00:00",
+      "first_seen": "2026-12-20T11:59:29+00:00",
       "raw_samples": [
         {
           "published": "Sun, 20 Dec 2026 03:00:47 GMT",
@@ -87,78 +127,115 @@
       ]
     },
     {
-      "id": "592d0c20050a",
-      "title": "I tried Apple’s new Gym Strength feature and here’s what runners should know - Canadian Running Magazine",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNeXp2NTl4TFY4bDlMdkd3X0xtaFRsMmYtdUZuMFNBUnVwdGs4NWZpQnpXY2xfWmc1bzRkNzRMYkEyc0hYRVZSenNxMXhuRVRWXzJYdEtfeEVpdmRnaHdUeUxZcnhkVFE5S0QxV245TWdIb3BYWWI2LWVjWW9ISjJQR2N1eVotd3IxcXNpUnlNekVfVDBFMGtnMW5aekVKQ0ZBdG1pMGd4WlpfbG",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeXp2NTl4TFY4bDlMdkd3X0xtaFRsMmYtdUZuMFNBUnVwdGs4NWZpQnpXY2xfWmc1bzRkNzRMYkEyc0hYRVZSenNxMXhuRVRWXzJYdEtfeEVpdmRnaHdUeUxZcnhkVFE5S0QxV245TWdIb3BYWWI2LWVjWW9ISjJQR2N1eVotd3IxcXNpUnlNekVfVDBFMGtnMW5aekVKQ0ZBdG1pMGd4WlpfbGFpdllXNWZHc1UzMmVqSUktdg?oc=5",
-      "score": 75.6,
+      "id": "1d5f98fe6c17",
+      "title": "Free Brazilian gym offers workouts, whey protein and dignity for homeless and recovering addicts - Toronto Star",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAJBVV95cUxPTVlIZDdRUUJyTm1rMVFhN1M3aHlCRXRYNDd5V18zLUZPM0Q0eUExWDlVYjlwbWcwTzQtXzFDcXg1M2pOUzdUOTdySl9PX3I0UEVYbTdIZFZfeEJodWRRT2dXbEw4NmV6OGJRQm11YnVnYU4zQzR6eFA2ZVM4VzMxTks0WEpBQmhCNFc5bktGZkI2c0N4dDQyZXluVktndS1BYTFHSzB2QzZtNG",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPTVlIZDdRUUJyTm1rMVFhN1M3aHlCRXRYNDd5V18zLUZPM0Q0eUExWDlVYjlwbWcwTzQtXzFDcXg1M2pOUzdUOTdySl9PX3I0UEVYbTdIZFZfeEJodWRRT2dXbEw4NmV6OGJRQm11YnVnYU4zQzR6eFA2ZVM4VzMxTks0WEpBQmhCNFc5bktGZkI2c0N4dDQyZXluVktndS1BYTFHSzB2QzZtNG52QkRwOWQ2Wnhnd2d3MlBMeG5LbnRiemlEeDVLdjJwMDQ4ZjJ0b21qUnVtc2pEUVk2d054blpyc2JXM1VJSV9xREJFeldDdEFudEJiakxlNW9MTjB0VFY4eTU4ZEM2aTBNb2d3Z1hzTkpUb0JW?oc=5",
+      "score": 63.6,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "fitness",
       "region": "CA",
-      "first_seen": "2026-12-20T04:47:17+00:00",
+      "first_seen": "2026-12-20T11:59:29+00:00",
       "raw_samples": [
         {
-          "published": "Fri, 18 Dec 2026 21:54:17 GMT",
-          "source": "Canadian Running Magazine"
+          "published": "Sun, 20 Dec 2026 10:10:27 GMT",
+          "source": "Toronto Star"
+        },
+        {
+          "published": "Sun, 20 Dec 2026 09:02:53 GMT",
+          "source": "Yahoo News Canada"
+        },
+        {
+          "published": "Sun, 20 Dec 2026 10:09:35 GMT",
+          "source": "Oskaloosa Herald"
         }
       ]
     },
     {
-      "id": "46c9ee368671",
-      "title": "Radio City Rockettes Talk Fitness Routines And Breast Cancer Screening - Forbes",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPWDJvQVRTenhqVkNDcGRCRVpYdXpidGstTGROTHAtbVhyenlnRERwajBzOEF3cUNmTUJja0JCRnpiRVpMWVJWQXZzdUVUc2JNUkpmZ1hQdnJNUkpVMmVzaUtpZFExT1hVVHN3a281V0d3andPa3RlVWlkOS01Q3dvMjVmMW1xTVFCMnA0R05QcUx3RmpsbHVFcVg4YlpQTmtVRElseGZlalk4eT",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWDJvQVRTenhqVkNDcGRCRVpYdXpidGstTGROTHAtbVhyenlnRERwajBzOEF3cUNmTUJja0JCRnpiRVpMWVJWQXZzdUVUc2JNUkpmZ1hQdnJNUkpVMmVzaUtpZFExT1hVVHN3a281V0d3andPa3RlVWlkOS01Q3dvMjVmMW1xTVFCMnA0R05QcUx3RmpsbHVFcVg4YlpQTmtVRElseGZlalk4eTNxNk9wZzRsQ3pLZ2VVVnYtRw?oc=5",
-      "score": 72.0,
+      "id": "d7d1a85b2e04",
+      "title": "Do This EVERY Day to Fix Bad Posture",
+      "summary": "Want to fix bad posture? Start by paying attention to what happens when you pick up a pair of dumbbells.\n\nIf your shoulders round forward and your chest collapses under the weight, you’re losing the very position you should be training to maintain. The goal isn’t just to stand ta",
+      "url": "https://www.youtube.com/shorts/9eOWb3Z30ms",
+      "score": 61.599999999999994,
       "sources": [
-        "google_news"
+        "youtube"
       ],
       "source_count": 1,
       "niche": "fitness",
-      "region": "CA",
-      "first_seen": "2026-12-20T04:47:17+00:00",
+      "region": "global",
+      "first_seen": "2026-12-20T12:01:49+00:00",
       "raw_samples": [
         {
-          "published": "Sat, 19 Dec 2026 18:29:29 GMT",
-          "source": "Forbes"
+          "channel_id": "UCe0TLA0EsQbE-MjuHXevj2A",
+          "channel_title": "ATHLEAN-X™",
+          "video_id": "9eOWb3Z30ms",
+          "published": "2026-12-18T19:48:02+00:00"
         }
-      ]
+      ],
+      "is_global": true
     },
     {
-      "id": "929b292ef16d",
-      "title": "Skip the January gym crowds: 12 fitness staples from Amazon to build a home routine you’ll enjoy - Tom's Guide",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxORkJzcWt0a3AzZGV1bTltdTRTUlVFTnFMVFR5dy1LQjZlZERWMHluNVItSm9JQjRXbElRY2pwdzdPN1h4WlBMaFlSRGp4cjFlU054U0pfeDNoVlVSSkRObFM4bUZDd3pYQkhXRjAxVFdodXdmQ1RiLXltR0Q0Q2dfN0hnb0tlZ2p4RlJLV1B5YjdLX01HYzFVUm5VeHBwU2UzUklUYkFjUmJRND",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORkJzcWt0a3AzZGV1bTltdTRTUlVFTnFMVFR5dy1LQjZlZERWMHluNVItSm9JQjRXbElRY2pwdzdPN1h4WlBMaFlSRGp4cjFlU054U0pfeDNoVlVSSkRObFM4bUZDd3pYQkhXRjAxVFdodXdmQ1RiLXltR0Q0Q2dfN0hnb0tlZ2p4RlJLV1B5YjdLX01HYzFVUm5VeHBwU2UzUklUYkFjUmJRNDYtMTg1VkZiV01kOWpuVzhsakxnSllJYnNSQVFmaEFKYjdrMFRyaGFn?oc=5",
-      "score": 68.4,
+      "id": "296702039bc4",
+      "title": "Shredded to \"Dad Bod\" in 1 Year || What Happened?",
+      "summary": "🏆 GET MY FREE PROGRAM NOW:  https://muscularstrength.com/guaranteed_gains_sign_up_FREE \n\n📨 Join My MAILING LIST: https://muscularstrength.com/mailing-list\n\n💪🏻 CHECK OUT MY HOME & GYM WORKOUT PROGRAMS: https://muscularstrength.com/program-selector \n\n💯🏋️ONLINE COACHING: https://mus",
+      "url": "https://www.youtube.com/watch?v=T7XYR7FN5-I",
+      "score": 61.599999999999994,
       "sources": [
-        "google_news"
+        "youtube"
       ],
       "source_count": 1,
       "niche": "fitness",
-      "region": "CA",
-      "first_seen": "2026-12-20T04:47:17+00:00",
+      "region": "global",
+      "first_seen": "2026-12-20T12:01:50+00:00",
       "raw_samples": [
         {
-          "published": "Sat, 19 Dec 2026 16:00:00 GMT",
-          "source": "Tom's Guide"
+          "channel_id": "UCEtMRF1ywKMc4sf3EXYyDzw",
+          "channel_title": "ScottHermanFitness",
+          "video_id": "T7XYR7FN5-I",
+          "published": "2026-12-08T19:42:27+00:00"
         }
-      ]
+      ],
+      "is_global": true
+    },
+    {
+      "id": "a425be40c272",
+      "title": "The 1,400lb Bench Press Attempt",
+      "summary": "The UPDATED RP HYPERTROPHY APP: https://rpstrength.com/hyped\n\nBecome an RP channel member and get instant access to over 200 videos of exclusive in-depth training and advanced science content! ➡️https://www.youtube.com/channel/UCfQgsKhHjSyRLOp9mnffqVg/join\n\nFeaturing Dr. Mike Isr",
+      "url": "https://www.youtube.com/shorts/fybioXCcy3I",
+      "score": 61.599999999999994,
+      "sources": [
+        "youtube"
+      ],
+      "source_count": 1,
+      "niche": "fitness",
+      "region": "global",
+      "first_seen": "2026-12-20T12:01:51+00:00",
+      "raw_samples": [
+        {
+          "channel_id": "UCfQgsKhHjSyRLOp9mnffqVg",
+          "channel_title": "Renaissance Periodization",
+          "video_id": "fybioXCcy3I",
+          "published": "2026-12-19T20:00:02+00:00"
+        }
+      ],
+      "is_global": true
     },
     {
       "id": "ce8abd0d771b",
       "title": "CONTEST: A year's worth of gym sessions could be yours - Vancouver Is Awesome",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbWlIVUxHMzRRN3ExbTdDT08taDJzaHVyZ0l5MlRwN2N4c29YUlplamRhQzJhVlItNHBDQ2xFUVlzNWdXV2ZNMFBTYVZDS0RXay1weEp4QW5NY0RWU3dxYi1HbWlzMnp5UkxYZzVZZ2MxN2pETTZIS0IwX2lfLU1uYVhBbVhacDZZbl9ZYXFQRG9PY0VoajgybjVhTnpERDEtQzFWcU5Od0R1Zw",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbWlIVUxHMzRRN3ExbTdDT08taDJzaHVyZ0l5MlRwN2N4c29YUlplamRhQzJhVlItNHBDQ2xFUVlzNWdXV2ZNMFBTYVZDS0RXay1weEp4QW5NY0RWU3dxYi1HbWlzMnp5UkxYZzVZZ2MxN2pETTZIS0IwX2lfLU1uYVhBbVhacDZZbl9ZYXFQRG9PY0VoajgybjVhTnpERDEtQzFWcU5Od0R1Zw?oc=5",
-      "score": 64.8,
+      "score": 61.2,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "fitness",
       "region": "CA",
-      "first_seen": "2026-12-20T04:47:17+00:00",
+      "first_seen": "2026-12-20T11:59:29+00:00",
       "raw_samples": [
         {
           "published": "Wed, 16 Dec 2026 23:20:00 GMT",
@@ -167,30 +244,56 @@
       ]
     },
     {
-      "id": "38b7d1196334",
-      "title": "BUSINESS NOTES: New martial arts gym opens in downtown Nanaimo - Nanaimo News Bulletin",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmJ4VkRlRmItWkNaMF8zUW9Zb0FYeDZlMWN4TVpsc0l0blRDanlXQlVEMkJjNlVEN0pTdVhpSUxBaDJ0TGdIWDFyX3czSmxMeTJmLWliQ0F2LVBiZVhXS2g5VUZrWlZIdDFoTU85Mm1YR0s3UkEyMmhWWkpwNXo4MVpwZjdxWkRnNXJxSVdvV2lZeVFyYl9leGFhakkzYVRLQS0w?oc=5\" tar",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmJ4VkRlRmItWkNaMF8zUW9Zb0FYeDZlMWN4TVpsc0l0blRDanlXQlVEMkJjNlVEN0pTdVhpSUxBaDJ0TGdIWDFyX3czSmxMeTJmLWliQ0F2LVBiZVhXS2g5VUZrWlZIdDFoTU85Mm1YR0s3UkEyMmhWWkpwNXo4MVpwZjdxWkRnNXJxSVdvV2lZeVFyYl9leGFhakkzYVRLQS0w?oc=5",
-      "score": 61.2,
+      "id": "7dee3420a54f",
+      "title": "This Changes EVERYTHING About Training Biceps!",
+      "summary": "If your biceps won't grow, let me ask you a question. When you get to the end of a set of dumbbell curls, what gives out first, your biceps or your forearms? In this video, I'm going to show you how to get bigger biceps by fixing 6 of the biggest biceps training mistakes that cou",
+      "url": "https://www.youtube.com/watch?v=RX68HEGI-5s",
+      "score": 59.29,
       "sources": [
-        "google_news"
+        "youtube"
       ],
       "source_count": 1,
       "niche": "fitness",
-      "region": "CA",
-      "first_seen": "2026-12-20T04:47:17+00:00",
+      "region": "global",
+      "first_seen": "2026-12-20T12:01:49+00:00",
       "raw_samples": [
         {
-          "published": "Fri, 18 Dec 2026 12:33:11 GMT",
-          "source": "Nanaimo News Bulletin"
+          "channel_id": "UCe0TLA0EsQbE-MjuHXevj2A",
+          "channel_title": "ATHLEAN-X™",
+          "video_id": "RX68HEGI-5s",
+          "published": "2026-12-15T18:16:53+00:00"
         }
-      ]
+      ],
+      "is_global": true
     },
     {
-      "id": "b199cc4c8921",
-      "title": "A sports scientist reveals common mistakes people make about getting fitter - Red Bull",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQc053bEJ3Q3dmbmpVUFFJTk9FOGw0cFRHLXdlNkVJbGdQZlZZZDRHeVdSRHo3UnVuTnFTOU9hUWJDWkozei1rOXRjM1lNRVM3bXA0dm1HZnp1dzhGazdrZ0REa29JRllYNGpYVTZEem0xZnktclI1ZS12MnYyR2lvaHRtQ1Q?oc=5\" target=\"_blank\">A sports scientist reveals c",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc053bEJ3Q3dmbmpVUFFJTk9FOGw0cFRHLXdlNkVJbGdQZlZZZDRHeVdSRHo3UnVuTnFTOU9hUWJDWkozei1rOXRjM1lNRVM3bXA0dm1HZnp1dzhGazdrZ0REa29JRllYNGpYVTZEem0xZnktclI1ZS12MnYyR2lvaHRtQ1Q?oc=5",
+      "id": "3960d7919044",
+      "title": "He Benched 400lbs for 3 and Called Himself Weak",
+      "summary": "The UPDATED RP HYPERTROPHY APP: https://rpstrength.com/hyped\n\nBecome an RP channel member and get instant access to over 200 videos of exclusive in-depth training and advanced science content! ➡️https://www.youtube.com/channel/UCfQgsKhHjSyRLOp9mnffqVg/join\n\nFeaturing Dr. Mike Isr",
+      "url": "https://www.youtube.com/shorts/S7Ld1DXRiFQ",
+      "score": 59.29,
+      "sources": [
+        "youtube"
+      ],
+      "source_count": 1,
+      "niche": "fitness",
+      "region": "global",
+      "first_seen": "2026-12-20T12:01:51+00:00",
+      "raw_samples": [
+        {
+          "channel_id": "UCfQgsKhHjSyRLOp9mnffqVg",
+          "channel_title": "Renaissance Periodization",
+          "video_id": "S7Ld1DXRiFQ",
+          "published": "2026-12-19T14:00:14+00:00"
+        }
+      ],
+      "is_global": true
+    },
+    {
+      "id": "d105efe04901",
+      "title": "Trinny Woodall, 62, shares her 10-minute morning ‘longevity’ routine – 7 energising moves to start your day - Women's Health",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOanQ3Z2l3WG4xSEtNRGJxU3A0dmpkR1M4THVsNXFzUk9SNWQ2eHN4bVg3SUlaUHh1a3FuWlBISllWNF9fZHdxTHdhaWdpa3dUSnZWYWhFcEJ0eTFhRWhlVFpzbWVZTERxU0xuNlNJVEo0Z3VXUkliajdJYU15SS03b3Z4dnBfMndwdHNqRjlNWEVkbTJ3SVZJNGhjVkZYMTVjYkZmUGZ3?oc=5\"",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOanQ3Z2l3WG4xSEtNRGJxU3A0dmpkR1M4THVsNXFzUk9SNWQ2eHN4bVg3SUlaUHh1a3FuWlBISllWNF9fZHdxTHdhaWdpa3dUSnZWYWhFcEJ0eTFhRWhlVFpzbWVZTERxU0xuNlNJVEo0Z3VXUkliajdJYU15SS03b3Z4dnBfMndwdHNqRjlNWEVkbTJ3SVZJNGhjVkZYMTVjYkZmUGZ3?oc=5",
       "score": 57.6,
       "sources": [
         "google_news"
@@ -198,7 +301,205 @@
       "source_count": 1,
       "niche": "fitness",
       "region": "CA",
-      "first_seen": "2026-12-20T04:47:17+00:00",
+      "first_seen": "2026-12-20T11:59:29+00:00",
+      "raw_samples": [
+        {
+          "published": "Sun, 20 Dec 2026 08:09:26 GMT",
+          "source": "Women's Health"
+        }
+      ]
+    },
+    {
+      "id": "a5e1caa7c4fa",
+      "title": "The Single Best Exercise For EVERY Muscle (MY PICKS)",
+      "summary": "What’s the best exercise for each muscle group if you could only pick one? Ask Jesse and me to name the best chest exercise and you’ll get the same answer. Ask us to show you how we do it and one of us is heading for the dumbbell rack. In this video, we break down the best exerci",
+      "url": "https://www.youtube.com/watch?v=biwe4Ixnnpc",
+      "score": 56.98,
+      "sources": [
+        "youtube"
+      ],
+      "source_count": 1,
+      "niche": "fitness",
+      "region": "global",
+      "first_seen": "2026-12-20T12:01:49+00:00",
+      "raw_samples": [
+        {
+          "channel_id": "UCe0TLA0EsQbE-MjuHXevj2A",
+          "channel_title": "ATHLEAN-X™",
+          "video_id": "biwe4Ixnnpc",
+          "published": "2026-12-08T17:19:43+00:00"
+        }
+      ],
+      "is_global": true
+    },
+    {
+      "id": "f1664eecb100",
+      "title": "A 20 Year Old’s Bloodwork on a LOT of ⚙️",
+      "summary": "The UPDATED RP HYPERTROPHY APP: https://rpstrength.com/hyped\n\nBecome an RP channel member and get instant access to over 200 videos of exclusive in-depth training and advanced science content! ➡️https://www.youtube.com/channel/UCfQgsKhHjSyRLOp9mnffqVg/join\n\nFeaturing Dr. Mike Isr",
+      "url": "https://www.youtube.com/shorts/gnYV_BzI_x8",
+      "score": 56.98,
+      "sources": [
+        "youtube"
+      ],
+      "source_count": 1,
+      "niche": "fitness",
+      "region": "global",
+      "first_seen": "2026-12-20T12:01:51+00:00",
+      "raw_samples": [
+        {
+          "channel_id": "UCfQgsKhHjSyRLOp9mnffqVg",
+          "channel_title": "Renaissance Periodization",
+          "video_id": "gnYV_BzI_x8",
+          "published": "2026-12-18T19:00:31+00:00"
+        }
+      ],
+      "is_global": true
+    },
+    {
+      "id": "7cb4c5a7e583",
+      "title": "Exercise Scientist Critiques This Bodybuilder's Concerning Transformation",
+      "summary": "The UPDATED RP HYPERTROPHY APP: https://rpstrength.com/hype\n\nBecome an RP channel member and get instant access to over 200 videos of exclusive in-depth training and advanced science content! ➡️https://www.youtube.com/channel/UCfQgsKhHjSyRLOp9mnffqVg/join\n\nExercise scientist Dr. ",
+      "url": "https://www.youtube.com/watch?v=PdQ_qpgiGLI",
+      "score": 54.669999999999995,
+      "sources": [
+        "youtube"
+      ],
+      "source_count": 1,
+      "niche": "fitness",
+      "region": "global",
+      "first_seen": "2026-12-20T12:01:51+00:00",
+      "raw_samples": [
+        {
+          "channel_id": "UCfQgsKhHjSyRLOp9mnffqVg",
+          "channel_title": "Renaissance Periodization",
+          "video_id": "PdQ_qpgiGLI",
+          "published": "2026-12-18T17:00:45+00:00"
+        }
+      ],
+      "is_global": true
+    },
+    {
+      "id": "46c9ee368671",
+      "title": "Radio City Rockettes Talk Fitness Routines And Breast Cancer Screening - Forbes",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPWDJvQVRTenhqVkNDcGRCRVpYdXpidGstTGROTHAtbVhyenlnRERwajBzOEF3cUNmTUJja0JCRnpiRVpMWVJWQXZzdUVUc2JNUkpmZ1hQdnJNUkpVMmVzaUtpZFExT1hVVHN3a281V0d3andPa3RlVWlkOS01Q3dvMjVmMW1xTVFCMnA0R05QcUx3RmpsbHVFcVg4YlpQTmtVRElseGZlalk4eT",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWDJvQVRTenhqVkNDcGRCRVpYdXpidGstTGROTHAtbVhyenlnRERwajBzOEF3cUNmTUJja0JCRnpiRVpMWVJWQXZzdUVUc2JNUkpmZ1hQdnJNUkpVMmVzaUtpZFExT1hVVHN3a281V0d3andPa3RlVWlkOS01Q3dvMjVmMW1xTVFCMnA0R05QcUx3RmpsbHVFcVg4YlpQTmtVRElseGZlalk4eTNxNk9wZzRsQ3pLZ2VVVnYtRw?oc=5",
+      "score": 54.0,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "fitness",
+      "region": "CA",
+      "first_seen": "2026-12-20T11:59:29+00:00",
+      "raw_samples": [
+        {
+          "published": "Sat, 19 Dec 2026 18:29:29 GMT",
+          "source": "Forbes"
+        }
+      ]
+    },
+    {
+      "id": "9a82a9142b77",
+      "title": "How Deep Should Your Leg Press Go?",
+      "summary": "The UPDATED RP HYPERTROPHY APP: https://rpstrength.com/hyped\n\nBecome an RP channel member and get instant access to over 200 videos of exclusive in-depth training and advanced science content! ➡️https://www.youtube.com/channel/UCfQgsKhHjSyRLOp9mnffqVg/join\n\nFeaturing Dr. Mike Isr",
+      "url": "https://www.youtube.com/shorts/eStUk6Neff0",
+      "score": 52.35999999999999,
+      "sources": [
+        "youtube"
+      ],
+      "source_count": 1,
+      "niche": "fitness",
+      "region": "global",
+      "first_seen": "2026-12-20T12:01:51+00:00",
+      "raw_samples": [
+        {
+          "channel_id": "UCfQgsKhHjSyRLOp9mnffqVg",
+          "channel_title": "Renaissance Periodization",
+          "video_id": "eStUk6Neff0",
+          "published": "2026-12-18T14:00:21+00:00"
+        }
+      ],
+      "is_global": true
+    },
+    {
+      "id": "9ad30806aca0",
+      "title": "42% of Indians exercise regularly: What's changing the country's fitness habits? - Firstpost",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOWdBbVVRLVpIZDJxRS1pZ2h5SVVSekxBOEllN24xNk80RnhEVTB6aF9mZHdveG8yUm15NHRfY0xGV1gyWS1tNVd1dGNpbkZDX0l2ZE82cHpZWlI5eUgzWW5Kd0diSGlOSFhwaDZPckZjckNkLVdwTWFZQnk2bmtRVHF4N3FCb2J0WUh2c1RMdE9US1FCb1FxN0lLTTF1MzI1aW50UUpwa0k4OV",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOWdBbVVRLVpIZDJxRS1pZ2h5SVVSekxBOEllN24xNk80RnhEVTB6aF9mZHdveG8yUm15NHRfY0xGV1gyWS1tNVd1dGNpbkZDX0l2ZE82cHpZWlI5eUgzWW5Kd0diSGlOSFhwaDZPckZjckNkLVdwTWFZQnk2bmtRVHF4N3FCb2J0WUh2c1RMdE9US1FCb1FxN0lLTTF1MzI1aW50UUpwa0k4OVBRMlVETXkxMXhfRGVTaXZfUmhqRXJ6WjDSAcgBQVVfeXFMTzdLRkdhZnRxNFVCQ3ZTa3ZWa1M2cXNGa3VMbUJJUzBrSTZjNm45QWtJdmRSUkh5M0xJdThIc2hjN1htbnE5Q0N4VUFQSG56eDRTSm9XYjlVQ0pBYm1VWW1DS1JzOVZBMjNMbGJOeDg0N2hsNDh0d0pyckNiZjJsWHpEbm56UklKc0gwb1AydU12YzdMU3VGMUxFS2pjLXJoc3VfLUVPZlh5dUtDdFRrZnBoZmNESW5tQlhhNkozcVBxSDI1RldsOHE?oc=5",
+      "score": 50.4,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "fitness",
+      "region": "CA",
+      "first_seen": "2026-12-20T11:59:29+00:00",
+      "raw_samples": [
+        {
+          "published": "Sun, 20 Dec 2026 05:15:10 GMT",
+          "source": "Firstpost"
+        }
+      ]
+    },
+    {
+      "id": "7fec8307cb7e",
+      "title": "He Started Testosterone at 14...  Here's the Damage",
+      "summary": "The UPDATED RP HYPERTROPHY APP: https://rpstrength.com/hyped\n\nBecome an RP channel member and get instant access to over 200 videos of exclusive in-depth training and advanced science content! ➡️https://www.youtube.com/channel/UCfQgsKhHjSyRLOp9mnffqVg/join\n\nFeaturing Dr. Mike Isr",
+      "url": "https://www.youtube.com/shorts/4dHNPx7GtPw",
+      "score": 50.05,
+      "sources": [
+        "youtube"
+      ],
+      "source_count": 1,
+      "niche": "fitness",
+      "region": "global",
+      "first_seen": "2026-12-20T12:01:51+00:00",
+      "raw_samples": [
+        {
+          "channel_id": "UCfQgsKhHjSyRLOp9mnffqVg",
+          "channel_title": "Renaissance Periodization",
+          "video_id": "4dHNPx7GtPw",
+          "published": "2026-12-17T20:00:32+00:00"
+        }
+      ],
+      "is_global": true
+    },
+    {
+      "id": "4064b3259731",
+      "title": "How Do Climbers Get So Strong?",
+      "summary": "The UPDATED RP HYPERTROPHY APP: https://rpstrength.com/hyped\n\nBecome an RP channel member and get instant access to over 200 videos of exclusive in-depth training and advanced science content! ➡️https://www.youtube.com/channel/UCfQgsKhHjSyRLOp9mnffqVg/join\n\nFeaturing Dr. Mike Isr",
+      "url": "https://www.youtube.com/shorts/SUjFY9sAhLg",
+      "score": 47.74,
+      "sources": [
+        "youtube"
+      ],
+      "source_count": 1,
+      "niche": "fitness",
+      "region": "global",
+      "first_seen": "2026-12-20T12:01:51+00:00",
+      "raw_samples": [
+        {
+          "channel_id": "UCfQgsKhHjSyRLOp9mnffqVg",
+          "channel_title": "Renaissance Periodization",
+          "video_id": "SUjFY9sAhLg",
+          "published": "2026-12-17T14:00:04+00:00"
+        }
+      ],
+      "is_global": true
+    },
+    {
+      "id": "b199cc4c8921",
+      "title": "A sports scientist reveals common mistakes people make about getting fitter - Red Bull",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQc053bEJ3Q3dmbmpVUFFJTk9FOGw0cFRHLXdlNkVJbGdQZlZZZDRHeVdSRHo3UnVuTnFTOU9hUWJDWkozei1rOXRjM1lNRVM3bXA0dm1HZnp1dzhGazdrZ0REa29JRllYNGpYVTZEem0xZnktclI1ZS12MnYyR2lvaHRtQ1Q?oc=5\" target=\"_blank\">A sports scientist reveals c",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc053bEJ3Q3dmbmpVUFFJTk9FOGw0cFRHLXdlNkVJbGdQZlZZZDRHeVdSRHo3UnVuTnFTOU9hUWJDWkozei1rOXRjM1lNRVM3bXA0dm1HZnp1dzhGazdrZ0REa29JRllYNGpYVTZEem0xZnktclI1ZS12MnYyR2lvaHRtQ1Q?oc=5",
+      "score": 46.8,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "fitness",
+      "region": "CA",
+      "first_seen": "2026-12-20T11:59:29+00:00",
       "raw_samples": [
         {
           "published": "Mon, 14 Dec 2026 14:33:34 GMT",
@@ -207,70 +508,33 @@
       ]
     },
     {
+      "id": "7f9cafba1943",
+      "title": "Is This Leg Press PR Worth $100",
+      "summary": "The UPDATED RP HYPERTROPHY APP: https://rpstrength.com/hyped\n\nBecome an RP channel member and get instant access to over 200 videos of exclusive in-depth training and advanced science content! ➡️https://www.youtube.com/channel/UCfQgsKhHjSyRLOp9mnffqVg/join\n\nFeaturing Dr. Mike Isr",
+      "url": "https://www.youtube.com/shorts/lmHmcM42Q5M",
+      "score": 45.43,
+      "sources": [
+        "youtube"
+      ],
+      "source_count": 1,
+      "niche": "fitness",
+      "region": "global",
+      "first_seen": "2026-12-20T12:01:51+00:00",
+      "raw_samples": [
+        {
+          "channel_id": "UCfQgsKhHjSyRLOp9mnffqVg",
+          "channel_title": "Renaissance Periodization",
+          "video_id": "lmHmcM42Q5M",
+          "published": "2026-12-16T20:00:38+00:00"
+        }
+      ],
+      "is_global": true
+    },
+    {
       "id": "4e07befd820b",
       "title": "Thierry Henry's '50/10' Method Builds His Strong Abs at 49 – Here's His Hour-Long Workout, Scaled to 5 Minutes - Men's Health",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdjdzQy01V211YlZnMW5Fem9Pdm5ObnREYXFfNzBpZWV6UW9yQ2dDaDJzcGVjSHVqU0xjek1PRjF5aWVEWlpzb0VyNjg3T2czUGw1OEhkS3FOdlJBSzJGNGQ1cVZvQWhaR3pPVko0akxhZGg5WGZNOHl2SWcwVXB2ZEpEWkJQb0NS?oc=5\" target=\"_blank\">Thierry Henry's '50/10'",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdjdzQy01V211YlZnMW5Fem9Pdm5ObnREYXFfNzBpZWV6UW9yQ2dDaDJzcGVjSHVqU0xjek1PRjF5aWVEWlpzb0VyNjg3T2czUGw1OEhkS3FOdlJBSzJGNGQ1cVZvQWhaR3pPVko0akxhZGg5WGZNOHl2SWcwVXB2ZEpEWkJQb0NS?oc=5",
-      "score": 54.0,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "fitness",
-      "region": "CA",
-      "first_seen": "2026-12-20T04:47:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 18 Dec 2026 06:07:51 GMT",
-          "source": "Men's Health"
-        }
-      ]
-    },
-    {
-      "id": "9136c0453ac0",
-      "title": "4 Useful Fitness Features You Should Try If You Own A Garmin Forerunner Watch - BGR",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNbElJMzdGeDlENFk5aEFURjBpbWhUcjlMSzVTMnZOMUJqSFlpaUNzOEctM2gxOWc5TVV2OWtUZ2RoRm83ODAyNkY0OHhjbHV2aTF6alZoTTJwcEs5b19JMjlXaEhEYTNIX1dUaWYzWDluVzJOTW1Ia0lkNG1GWlZmZlU3ejB6OTJvVXZmQkY3cWMyVGlZWHc?oc=5\" target=\"_blank\">4 Us",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbElJMzdGeDlENFk5aEFURjBpbWhUcjlMSzVTMnZOMUJqSFlpaUNzOEctM2gxOWc5TVV2OWtUZ2RoRm83ODAyNkY0OHhjbHV2aTF6alZoTTJwcEs5b19JMjlXaEhEYTNIX1dUaWYzWDluVzJOTW1Ia0lkNG1GWlZmZlU3ejB6OTJvVXZmQkY3cWMyVGlZWHc?oc=5",
-      "score": 50.4,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "fitness",
-      "region": "CA",
-      "first_seen": "2026-12-20T04:47:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Sat, 19 Dec 2026 13:47:00 GMT",
-          "source": "BGR"
-        }
-      ]
-    },
-    {
-      "id": "51dbea9b73f6",
-      "title": "Weightlifting 101: Guided exercises with Planet Fitness - WBAL-TV",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPbUUxSG41aWc1SFB0MlRYZkZ5ZE9GZlRaTFA0X2tnNmFVX3U5SUtNNjZNWXVIUE5HWjJhRl9fMndfYmwzQVIwR1lCZ0x6ZzhOWEZDdnlhanZveUlfOHRsdGQ0S29VZU9VS1lmTlhDNjFSTnFsUlA3U0JDS3NiYml5NVBYd2l1bWhsM04tZXpn?oc=5\" target=\"_blank\">Weightlifting 1",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbUUxSG41aWc1SFB0MlRYZkZ5ZE9GZlRaTFA0X2tnNmFVX3U5SUtNNjZNWXVIUE5HWjJhRl9fMndfYmwzQVIwR1lCZ0x6ZzhOWEZDdnlhanZveUlfOHRsdGQ0S29VZU9VS1lmTlhDNjFSTnFsUlA3U0JDS3NiYml5NVBYd2l1bWhsM04tZXpn?oc=5",
-      "score": 46.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "fitness",
-      "region": "CA",
-      "first_seen": "2026-12-20T04:47:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Sat, 19 Dec 2026 21:06:00 GMT",
-          "source": "WBAL-TV"
-        }
-      ]
-    },
-    {
-      "id": "f7a9614a23b6",
-      "title": "GoodLife Group eyes 500 fitness clubs across Canada - Retail Insider",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQOG9NRU5pT0pPMERoZk9paXBrOG5NRWtoSGZoV0FtY2JUdmFLMW5PZGFHdko5WktHVnZWVG90MUY1a0hRZ0xSbEsyYVp3cU5rYlBDTDZ3LU9hcGI4SkdKanJlZEZzNmVhWWdlbExqb01SSGo2Ql9TZzgxSjA4OTN4RDdGRlVtNk5Nd2hHTjVjdGVWa0JKNXJhUXhvemhjWDBEeUVuWA?oc=5\" t",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOG9NRU5pT0pPMERoZk9paXBrOG5NRWtoSGZoV0FtY2JUdmFLMW5PZGFHdko5WktHVnZWVG90MUY1a0hRZ0xSbEsyYVp3cU5rYlBDTDZ3LU9hcGI4SkdKanJlZEZzNmVhWWdlbExqb01SSGo2Ql9TZzgxSjA4OTN4RDdGRlVtNk5Nd2hHTjVjdGVWa0JKNXJhUXhvemhjWDBEeUVuWA?oc=5",
       "score": 43.2,
       "sources": [
         "google_news"
@@ -278,131 +542,11 @@
       "source_count": 1,
       "niche": "fitness",
       "region": "CA",
-      "first_seen": "2026-12-20T04:47:17+00:00",
+      "first_seen": "2026-12-20T11:59:29+00:00",
       "raw_samples": [
         {
-          "published": "Wed, 16 Dec 2026 16:00:00 GMT",
-          "source": "Retail Insider"
-        }
-      ]
-    },
-    {
-      "id": "975cc3824692",
-      "title": "Injury-prone Bears cornerback injured hamstring during pregame workout - Yahoo Sports",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOUU5Zd3RSTVNfaDRJelNDVHY5U2FyMUxUNUV5TVZldzRURXcybHZxd0RaMkJIUnZ5MHdITFEtWnk5SGNNWXhtM3IyT04xd2RpMU9iS2NTazQ1YTMxTWlaWjN0RGFZN3hkUWgtS0xrUkp5SW1EVTNKc0NUNWFFbVlScGtBckFGX1RUaGdSdFU3RDB0SmpO?oc=5\" target=\"_blank\">Injury-",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUU5Zd3RSTVNfaDRJelNDVHY5U2FyMUxUNUV5TVZldzRURXcybHZxd0RaMkJIUnZ5MHdITFEtWnk5SGNNWXhtM3IyT04xd2RpMU9iS2NTazQ1YTMxTWlaWjN0RGFZN3hkUWgtS0xrUkp5SW1EVTNKc0NUNWFFbVlScGtBckFGX1RUaGdSdFU3RDB0SmpO?oc=5",
-      "score": 39.6,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "fitness",
-      "region": "CA",
-      "first_seen": "2026-12-20T04:47:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Sun, 20 Dec 2026 01:41:19 GMT",
-          "source": "Yahoo Sports"
-        }
-      ]
-    },
-    {
-      "id": "a7345fa243fd",
-      "title": "12 Of The Best Gifts To Give Fitness Lovers In 2026 - CTV News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1sMVJ5RXZsN0EtQ1oyak1JVTlKMjhta1VacXRUb1hiX01RZl8wb2RLNVl1aFZUZHVhR2s1cnNjM1RGS2MxZDlRNUVZQzdSY3VZLS0wWDA2bXlQd0xYVHNxOWtWTEMyb0tDRVdtYmIyRFp4OGFobmtXaHRUQUpyQQ?oc=5\" target=\"_blank\">12 Of The Best Gifts To Give Fitness ",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sMVJ5RXZsN0EtQ1oyak1JVTlKMjhta1VacXRUb1hiX01RZl8wb2RLNVl1aFZUZHVhR2s1cnNjM1RGS2MxZDlRNUVZQzdSY3VZLS0wWDA2bXlQd0xYVHNxOWtWTEMyb0tDRVdtYmIyRFp4OGFobmtXaHRUQUpyQQ?oc=5",
-      "score": 36.0,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "fitness",
-      "region": "CA",
-      "first_seen": "2026-12-20T04:47:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Thu, 10 Dec 2026 08:00:00 GMT",
-          "source": "CTV News"
-        }
-      ]
-    },
-    {
-      "id": "8ff1e3d3b308",
-      "title": "From Oilers to Miley Cyrus: How an Edmonton fitness brand is reaching new heights - CityNews Edmonton",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOd1hMdVVjZ19MQ1dwdEtUZUIzOUd2RnRYZ0lYN0xRNGFQSXpBaFBZYlJ0bnJCX3VudmVTNmM1aHR0cExtRXlFUEFVRjQ5T1ZGaDQtSVJNS1ppTktsYmhGNF9iMTVQa0VOQzEtSXptdHJGdEZIY2h0elp6UzU4SkZnX0ZUaWloODBTYU9XWG5zSlkwM2szaF8zMXJaaVd4dVJ1QVVLNTVLcndkZH",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd1hMdVVjZ19MQ1dwdEtUZUIzOUd2RnRYZ0lYN0xRNGFQSXpBaFBZYlJ0bnJCX3VudmVTNmM1aHR0cExtRXlFUEFVRjQ5T1ZGaDQtSVJNS1ppTktsYmhGNF9iMTVQa0VOQzEtSXptdHJGdEZIY2h0elp6UzU4SkZnX0ZUaWloODBTYU9XWG5zSlkwM2szaF8zMXJaaVd4dVJ1QVVLNTVLcndkZHNTb1R6Q2dtUGw3QzRNMjJ2QlpFV2JkSG5nZ1E?oc=5",
-      "score": 32.4,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "fitness",
-      "region": "CA",
-      "first_seen": "2026-12-20T04:47:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 18 Dec 2026 01:48:00 GMT",
-          "source": "CityNews Edmonton"
-        }
-      ]
-    },
-    {
-      "id": "e6bfc0effa62",
-      "title": "'I still feel about 11': At 93, comedy legend Carol Burnett's 30-minute walking routine keeps her fit for life - Women's Health",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNEZ2YkhQOFZFUWduNElDWDQxblFZOGpjbkdkVlBBNmhRZTRTTUZ5M2YzSHlHVU9Lb2dTSFJEQzRZVEFvbHN0YmJsSkFaaEJ2dXNkY3phRXNQNTljSjlGQlktTWpxc1E2VEJwaFd4ZkIteDF2ZWYwMkJHazltR1A0dFRQTXQ4cFBqNVZ3?oc=5\" target=\"_blank\">'I still feel about",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNEZ2YkhQOFZFUWduNElDWDQxblFZOGpjbkdkVlBBNmhRZTRTTUZ5M2YzSHlHVU9Lb2dTSFJEQzRZVEFvbHN0YmJsSkFaaEJ2dXNkY3phRXNQNTljSjlGQlktTWpxc1E2VEJwaFd4ZkIteDF2ZWYwMkJHazltR1A0dFRQTXQ4cFBqNVZ3?oc=5",
-      "score": 28.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "fitness",
-      "region": "CA",
-      "first_seen": "2026-12-20T04:47:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Sat, 19 Dec 2026 18:04:33 GMT",
-          "source": "Women's Health"
-        }
-      ]
-    },
-    {
-      "id": "5caba4329b19",
-      "title": "Shoveling Snow Is a Full-Body Workout. Here’s How to Protect Your Heart and Back. - Outside Magazine",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUnM2aGsxV19xRzJFSjRKRVpvQVdWLW5NalJEaEJFR2JOVXRDQjdRbVNsVmZxcjQtUWZkTld5OVFDSHA0RDFPZkNVdS1wdG4yT0FET2lmMzVvenVrVUp1OXA1bzc3RlVZaHRyS1dwTTlCbGdnb1JSRFgtdElwTzVsZU5heEtGRC14?oc=5\" target=\"_blank\">Shoveling Snow Is a Ful",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUnM2aGsxV19xRzJFSjRKRVpvQVdWLW5NalJEaEJFR2JOVXRDQjdRbVNsVmZxcjQtUWZkTld5OVFDSHA0RDFPZkNVdS1wdG4yT0FET2lmMzVvenVrVUp1OXA1bzc3RlVZaHRyS1dwTTlCbGdnb1JSRFgtdElwTzVsZU5heEtGRC14?oc=5",
-      "score": 25.2,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "fitness",
-      "region": "CA",
-      "first_seen": "2026-12-20T04:47:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Thu, 17 Dec 2026 10:21:17 GMT",
-          "source": "Outside Magazine"
-        }
-      ]
-    },
-    {
-      "id": "08eff850daa5",
-      "title": "Struggling Jiri Invited To Train With Glover And Poatan - MMA Mania",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNkszZDB5QVJ4OUhVTTZjVDFGSFNZY2dGSTNJOUwzb3dLME9WWkxILUo0ZTBkczVkWG5NWUdyYlUtN2N3SDhfSUxCdkRLeThCcW9LbXlNWVR2SWh4S1pXMVZkck5mc3RDeHJoQnZsNlZTWmxXYUxSTl9rQ0ZZUlNhd2pKSlI3S2RWRXJqdmVsNm1HOWFMcmo2aVdtdnRhM0hBTGc1V2I3Vldfcl",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNkszZDB5QVJ4OUhVTTZjVDFGSFNZY2dGSTNJOUwzb3dLME9WWkxILUo0ZTBkczVkWG5NWUdyYlUtN2N3SDhfSUxCdkRLeThCcW9LbXlNWVR2SWh4S1pXMVZkck5mc3RDeHJoQnZsNlZTWmxXYUxSTl9rQ0ZZUlNhd2pKSlI3S2RWRXJqdmVsNm1HOWFMcmo2aVdtdnRhM0hBTGc1V2I3Vldfcld3dXhJQlpJM3NsaTU3QlJzNWNOdEN0dHlDWUdaYzQ5ekVDMGUxZjF4YVBVVVhnMDdLbGtmRXhpdVRsckE?oc=5",
-      "score": 21.6,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "fitness",
-      "region": "CA",
-      "first_seen": "2026-12-20T04:47:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Sat, 19 Dec 2026 16:00:00 GMT",
-          "source": "MMA Mania"
+          "published": "Fri, 18 Dec 2026 06:07:51 GMT",
+          "source": "Men's Health"
         }
       ]
     }
