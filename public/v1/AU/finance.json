@@ -2,15 +2,15 @@
   "schema_version": 1,
   "niche": "finance",
   "region": "AU",
-  "generated_at": "2026-12-23T05:59:36+00:00",
+  "generated_at": "2026-12-23T13:45:03+00:00",
   "cache_ttl_hours": 6,
-  "count": 20,
+  "count": 25,
   "trends": [
     {
-      "id": "b0565d99d9fb",
-      "title": "Consumer confidence slumps amid stock market setback: Conference Board - CFO Dive",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZS15cmdfQTRfNFZCSUtvTEVtNU11bVduckY0bnJFY21FbkdvMjN2UGRTZ3RrVzVKc0E2eDFvLXVqcjRKYmdPN0s1d01UWW44Q3oyTl9hc2FtR0d4MW9KbEVnMWFZMjd4YTlaN011dFBJM3RTa3QyVU1VOFNGQmFkQW9TNjQ4UzhKaW5KS0pmTWZaNi12NlZCbXR4ckZ5WlFiMTc1aFk5OGg?oc",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZS15cmdfQTRfNFZCSUtvTEVtNU11bVduckY0bnJFY21FbkdvMjN2UGRTZ3RrVzVKc0E2eDFvLXVqcjRKYmdPN0s1d01UWW44Q3oyTl9hc2FtR0d4MW9KbEVnMWFZMjd4YTlaN011dFBJM3RTa3QyVU1VOFNGQmFkQW9TNjQ4UzhKaW5KS0pmTWZaNi12NlZCbXR4ckZ5WlFiMTc1aFk5OGg?oc=5",
+      "id": "452ce9f916e2",
+      "title": "Chasing income on the US stock market: could Nike be a 2027 recovery story? - Yahoo Finance UK",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNZk1Hb24yY09JeTJZakE4RnRJUmJNeC1CcVJTYWhxTExIZFp4dnZJanpxbWpVc3lWQlhCY3pra0lUdGVneWplc2tROE9leFB1MVQ0eUwzU094aHRvWE4wZ1lTN0lCaUp1TmhrUm1GTWkxa2F0QjEtazJuNThPSU40MExJTUdQdw?oc=5\" target=\"_blank\">Chasing income on the US ",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZk1Hb24yY09JeTJZakE4RnRJUmJNeC1CcVJTYWhxTExIZFp4dnZJanpxbWpVc3lWQlhCY3pra0lUdGVneWplc2tROE9leFB1MVQ0eUwzU094aHRvWE4wZ1lTN0lCaUp1TmhrUm1GTWkxa2F0QjEtazJuNThPSU40MExJTUdQdw?oc=5",
       "score": 90.0,
       "sources": [
         "google_news"
@@ -18,7 +18,51 @@
       "source_count": 1,
       "niche": "finance",
       "region": "AU",
-      "first_seen": "2026-12-23T05:50:42+00:00",
+      "first_seen": "2026-12-23T13:35:57+00:00",
+      "raw_samples": [
+        {
+          "published": "Wed, 23 Dec 2026 10:32:17 GMT",
+          "source": "Yahoo Finance UK"
+        }
+      ]
+    },
+    {
+      "id": "824b94d4a995",
+      "title": "The 1 Consumer Stock I'd Buy With $250 Even If the Market Fell 10% Tomorrow - The Motley Fool",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUWRzZFJKd1JBOWRCZXNXa1VUZUhNMFBsbFdFbzgxUzNXajVvVkFxQmRkWHZyVTV2RWJyTFpNSWp5eGRQX3VWNFFabzJMUXBiZkVUNF9ZcDhlVFR0MDFSaEdlcVdJNjZTa0NLc25CRnQ5UEpwYTdOekxRX1owTkF3UGdETHg3dEdUTUdnelZZdkoxTWtmQXVNRVhpRHZWRjRMNTBCVXowZGw2MW",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUWRzZFJKd1JBOWRCZXNXa1VUZUhNMFBsbFdFbzgxUzNXajVvVkFxQmRkWHZyVTV2RWJyTFpNSWp5eGRQX3VWNFFabzJMUXBiZkVUNF9ZcDhlVFR0MDFSaEdlcVdJNjZTa0NLc25CRnQ5UEpwYTdOekxRX1owTkF3UGdETHg3dEdUTUdnelZZdkoxTWtmQXVNRVhpRHZWRjRMNTBCVXowZGw2MWM?oc=5",
+      "score": 82.8,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "AU",
+      "first_seen": "2026-12-23T13:35:57+00:00",
+      "raw_samples": [
+        {
+          "published": "Wed, 23 Dec 2026 12:22:02 GMT",
+          "source": "The Motley Fool"
+        },
+        {
+          "published": "Wed, 23 Dec 2026 12:42:00 GMT",
+          "source": "Nasdaq"
+        }
+      ]
+    },
+    {
+      "id": "b0565d99d9fb",
+      "title": "Consumer confidence slumps amid stock market setback: Conference Board - CFO Dive",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZS15cmdfQTRfNFZCSUtvTEVtNU11bVduckY0bnJFY21FbkdvMjN2UGRTZ3RrVzVKc0E2eDFvLXVqcjRKYmdPN0s1d01UWW44Q3oyTl9hc2FtR0d4MW9KbEVnMWFZMjd4YTlaN011dFBJM3RTa3QyVU1VOFNGQmFkQW9TNjQ4UzhKaW5KS0pmTWZaNi12NlZCbXR4ckZ5WlFiMTc1aFk5OGg?oc",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZS15cmdfQTRfNFZCSUtvTEVtNU11bVduckY0bnJFY21FbkdvMjN2UGRTZ3RrVzVKc0E2eDFvLXVqcjRKYmdPN0s1d01UWW44Q3oyTl9hc2FtR0d4MW9KbEVnMWFZMjd4YTlaN011dFBJM3RTa3QyVU1VOFNGQmFkQW9TNjQ4UzhKaW5KS0pmTWZaNi12NlZCbXR4ckZ5WlFiMTc1aFk5OGg?oc=5",
+      "score": 82.8,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "AU",
+      "first_seen": "2026-12-23T13:35:57+00:00",
       "raw_samples": [
         {
           "published": "Tue, 22 Dec 2026 21:37:37 GMT",
@@ -31,14 +75,14 @@
       "title": "US consumer confidence falls in December as midterm elections euphoria fizzles - Reuters",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2FDNmw4X3o1dkozdkt3ZWczZDA0QzVUQ1FEX2dVLVVuaDVrZzdHSmZfQThkRFBFaGY3dXA3RUZwcFVzVnN0OFlxaWFJWlFPRjdKeXNSYU1zTENwTWtpRHdwN1FkbE1FMHloYVkxVFdCY3JJRmlSLWp3UF8yUjZ3aGdqZkV0V191c3IzbmpkaE9pUTNJQzV3NXpEczVsQzNOSG9ieUJTZ3RGXz",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2FDNmw4X3o1dkozdkt3ZWczZDA0QzVUQ1FEX2dVLVVuaDVrZzdHSmZfQThkRFBFaGY3dXA3RUZwcFVzVnN0OFlxaWFJWlFPRjdKeXNSYU1zTENwTWtpRHdwN1FkbE1FMHloYVkxVFdCY3JJRmlSLWp3UF8yUjZ3aGdqZkV0V191c3IzbmpkaE9pUTNJQzV3NXpEczVsQzNOSG9ieUJTZ3RGXzR1QWw3c1FEODg?oc=5",
-      "score": 86.4,
+      "score": 75.6,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "finance",
       "region": "AU",
-      "first_seen": "2026-12-23T05:50:42+00:00",
+      "first_seen": "2026-12-23T13:35:57+00:00",
       "raw_samples": [
         {
           "published": "Tue, 22 Dec 2026 18:03:08 GMT",
@@ -47,18 +91,256 @@
       ]
     },
     {
-      "id": "b21fe17ec110",
-      "title": "If There's a Market Crash in 2027, Here's the Warren Buffett Advice I'm Following - The Motley Fool",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNS0tLdWtPbVhrRDU5cDA5YmZmUk9vcTA4b3FMTVRCZHpfRnUtLWFHSUpnT2xXTUdFbnhLSGp0Vk9rTGtEWEdSN3VfdmFEcVBtYk9ldXA1aG44MjQ1eHp0Q0FBUTRJLVYwUVNyeGE3cmRfNUYxakNVTFh4d2UySFU5UFF0VEF2RVpxNUhoaUZvUmJrWFRJWmxwTTRaNWJfekZVXzhnSThTSTdvUl",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS0tLdWtPbVhrRDU5cDA5YmZmUk9vcTA4b3FMTVRCZHpfRnUtLWFHSUpnT2xXTUdFbnhLSGp0Vk9rTGtEWEdSN3VfdmFEcVBtYk9ldXA1aG44MjQ1eHp0Q0FBUTRJLVYwUVNyeGE3cmRfNUYxakNVTFh4d2UySFU5UFF0VEF2RVpxNUhoaUZvUmJrWFRJWmxwTTRaNWJfekZVXzhnSThTSTdvUlRubjE1RjlBTFo4Y3VhRGxzcQ?oc=5",
-      "score": 82.8,
+      "id": "b48dad9ebf74",
+      "title": "The S&P 500 Is Having a Rare Down December. History Says This Is What Happens in 2027. - The Motley Fool",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQNEFzX0N1SktmNXRFX1hIaWVUUHNiX1NXS0pmS2U0dW0teEhjZWRfTGp5Y3BLUkhZWF9vOGxseE9QQVNmOE50Q1BPVkY5UkNVTGJCMEtoV0xteEduNDIyZURsYWdNYTlQTU9zWmlEMTJQLVpMZ2dSTzlPOWJrQ3BSOVdhc0FQWWZlcVBxQTJfeGE1YkF5LVFibUNmckxnMy14ZG5R?oc=5\" tar",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNEFzX0N1SktmNXRFX1hIaWVUUHNiX1NXS0pmS2U0dW0teEhjZWRfTGp5Y3BLUkhZWF9vOGxseE9QQVNmOE50Q1BPVkY5UkNVTGJCMEtoV0xteEduNDIyZURsYWdNYTlQTU9zWmlEMTJQLVpMZ2dSTzlPOWJrQ3BSOVdhc0FQWWZlcVBxQTJfeGE1YkF5LVFibUNmckxnMy14ZG5R?oc=5",
+      "score": 72.0,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "finance",
       "region": "AU",
-      "first_seen": "2026-12-23T05:50:42+00:00",
+      "first_seen": "2026-12-23T13:35:57+00:00",
+      "raw_samples": [
+        {
+          "published": "Wed, 23 Dec 2026 10:45:02 GMT",
+          "source": "The Motley Fool"
+        }
+      ]
+    },
+    {
+      "id": "e019923edd1f",
+      "title": "Warren Buffett Said Pricing Power Is What Matters Most. These 3 Consumer Stocks Have Plenty of It. - The Motley Fool",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxNajYyQUpDcWFqVUhYVUFhVHFqTm1zWWRQU1BhODl0R1BpZ09uaEU2ekpScW1hMmdWV19WZDN6YWhZRzd4a29hWFBXS0FCdEx4MS1wMFZBVjl1Y20zc2Z6ZUZLX2JZRWR1MW9JbEVsX0ZEVzFJLUZQV2RoQnRtakpDR0RvczVtbTNBNGduNHFCLWxmc0I2RWNkVkVrVlZxYTZVdG9GdFNpaUxHMT",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNajYyQUpDcWFqVUhYVUFhVHFqTm1zWWRQU1BhODl0R1BpZ09uaEU2ekpScW1hMmdWV19WZDN6YWhZRzd4a29hWFBXS0FCdEx4MS1wMFZBVjl1Y20zc2Z6ZUZLX2JZRWR1MW9JbEVsX0ZEVzFJLUZQV2RoQnRtakpDR0RvczVtbTNBNGduNHFCLWxmc0I2RWNkVkVrVlZxYTZVdG9GdFNpaUxHMTFrV1ExaVNVWlVkeW1vREtMTEtOSzBIYmVFZWw4VjZoTlY0WmpscnhhMlpn?oc=5",
+      "score": 68.4,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "AU",
+      "first_seen": "2026-12-23T13:35:57+00:00",
+      "raw_samples": [
+        {
+          "published": "Wed, 23 Dec 2026 08:50:02 GMT",
+          "source": "The Motley Fool"
+        }
+      ]
+    },
+    {
+      "id": "b0833bdd3c33",
+      "title": "If the Stock Market Crashes in 2027, You Can Rely on This Proven Advice From the Late Warren Buffett - The Motley Fool",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOUmt3aDVzeFMwZUFTelBCcUdwLUNGZzdoWHhXWWFtaDRfV2UxS2o1bzlmSEdwY3NwSkJkaXhvT2ltU1pBV1pQcDFxWW9lNUJWV1FMUXZEN2h0M1YwbldfdC1IRElxN1YwVkF3N0FCdFFTOXRHX05SS0M5b3FrdTdpVE5ZZTkxeGlxYkNsc2F0WFZJSjJoaUw5YlpIR2pmZDZEVlh4Z2FMNWp3dn",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUmt3aDVzeFMwZUFTelBCcUdwLUNGZzdoWHhXWWFtaDRfV2UxS2o1bzlmSEdwY3NwSkJkaXhvT2ltU1pBV1pQcDFxWW9lNUJWV1FMUXZEN2h0M1YwbldfdC1IRElxN1YwVkF3N0FCdFFTOXRHX05SS0M5b3FrdTdpVE5ZZTkxeGlxYkNsc2F0WFZJSjJoaUw5YlpIR2pmZDZEVlh4Z2FMNWp3dnJwQm83ZklrNkY?oc=5",
+      "score": 64.8,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "AU",
+      "first_seen": "2026-12-23T13:35:57+00:00",
+      "raw_samples": [
+        {
+          "published": "Wed, 23 Dec 2026 09:15:02 GMT",
+          "source": "The Motley Fool"
+        }
+      ]
+    },
+    {
+      "id": "41fadb7b694c",
+      "title": "Ranking BEST Credit Cards",
+      "summary": "Add me on Instagram: GPStephan\n\nFOLLOW MY INVESTMENTS / STOCKS HERE: https://getblossom.onelink.me/SOfu/grahamstephan \n\nPROMOTIONAL OFFER: Get a TRANSFER BONUS when you sign up and make a deposit using my paid affiliate link for WeBull: https://www.webull.com/k/GrahamStephan\n\nSTA",
+      "url": "https://www.youtube.com/shorts/ZCkJQrxqLoM",
+      "score": 61.599999999999994,
+      "sources": [
+        "youtube"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "global",
+      "first_seen": "2026-12-23T13:38:19+00:00",
+      "raw_samples": [
+        {
+          "channel_id": "UCV6KDgJskWaEckne5aPA0aQ",
+          "channel_title": "Graham Stephan",
+          "video_id": "ZCkJQrxqLoM",
+          "published": "2026-12-22T18:00:04+00:00"
+        }
+      ],
+      "is_global": true
+    },
+    {
+      "id": "31048b4c2c42",
+      "title": "2026 Finance Year in Review",
+      "summary": "2026 was quite the year - let's go over the headlines that dominated markets. DISCLAIMER: This channel is for education purposes only and does not constitute financial advice - Richard is not responsible for investment actions taken by viewers. Please seek out a registered adviso",
+      "url": "https://www.youtube.com/watch?v=3m4YYczUUQ0",
+      "score": 61.599999999999994,
+      "sources": [
+        "youtube"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "global",
+      "first_seen": "2026-12-23T13:38:20+00:00",
+      "raw_samples": [
+        {
+          "channel_id": "UCFCEuCsyWP0YkP3CZ3Mr01Q",
+          "channel_title": "The Plain Bagel",
+          "video_id": "3m4YYczUUQ0",
+          "published": "2026-12-21T17:07:13+00:00"
+        }
+      ],
+      "is_global": true
+    },
+    {
+      "id": "44cc36ea9508",
+      "title": "The Stock Market Just Flashed a Rare Signal You Probably Missed. History Says a Big Move Is Coming in 2027. - The Motley Fool",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQYlF2UlBvOGFZMzhCTzhURERKMzY0T3l3bDhzb0I0ajcyYXlWYXlscTZ5LVNDVTEwMmNRcFlGa21SRUdtaUVvczlabVFMNzY2aDFEaHRQY0JIajA0d1lWLVpTbnNNM2t3bWJLcy1uUGFHeHp0Z0E0Wl9aTUtIQ3NTRHhTRGhENmMzcDRCLTVyekhaNkktTHVSTnI3SHQ?oc=5\" target=\"_bla",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYlF2UlBvOGFZMzhCTzhURERKMzY0T3l3bDhzb0I0ajcyYXlWYXlscTZ5LVNDVTEwMmNRcFlGa21SRUdtaUVvczlabVFMNzY2aDFEaHRQY0JIajA0d1lWLVpTbnNNM2t3bWJLcy1uUGFHeHp0Z0E0Wl9aTUtIQ3NTRHhTRGhENmMzcDRCLTVyekhaNkktTHVSTnI3SHQ?oc=5",
+      "score": 61.2,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "AU",
+      "first_seen": "2026-12-23T13:35:57+00:00",
+      "raw_samples": [
+        {
+          "published": "Wed, 23 Dec 2026 10:12:01 GMT",
+          "source": "The Motley Fool"
+        }
+      ]
+    },
+    {
+      "id": "906758ed173c",
+      "title": "I Bought The World’s Rarest Disney Art",
+      "summary": "Go to https://surfshark.com/graham or use code GRAHAM at checkout to get 4 extra months of Surfshark VPN! | Let's talk about buying storyboards, animation cels, and why I believe they're incredibly undervalued - Enjoy! Add me on Instagram: GPStephan\n\nFOLLOW MY INVESTMENTS / STOCK",
+      "url": "https://www.youtube.com/watch?v=uAAVmTB9l9A",
+      "score": 59.29,
+      "sources": [
+        "youtube"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "global",
+      "first_seen": "2026-12-23T13:38:19+00:00",
+      "raw_samples": [
+        {
+          "channel_id": "UCV6KDgJskWaEckne5aPA0aQ",
+          "channel_title": "Graham Stephan",
+          "video_id": "uAAVmTB9l9A",
+          "published": "2026-12-21T21:00:20+00:00"
+        }
+      ],
+      "is_global": true
+    },
+    {
+      "id": "b214b2e44255",
+      "title": "Investment Analyst Reacts to Finance TikToks - Santa's Back",
+      "summary": "Richard does not own bitcoin or shares of NVDA, although he has exposure to NVDA via index ETFs.\n\nSanta has risen from his 11 month slumber to once again watch some questionable finance TikToks - let's Kris these Kringles.\n\nMy name is Richard Coffin, I'm an investment analyst wit",
+      "url": "https://www.youtube.com/watch?v=IFJK6zQ_ouc",
+      "score": 59.29,
+      "sources": [
+        "youtube"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "global",
+      "first_seen": "2026-12-23T13:38:20+00:00",
+      "raw_samples": [
+        {
+          "channel_id": "UCFCEuCsyWP0YkP3CZ3Mr01Q",
+          "channel_title": "The Plain Bagel",
+          "video_id": "IFJK6zQ_ouc",
+          "published": "2026-12-11T17:00:23+00:00"
+        }
+      ],
+      "is_global": true
+    },
+    {
+      "id": "3f2bb8d1f485",
+      "title": "Nvidia vs. Micron: What Is the AI Stock You Want to Own in 2027 (and Beyond)? - The Motley Fool",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQNDNlOGJZZHB3RW9fSDRNRG1sTzZtMWxhbEpxM0I4WW1OTlg5ZWxCX0o5SV96UkZoYzNJeXpvT1NxajdYUjNEb0hxZ2ZPcXNYUnpMRDBBVzVFX3ZXclRxRFVIWmFRc1BFTDdXNEdMZmhISE9uajEycHpBM1UtMzRzUlVfV3lYNzlUZHZsaXRTMWJKMVVXMWhXclliOWxQcldsd0ZmT1ZzTWRGVz",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNDNlOGJZZHB3RW9fSDRNRG1sTzZtMWxhbEpxM0I4WW1OTlg5ZWxCX0o5SV96UkZoYzNJeXpvT1NxajdYUjNEb0hxZ2ZPcXNYUnpMRDBBVzVFX3ZXclRxRFVIWmFRc1BFTDdXNEdMZmhISE9uajEycHpBM1UtMzRzUlVfV3lYNzlUZHZsaXRTMWJKMVVXMWhXclliOWxQcldsd0ZmT1ZzTWRGVzE1eU9UN0Y3MGFuQQ?oc=5",
+      "score": 57.6,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "AU",
+      "first_seen": "2026-12-23T13:35:57+00:00",
+      "raw_samples": [
+        {
+          "published": "Wed, 23 Dec 2026 12:00:02 GMT",
+          "source": "The Motley Fool"
+        }
+      ]
+    },
+    {
+      "id": "9ce43fbdc9de",
+      "title": "This Is What “ALWAYS” Happens Before A Market Crash",
+      "summary": "Head to https://cars.com/graham and find your next car today! | Let's talk about the stock market bubble and what this means for investing throughout the economy - Enjoy! Add me on Instagram: GPStephan\n\nFOLLOW MY INVESTMENTS / STOCKS HERE: https://getblossom.onelink.me/SOfu/graha",
+      "url": "https://www.youtube.com/watch?v=WAGYtN8vmqA",
+      "score": 56.98,
+      "sources": [
+        "youtube"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "global",
+      "first_seen": "2026-12-23T13:38:19+00:00",
+      "raw_samples": [
+        {
+          "channel_id": "UCV6KDgJskWaEckne5aPA0aQ",
+          "channel_title": "Graham Stephan",
+          "video_id": "WAGYtN8vmqA",
+          "published": "2026-12-17T21:00:03+00:00"
+        }
+      ],
+      "is_global": true
+    },
+    {
+      "id": "9dfc51a9661d",
+      "title": "Ranking The BEST Money Books",
+      "summary": "Add me on Instagram: GPStephan\n\nFOLLOW MY INVESTMENTS / STOCKS HERE: https://getblossom.onelink.me/SOfu/grahamstephan \n\nPROMOTIONAL OFFER: Get a TRANSFER BONUS when you sign up and make a deposit using my paid affiliate link for WeBull: https://www.webull.com/k/GrahamStephan\n\nSTA",
+      "url": "https://www.youtube.com/shorts/0tfJt8P-Onk",
+      "score": 54.669999999999995,
+      "sources": [
+        "youtube"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "global",
+      "first_seen": "2026-12-23T13:38:19+00:00",
+      "raw_samples": [
+        {
+          "channel_id": "UCV6KDgJskWaEckne5aPA0aQ",
+          "channel_title": "Graham Stephan",
+          "video_id": "0tfJt8P-Onk",
+          "published": "2026-12-17T18:00:39+00:00"
+        }
+      ],
+      "is_global": true
+    },
+    {
+      "id": "b21fe17ec110",
+      "title": "If There's a Market Crash in 2027, Here's the Warren Buffett Advice I'm Following - The Motley Fool",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNS0tLdWtPbVhrRDU5cDA5YmZmUk9vcTA4b3FMTVRCZHpfRnUtLWFHSUpnT2xXTUdFbnhLSGp0Vk9rTGtEWEdSN3VfdmFEcVBtYk9ldXA1aG44MjQ1eHp0Q0FBUTRJLVYwUVNyeGE3cmRfNUYxakNVTFh4d2UySFU5UFF0VEF2RVpxNUhoaUZvUmJrWFRJWmxwTTRaNWJfekZVXzhnSThTSTdvUl",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS0tLdWtPbVhrRDU5cDA5YmZmUk9vcTA4b3FMTVRCZHpfRnUtLWFHSUpnT2xXTUdFbnhLSGp0Vk9rTGtEWEdSN3VfdmFEcVBtYk9ldXA1aG44MjQ1eHp0Q0FBUTRJLVYwUVNyeGE3cmRfNUYxakNVTFh4d2UySFU5UFF0VEF2RVpxNUhoaUZvUmJrWFRJWmxwTTRaNWJfekZVXzhnSThTSTdvUlRubjE1RjlBTFo4Y3VhRGxzcQ?oc=5",
+      "score": 54.0,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "AU",
+      "first_seen": "2026-12-23T13:35:57+00:00",
       "raw_samples": [
         {
           "published": "Tue, 22 Dec 2026 20:00:03 GMT",
@@ -67,170 +349,33 @@
       ]
     },
     {
-      "id": "7f6841d7ca9d",
-      "title": "The stock market's Santa Claus rally could finally return after 3 years of coal - Yahoo Finance",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZFFfY2F4VFZrbHlQSmFHLWIxVTVycEhDcmJmY2dVNUwtbTVBXzlNVXVlQmp2bVFNYjg3djJ5NmpmSk5xcmpPal9VajdaMHhIeFkwZlk2a0pVME5xT2JVSWNQNTBxWi1LcTlZUVkwOXN1ekpHXzZzbEdrczF6YnBUdWlMeUdXcEo5cWEzeE56UjJncDdUbk9wWHVfbGdpX2JGUndrUEYtLTYyQX",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZFFfY2F4VFZrbHlQSmFHLWIxVTVycEhDcmJmY2dVNUwtbTVBXzlNVXVlQmp2bVFNYjg3djJ5NmpmSk5xcmpPal9VajdaMHhIeFkwZlk2a0pVME5xT2JVSWNQNTBxWi1LcTlZUVkwOXN1ekpHXzZzbEdrczF6YnBUdWlMeUdXcEo5cWEzeE56UjJncDdUbk9wWHVfbGdpX2JGUndrUEYtLTYyQXFyUjBMamZpbVJyNG4zRHY1a2dON0N1czVxTHhrZXh2NmpWYkxI?oc=5",
-      "score": 79.2,
+      "id": "7085988ca544",
+      "title": "Ranking Money Habits",
+      "summary": "Add me on Instagram: GPStephan\n\nFOLLOW MY INVESTMENTS / STOCKS HERE: https://getblossom.onelink.me/SOfu/grahamstephan \n\nPROMOTIONAL OFFER: Get a TRANSFER BONUS when you sign up and make a deposit using my paid affiliate link for WeBull: https://www.webull.com/k/GrahamStephan\n\nSTA",
+      "url": "https://www.youtube.com/shorts/855jaB3k5rA",
+      "score": 52.35999999999999,
       "sources": [
-        "google_news"
+        "youtube"
       ],
       "source_count": 1,
       "niche": "finance",
-      "region": "AU",
-      "first_seen": "2026-12-23T05:50:42+00:00",
+      "region": "global",
+      "first_seen": "2026-12-23T13:38:19+00:00",
       "raw_samples": [
         {
-          "published": "Tue, 22 Dec 2026 13:06:50 GMT",
-          "source": "Yahoo Finance"
+          "channel_id": "UCV6KDgJskWaEckne5aPA0aQ",
+          "channel_title": "Graham Stephan",
+          "video_id": "855jaB3k5rA",
+          "published": "2026-12-15T17:00:02+00:00"
         }
-      ]
-    },
-    {
-      "id": "445540822844",
-      "title": "Investing: How to ride a volatile market - The Week",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNcGQtZzB5cVM2R21HZDFlZ0labVNEWVdqaWp5MWxMU0M0VVdLOFVWN2ZZTWJJRnExUGpQN3lHS1B0bXB0X3RiVXRwZFUzWlI1R2N1YV92OUpTX3JhZXM4REppaTJXM1pBNEVJcGRTWWNCdE1RWnRsUDVZZmRfVHFTUlJn?oc=5\" target=\"_blank\">Investing: How to ride a volati",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcGQtZzB5cVM2R21HZDFlZ0labVNEWVdqaWp5MWxMU0M0VVdLOFVWN2ZZTWJJRnExUGpQN3lHS1B0bXB0X3RiVXRwZFUzWlI1R2N1YV92OUpTX3JhZXM4REppaTJXM1pBNEVJcGRTWWNCdE1RWnRsUDVZZmRfVHFTUlJn?oc=5",
-      "score": 75.6,
-      "sources": [
-        "google_news"
       ],
-      "source_count": 1,
-      "niche": "finance",
-      "region": "AU",
-      "first_seen": "2026-12-23T05:50:42+00:00",
-      "raw_samples": [
-        {
-          "published": "Tue, 22 Dec 2026 14:43:56 GMT",
-          "source": "The Week"
-        }
-      ]
+      "is_global": true
     },
     {
-      "id": "234d44a629f6",
-      "title": "Market Volatility Crashes U.S. Consumer Confidence Recovery - WSJ",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQNmFYdVpSenJfZ2d0Y0wzemVrSWhPYXAxN1gzeGI0WS1fcmdrMjFobUp0Q3N1bS1GMkJaVEd0TTFFc3JmeEJpb2dvZ2pKbFRkQTNtTlByYm9XbU1vTkdwZjY0X0h1cXhiSXVUcXJ3cVZfLTc4bHhGZDlmVjd6NlpTMGNaOFdBY2htcG5XNVhKZnJPYXZwMkRFeXF4WF9acTgwRVNkSjlIdkJxUU",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNmFYdVpSenJfZ2d0Y0wzemVrSWhPYXAxN1gzeGI0WS1fcmdrMjFobUp0Q3N1bS1GMkJaVEd0TTFFc3JmeEJpb2dvZ2pKbFRkQTNtTlByYm9XbU1vTkdwZjY0X0h1cXhiSXVUcXJ3cVZfLTc4bHhGZDlmVjd6NlpTMGNaOFdBY2htcG5XNVhKZnJPYXZwMkRFeXF4WF9acTgwRVNkSjlIdkJxUUpf?oc=5",
-      "score": 72.0,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "finance",
-      "region": "AU",
-      "first_seen": "2026-12-23T05:50:42+00:00",
-      "raw_samples": [
-        {
-          "published": "Tue, 22 Dec 2026 16:29:00 GMT",
-          "source": "WSJ"
-        }
-      ]
-    },
-    {
-      "id": "ddebe0ee1612",
-      "title": "US consumer confidence falls in December amid stock market selloff - Kitco",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQcEFYWXpFZzR4NzZ5eEFnNHQ3blJFR191U2FiVkZsZ2ZNTzRPQlVXSUNzTW5mZ3ZIODBHR3M5TFpuQTNVTFNVaDRZSUViX0dvNTlnaEhmSURPeXJpNU9vMlJtaWN3OEJ0UFJfYTladmRzTzlxZW5ySDNyUTJVWjQzckJWMjRqTW1mRkcwR2hLNzQycV85QlphVE9BVjcxMk03V2lFWTRES2o5SV",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcEFYWXpFZzR4NzZ5eEFnNHQ3blJFR191U2FiVkZsZ2ZNTzRPQlVXSUNzTW5mZ3ZIODBHR3M5TFpuQTNVTFNVaDRZSUViX0dvNTlnaEhmSURPeXJpNU9vMlJtaWN3OEJ0UFJfYTladmRzTzlxZW5ySDNyUTJVWjQzckJWMjRqTW1mRkcwR2hLNzQycV85QlphVE9BVjcxMk03V2lFWTRES2o5SVVlUlBha0JjQXk?oc=5",
-      "score": 68.4,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "finance",
-      "region": "AU",
-      "first_seen": "2026-12-23T05:50:42+00:00",
-      "raw_samples": [
-        {
-          "published": "Tue, 22 Dec 2026 16:19:42 GMT",
-          "source": "Kitco"
-        }
-      ]
-    },
-    {
-      "id": "4651d851e25b",
-      "title": "Warren Buffett's $280,000 Farm Explains How to Handle a Shaky Stock Market in 2027 - The Motley Fool",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNMm9aamFiZFBwa181Mmd2LTVkeHZ1WjVEVi14Ylcya3ZHSF8xN0NXMGVFMnVkeDZYZmFiZ3VIMTlHMTZpaUZXVW1DWWhLTHc2NTBma0FqeG1jTm90MGg4ZDd5ejZCWktpOENsUmtxUm95eDg5RU4yTmxWWFhZNDFXdkNFcFlrblQ4S1VGSTF4a1NibzRtUWl3YmlIUmZjWXBKcW4taWhlVkxFaD",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMm9aamFiZFBwa181Mmd2LTVkeHZ1WjVEVi14Ylcya3ZHSF8xN0NXMGVFMnVkeDZYZmFiZ3VIMTlHMTZpaUZXVW1DWWhLTHc2NTBma0FqeG1jTm90MGg4ZDd5ejZCWktpOENsUmtxUm95eDg5RU4yTmxWWFhZNDFXdkNFcFlrblQ4S1VGSTF4a1NibzRtUWl3YmlIUmZjWXBKcW4taWhlVkxFaDMzTVlQbzlaYjdlRWVyeERIRkFIT0xva1kzblE?oc=5",
-      "score": 64.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "finance",
-      "region": "AU",
-      "first_seen": "2026-12-23T05:50:42+00:00",
-      "raw_samples": [
-        {
-          "published": "Tue, 22 Dec 2026 15:30:02 GMT",
-          "source": "The Motley Fool"
-        }
-      ]
-    },
-    {
-      "id": "cd8f0fd7e6c9",
-      "title": "Here’s my stock market playbook for 2027 - Yahoo Finance UK",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQNllUbGpWWV9OdzZQOFpVem5NaVUxUHNERDZrWGhCYXBPNW85cmViRzVnQUxrQWZYTEExVnVjeDRNNmRwQnBGbnRkY2pXdWFBVFZTOTlXeExFQi1RTmt3WHZVd21uX0tsTmVNVHYyeUxMOV9YaG9JN3lpRlVlckdlNg?oc=5\" target=\"_blank\">Here’s my stock market playbook f",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNllUbGpWWV9OdzZQOFpVem5NaVUxUHNERDZrWGhCYXBPNW85cmViRzVnQUxrQWZYTEExVnVjeDRNNmRwQnBGbnRkY2pXdWFBVFZTOTlXeExFQi1RTmt3WHZVd21uX0tsTmVNVHYyeUxMOV9YaG9JN3lpRlVlckdlNg?oc=5",
-      "score": 61.2,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "finance",
-      "region": "AU",
-      "first_seen": "2026-12-23T05:50:42+00:00",
-      "raw_samples": [
-        {
-          "published": "Sun, 20 Dec 2026 08:06:00 GMT",
-          "source": "Yahoo Finance UK"
-        }
-      ]
-    },
-    {
-      "id": "8181b8ec0078",
-      "title": "Warren Buffett Wrote That Investors Unwilling to Own a Stock for 10 Years Shouldn't Own It for 10 Minutes. The Stock Market's History Says He Was Right. - The Motley Fool",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingJBVV95cUxPWi1oSUhVQV9pRENteGhTTjRiNnhoUVZheHd2OGx0cVJHMTN6M09LMlFEaGo5cmF4d3lRUkZxOWJDYjBpVXBxaWtSTWxvbXpZM0xNQkJLeFRMdk91YnVQY1lLYUIxOVVOMTBHQjhvdDEtT0g3SEY5Ym1DWllnZEdPY1lPVVBhZ0JXZ2RsTXBfcVlVRkw0UGRLS3dwOERPb2lBdFJrNGVIaWxoak",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPWi1oSUhVQV9pRENteGhTTjRiNnhoUVZheHd2OGx0cVJHMTN6M09LMlFEaGo5cmF4d3lRUkZxOWJDYjBpVXBxaWtSTWxvbXpZM0xNQkJLeFRMdk91YnVQY1lLYUIxOVVOMTBHQjhvdDEtT0g3SEY5Ym1DWllnZEdPY1lPVVBhZ0JXZ2RsTXBfcVlVRkw0UGRLS3dwOERPb2lBdFJrNGVIaWxoak1pYlA2aE93ZklfOElaZE1GTVE2amF3SHlwTC0xbTNFT0pldU9JaEM0emxrbEgyWTVpenBxNzQzbXdDdFJOSERzREQzX1RCRVVtazVNMzZRZ0tQeDlpUGZWSVloYzAwQ0FfLWRNYXhPYng1aVdQUFZKVDVR?oc=5",
-      "score": 57.6,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "finance",
-      "region": "AU",
-      "first_seen": "2026-12-23T05:50:42+00:00",
-      "raw_samples": [
-        {
-          "published": "Mon, 21 Dec 2026 19:13:02 GMT",
-          "source": "The Motley Fool"
-        }
-      ]
-    },
-    {
-      "id": "b6e594a50a72",
-      "title": "The Stock Market Is Flashing a Warning Signal for Only the 2nd Time in 156 Years, and History Says 2 Things Are Certain Right Now - The Motley Fool",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAJBVV95cUxPS1hwM1BjSXp2ckJkeTFTWlpGa2ozdUhseWd0MTU1Zk1QN3JoWUduMXVPVm1jZzYybmJEMnJXbGQ2SDBscWkwa3lLUkZvaUNrT0NBOHVzUnJCbmdSb1k2ME1YQ2RnbFFvMnppTFJnRGRoVVJ3cnFQNnY2RWFZUUR4a2lMRXk0cEZOWTlGX25jRGhJdDBiY0J3ZDVpV2RhNDVTbnBHU2dEM1UzUG",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPS1hwM1BjSXp2ckJkeTFTWlpGa2ozdUhseWd0MTU1Zk1QN3JoWUduMXVPVm1jZzYybmJEMnJXbGQ2SDBscWkwa3lLUkZvaUNrT0NBOHVzUnJCbmdSb1k2ME1YQ2RnbFFvMnppTFJnRGRoVVJ3cnFQNnY2RWFZUUR4a2lMRXk0cEZOWTlGX25jRGhJdDBiY0J3ZDVpV2RhNDVTbnBHU2dEM1UzUGZPYzhqbnhsOUNJMEtNekxPWmlyR1Fyem5VUnByamd3VHpDaTNXODVLMFNSR01zcDE3YWtYemRQWkJUUWlkUmRSdVlrTlNJa3d0cndvSDktaUVEYlV3?oc=5",
-      "score": 54.0,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "finance",
-      "region": "AU",
-      "first_seen": "2026-12-23T05:50:42+00:00",
-      "raw_samples": [
-        {
-          "published": "Tue, 22 Dec 2026 12:00:02 GMT",
-          "source": "The Motley Fool"
-        }
-      ]
-    },
-    {
-      "id": "4c329a99f6a2",
-      "title": "3 Reasons to Buy Amazon Stock Like There's No Tomorrow - The Motley Fool",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQbFAxYmdYbWFYeElKQjJrcXRaSmVCMTVKaUtiYVcwWmxIX2xSSFAzTUtBZTVKWjJ3dlY5WHk5Vy04bXFfamhQckplVUZuU05RaTh1YmFESExxdEVqNWp4OFBkYjVHM2pjQzVSaUljTElTb1NMc29GZjdRREZYdExpV3NldGhRVFRvMGRLUU5BRVRVbDZjWWRnb1A2Z1E?oc=5\" target=\"_bla",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbFAxYmdYbWFYeElKQjJrcXRaSmVCMTVKaUtiYVcwWmxIX2xSSFAzTUtBZTVKWjJ3dlY5WHk5Vy04bXFfamhQckplVUZuU05RaTh1YmFESExxdEVqNWp4OFBkYjVHM2pjQzVSaUljTElTb1NMc29GZjdRREZYdExpV3NldGhRVFRvMGRLUU5BRVRVbDZjWWRnb1A2Z1E?oc=5",
+      "id": "dbe455bfb9a9",
+      "title": "Is Walmart Stock a Buy Before 2027? - The Motley Fool",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNNjY5eldnSmRHTmFvQVZPQ3h0Wk5mUW8xX1YzaVhVTEFWQm9pV29GdUVmcWFFbzY5T05wVjNWRXhGa25ncjlLM2p5Si1aNm9GOGRZeThVR2dzRHo4MnVxRG9fSVpfYWcxU2RYSlQtZklJZHhYbHo4bnVyUmptWDUzRm9oQQ?oc=5\" target=\"_blank\">Is Walmart Stock a Buy Before",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNjY5eldnSmRHTmFvQVZPQ3h0Wk5mUW8xX1YzaVhVTEFWQm9pV29GdUVmcWFFbzY5T05wVjNWRXhGa25ncjlLM2p5Si1aNm9GOGRZeThVR2dzRHo4MnVxRG9fSVpfYWcxU2RYSlQtZklJZHhYbHo4bnVyUmptWDUzRm9oQQ?oc=5",
       "score": 50.4,
       "sources": [
         "google_news"
@@ -238,10 +383,139 @@
       "source_count": 1,
       "niche": "finance",
       "region": "AU",
-      "first_seen": "2026-12-23T05:50:42+00:00",
+      "first_seen": "2026-12-23T13:35:57+00:00",
       "raw_samples": [
         {
-          "published": "Tue, 22 Dec 2026 21:50:01 GMT",
+          "published": "Wed, 23 Dec 2026 10:30:02 GMT",
+          "source": "The Motley Fool"
+        }
+      ]
+    },
+    {
+      "id": "b4e3acb9cd24",
+      "title": "Ranking My Best Investments",
+      "summary": "Add me on Instagram: GPStephan\n\nFOLLOW MY INVESTMENTS / STOCKS HERE: https://getblossom.onelink.me/SOfu/grahamstephan \n\nPROMOTIONAL OFFER: Get a TRANSFER BONUS when you sign up and make a deposit using my paid affiliate link for WeBull: https://www.webull.com/k/GrahamStephan\n\nSTA",
+      "url": "https://www.youtube.com/shorts/LtzOaokRffM",
+      "score": 50.05,
+      "sources": [
+        "youtube"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "global",
+      "first_seen": "2026-12-23T13:38:19+00:00",
+      "raw_samples": [
+        {
+          "channel_id": "UCV6KDgJskWaEckne5aPA0aQ",
+          "channel_title": "Graham Stephan",
+          "video_id": "LtzOaokRffM",
+          "published": "2026-12-14T17:00:09+00:00"
+        }
+      ],
+      "is_global": true
+    },
+    {
+      "id": "d736c542993c",
+      "title": "BREAKING: The Federal Reserve Just Broke The Stock Market",
+      "summary": "Download the FREE Upside App here https://yt.link/Zs9K2rJ and use code Graham25 to get an extra 25 cents back per gallon on your first tank of gas! Thank you Upside for sponsoring this video! | Let's talk about the Federal Reserve Rate Hike and what this means for your money - Ad",
+      "url": "https://www.youtube.com/watch?v=hMJfxEyXGuQ",
+      "score": 47.74,
+      "sources": [
+        "youtube"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "global",
+      "first_seen": "2026-12-23T13:38:19+00:00",
+      "raw_samples": [
+        {
+          "channel_id": "UCV6KDgJskWaEckne5aPA0aQ",
+          "channel_title": "Graham Stephan",
+          "video_id": "hMJfxEyXGuQ",
+          "published": "2026-12-09T20:39:49+00:00"
+        }
+      ],
+      "is_global": true
+    },
+    {
+      "id": "c41358dd2f8e",
+      "title": "3 Numbers From Micron's Earnings That Are a Major Warning That the Stock May Have Already Peaked - The Motley Fool",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeUNJZGpuZ2RyS1BNV0VfeDBuVVVSU3ZNREFmNUp6UTFYdUxxaFBWV29vd2FnYkZYbGlVcUtCQkVRb2dBSkViaXlpMXp4XzJWWVd4VUxGMFVLRGtZU1JBakZ2Ym1Wc2c4RFVRanROM2lhelZ1M2JRc0tkd0FaZ3R1QTBtYUd3VUtqamZyb0h3U2dMNWpmSzhTOGkxd1RGNWpLM0N5OC1UeWlKRX",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeUNJZGpuZ2RyS1BNV0VfeDBuVVVSU3ZNREFmNUp6UTFYdUxxaFBWV29vd2FnYkZYbGlVcUtCQkVRb2dBSkViaXlpMXp4XzJWWVd4VUxGMFVLRGtZU1JBakZ2Ym1Wc2c4RFVRanROM2lhelZ1M2JRc0tkd0FaZ3R1QTBtYUd3VUtqamZyb0h3U2dMNWpmSzhTOGkxd1RGNWpLM0N5OC1UeWlKRXFFVFF5b25FNWdwZkIyR01uRV9hU3RjUGRWUkJMX1pGQkpRMTIwdmZyX25CRXhlajJySG9pM041TEd1bXI5?oc=5",
+      "score": 46.8,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "AU",
+      "first_seen": "2026-12-23T13:35:57+00:00",
+      "raw_samples": [
+        {
+          "published": "Wed, 23 Dec 2026 08:11:02 GMT",
+          "source": "The Motley Fool"
+        }
+      ]
+    },
+    {
+      "id": "4567ccfabbe8",
+      "title": "Ranking Rich People Social Status Symbols",
+      "summary": "Add me on Instagram: GPStephan\n\nFOLLOW MY INVESTMENTS / STOCKS HERE: https://getblossom.onelink.me/SOfu/grahamstephan \n\nPROMOTIONAL OFFER: Get a TRANSFER BONUS when you sign up and make a deposit using my paid affiliate link for WeBull: https://www.webull.com/k/GrahamStephan\n\nSTA",
+      "url": "https://www.youtube.com/shorts/3R4b4db-234",
+      "score": 45.43,
+      "sources": [
+        "youtube"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "global",
+      "first_seen": "2026-12-23T13:38:19+00:00",
+      "raw_samples": [
+        {
+          "channel_id": "UCV6KDgJskWaEckne5aPA0aQ",
+          "channel_title": "Graham Stephan",
+          "video_id": "3R4b4db-234",
+          "published": "2026-12-09T17:00:10+00:00"
+        }
+      ],
+      "is_global": true
+    },
+    {
+      "id": "ab9ef98f7f64",
+      "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Worst-Case Scenario - The Motley Fool",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVVRvWXpnWGd4cURvSzZfYW5YT09ibkMyVG9rakpSM0psRFJoZlBRaGUxRFVfRWgtYUtMUlhTZkFoOHlNXzNPN000cHVqOUdhVTJiQ2tfR2d0c1A5MTFLRXZDaS1mS2RJVlRYQzZ5cXphTjZmZWNGWE5RQkpLbnEtel9qRmoweUFPdk1OUS1GcThZUXlDcTZoVHo5YUZVQlh4WmctN3ZRblFuRH",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVVRvWXpnWGd4cURvSzZfYW5YT09ibkMyVG9rakpSM0psRFJoZlBRaGUxRFVfRWgtYUtMUlhTZkFoOHlNXzNPN000cHVqOUdhVTJiQ2tfR2d0c1A5MTFLRXZDaS1mS2RJVlRYQzZ5cXphTjZmZWNGWE5RQkpLbnEtel9qRmoweUFPdk1OUS1GcThZUXlDcTZoVHo5YUZVQlh4WmctN3ZRblFuRHd4U3NycW5LVnlsX25xYzBoZ0k4X0xXR2h3WjNyd1lwU3F0Z3ZrMXA3eFd4RE5vcm1hUEE?oc=5",
+      "score": 43.2,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "AU",
+      "first_seen": "2026-12-23T13:35:57+00:00",
+      "raw_samples": [
+        {
+          "published": "Wed, 23 Dec 2026 11:30:02 GMT",
+          "source": "The Motley Fool"
+        }
+      ]
+    },
+    {
+      "id": "44e0a0e44fa5",
+      "title": "Apple Is on Track to Be the Best \"Magnificent Seven\" Stock of 2026. History Says What the Year's Leader Usually Does Next. - The Motley Fool",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVmhIcW5YTjRXcmRRMkZTbnFqa3l1elF2cWlWQzNIVllnTk1YTDlBRjJIeC13SGs2VnFTZTZ3Q3RmcXFabDN5LXg5dERJQVRHanV2VHZaclNIbHd2WFlvbTZ2T2k4bnRmYjhLLUN1SVN0Ti1EVG1UOWp4VVJqMDRRd0NRelpNNUdHU3dueDZQamxGNm9xa1BvNmhqYzBZRHFuNnBFVE1jbnIxd3",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVmhIcW5YTjRXcmRRMkZTbnFqa3l1elF2cWlWQzNIVllnTk1YTDlBRjJIeC13SGs2VnFTZTZ3Q3RmcXFabDN5LXg5dERJQVRHanV2VHZaclNIbHd2WFlvbTZ2T2k4bnRmYjhLLUN1SVN0Ti1EVG1UOWp4VVJqMDRRd0NRelpNNUdHU3dueDZQamxGNm9xa1BvNmhqYzBZRHFuNnBFVE1jbnIxd3RvMnpGUU1YRGM3d2Q1TmJiUUZwRUVmalgzRGliQkdBMXZMSXdTNG5wbHUySFJCYW5SU3psV0YzYzJocml6NEtjZHljdUdmWG8?oc=5",
+      "score": 39.6,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "finance",
+      "region": "AU",
+      "first_seen": "2026-12-23T13:35:57+00:00",
+      "raw_samples": [
+        {
+          "published": "Wed, 23 Dec 2026 00:16:00 GMT",
           "source": "The Motley Fool"
         }
       ]
@@ -251,66 +525,6 @@
       "title": "The Stock Market Sounds an Alarm for the First Time in 27 Years. History Says This Could Come Next - The Motley Fool",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSUNTdjdLN3dfYklxMFNqV3hNN2FLa3l3RFhkNU9SNk5XbWxxYnBKbHNhU2V5NldSV0RDYU5VNHZjdmY5S2RES3R2YllkbDNjV0czLU5sdFR6TUlmaDVnbmtSUUhialZQcTJMRlhXSWd0U1FmbWpiZW5Lb2VrdnVpY2hibmd3cTNmRDUtcFNWTzJYVWZOb1lEZl9uMFp3dk1IMzFvUVVST0hpWH",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSUNTdjdLN3dfYklxMFNqV3hNN2FLa3l3RFhkNU9SNk5XbWxxYnBKbHNhU2V5NldSV0RDYU5VNHZjdmY5S2RES3R2YllkbDNjV0czLU5sdFR6TUlmaDVnbmtSUUhialZQcTJMRlhXSWd0U1FmbWpiZW5Lb2VrdnVpY2hibmd3cTNmRDUtcFNWTzJYVWZOb1lEZl9uMFp3dk1IMzFvUVVST0hpWHhzb1V6a1MxOFRkTHRjOTNoM09VdEVVTmU2SVZ6OGZYdkN2MWduNVJ1NElpVQ?oc=5",
-      "score": 46.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "finance",
-      "region": "AU",
-      "first_seen": "2026-12-23T05:50:42+00:00",
-      "raw_samples": [
-        {
-          "published": "Wed, 23 Dec 2026 00:00:00 GMT",
-          "source": "The Motley Fool"
-        }
-      ]
-    },
-    {
-      "id": "5bf5fac65a27",
-      "title": "Meet the Dividend Stock That Keeps Raising Its Payout No Matter What the Market Does - The Motley Fool",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOcS1wV1liejUtS3Rpb2FVdHBfLUk4YkpGTklvcHp0UlFnZlJaQTJNRm4wRmJiN3h3Z0djWDBmeFVHS192SHBxN1NORHNlRWp1WUxJMUphOTdRMmhXcG9jZVJpMzFZTkNnRnZkVVo1ZFVBOUtiM0ZuVFpxWDJFUmhCQnpDMURPeVhsd2YteFNzbTNpRlkyY0NTaHFDNkRkLXFBZkkxZi0yejF2cm",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcS1wV1liejUtS3Rpb2FVdHBfLUk4YkpGTklvcHp0UlFnZlJaQTJNRm4wRmJiN3h3Z0djWDBmeFVHS192SHBxN1NORHNlRWp1WUxJMUphOTdRMmhXcG9jZVJpMzFZTkNnRnZkVVo1ZFVBOUtiM0ZuVFpxWDJFUmhCQnpDMURPeVhsd2YteFNzbTNpRlkyY0NTaHFDNkRkLXFBZkkxZi0yejF2cmp4Z0hjLVFIcEJnbm9mdGg5RlhvUHN6V1FCTFE?oc=5",
-      "score": 43.2,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "finance",
-      "region": "AU",
-      "first_seen": "2026-12-23T05:50:42+00:00",
-      "raw_samples": [
-        {
-          "published": "Tue, 22 Dec 2026 21:45:01 GMT",
-          "source": "The Motley Fool"
-        }
-      ]
-    },
-    {
-      "id": "3924d41d88e5",
-      "title": "Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits - The Motley Fool",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVzYzeVd6cXdsSy00VXFXX1RscDlHVTIyckdrRDNwVzYwaERyV3ZVVnQwMm94Q21tNG5NWTlUaTBDRGJZVGg4dGpES0ctT0otQU9ia0lDdXFPdlFYNTN0eVFJb1l2NDk2dWJqRzZ2aWdsU1NTNEc4elNYQU05WUY2cDlPTnlzSVVxLVNjMEJiNzFpOHNVYkZ0ZHdySU01bXJFWl9FRmpmdkZkOF",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVzYzeVd6cXdsSy00VXFXX1RscDlHVTIyckdrRDNwVzYwaERyV3ZVVnQwMm94Q21tNG5NWTlUaTBDRGJZVGg4dGpES0ctT0otQU9ia0lDdXFPdlFYNTN0eVFJb1l2NDk2dWJqRzZ2aWdsU1NTNEc4elNYQU05WUY2cDlPTnlzSVVxLVNjMEJiNzFpOHNVYkZ0ZHdySU01bXJFWl9FRmpmdkZkOFdJYmZ4N3p0NEhXcXVNNG4zYTFLemNjdmNwTjNOWFlFU1p5d0JTajg0?oc=5",
-      "score": 39.6,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "finance",
-      "region": "AU",
-      "first_seen": "2026-12-23T05:50:42+00:00",
-      "raw_samples": [
-        {
-          "published": "Tue, 22 Dec 2026 22:08:02 GMT",
-          "source": "The Motley Fool"
-        }
-      ]
-    },
-    {
-      "id": "c9054909268f",
-      "title": "Why Flowers Foods Stock Trounced the Market on Tuesday - The Motley Fool",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPZUMwbTRObF9sc1dRWG9vZEdVZ3ZlRXRCNTlPN0tVbWRWcnRVY0lTdC1weC1SS05kc3I4VHJ6ekI2X0VyYXpMa1RMNXh2SGFjRHVVVkllX2EyQk81N1VBZ3JTWWJidW91S2tYc29ILTB1Mnh6REdOQlhHUDZwVUsyZjlYM1Z0MmQ4MHp0YmhZc3IxajlBbzc1dEhDNm4tQQ?oc=5\" target=\"_",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZUMwbTRObF9sc1dRWG9vZEdVZ3ZlRXRCNTlPN0tVbWRWcnRVY0lTdC1weC1SS05kc3I4VHJ6ekI2X0VyYXpMa1RMNXh2SGFjRHVVVkllX2EyQk81N1VBZ3JTWWJidW91S2tYc29ILTB1Mnh6REdOQlhHUDZwVUsyZjlYM1Z0MmQ4MHp0YmhZc3IxajlBbzc1dEhDNm4tQQ?oc=5",
       "score": 36.0,
       "sources": [
         "google_news"
@@ -318,91 +532,11 @@
       "source_count": 1,
       "niche": "finance",
       "region": "AU",
-      "first_seen": "2026-12-23T05:50:42+00:00",
+      "first_seen": "2026-12-23T13:35:57+00:00",
       "raw_samples": [
         {
-          "published": "Wed, 23 Dec 2026 00:09:00 GMT",
+          "published": "Wed, 23 Dec 2026 00:00:00 GMT",
           "source": "The Motley Fool"
-        }
-      ]
-    },
-    {
-      "id": "82c653eeec92",
-      "title": "Stock Market Today, Dec. 22: SpaceX Falls as Tech Stocks Sell Off Amid Starship's Historic Return - The Motley Fool",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVUFRYThHeGRJWGR5LVRkQVc2UGdtXzRONi05RC1VREc4VHUwcF9zVDVXNFRfSTU5STV1WTZaRXFDMC15NXRpUGhfd2xjcGJIWHZXbTBiMV9RLXpwMlYzVGxUVkZ5N2hPWE5kR2Ixa21SaDhZWE5SbmdZWUJhUzR4TE9uRmI3TzRvamNQY0paYW5DRzhweXRtMFhCM09XbFdTeHprMjV6RmJWNW",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVUFRYThHeGRJWGR5LVRkQVc2UGdtXzRONi05RC1VREc4VHUwcF9zVDVXNFRfSTU5STV1WTZaRXFDMC15NXRpUGhfd2xjcGJIWHZXbTBiMV9RLXpwMlYzVGxUVkZ5N2hPWE5kR2Ixa21SaDhZWE5SbmdZWUJhUzR4TE9uRmI3TzRvamNQY0paYW5DRzhweXRtMFhCM09XbFdTeHprMjV6RmJWNWpWUHBFdVlnMEFBZll4VDVESXg1RGRFOTBvalRpQ3JlUE5iZ2JLUExILTdtVnp5eWlqUy1WSGptTVBrZ3hIU3pV?oc=5",
-      "score": 32.4,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "finance",
-      "region": "AU",
-      "first_seen": "2026-12-23T05:50:42+00:00",
-      "raw_samples": [
-        {
-          "published": "Tue, 22 Dec 2026 23:08:28 GMT",
-          "source": "The Motley Fool"
-        }
-      ]
-    },
-    {
-      "id": "dee8b79f4d5f",
-      "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules - Yahoo Finance",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNYTM4S1NFR3FQSzVKVmgwamUxanJjS291c0Fscy1PTlU2ZlRFVUFmMVFsdXg3QnltaXJfcG1VWHVzeWc5WW1ZY0pqaFJEcTR0MW5pQ0pxVDNlMzZpc3Y4QjNGNnR2UUphdkpIeEVIOWtZZy11aVVyVGg5TzRZV2RVSi16NHRoXzhUdENtUW03N1EwaVp3?oc=5\" target=\"_blank\">Stock M",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYTM4S1NFR3FQSzVKVmgwamUxanJjS291c0Fscy1PTlU2ZlRFVUFmMVFsdXg3QnltaXJfcG1VWHVzeWc5WW1ZY0pqaFJEcTR0MW5pQ0pxVDNlMzZpc3Y4QjNGNnR2UUphdkpIeEVIOWtZZy11aVVyVGg5TzRZV2RVSi16NHRoXzhUdENtUW03N1EwaVp3?oc=5",
-      "score": 28.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "finance",
-      "region": "AU",
-      "first_seen": "2026-12-23T05:50:42+00:00",
-      "raw_samples": [
-        {
-          "published": "Tue, 22 Dec 2026 22:40:02 GMT",
-          "source": "Yahoo Finance"
-        }
-      ]
-    },
-    {
-      "id": "5d3530075564",
-      "title": "Will the Stock Market Crash in 2027? Here's What the Data Suggests Will Happen. - The Motley Fool",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOV08yNC15SXJ2a0VheVlBeThKclJWWk1mR3ZfTTEzNWVHczdCYm5mTXV0Zi1HZWdfUDFOOWdvandEbk5MR293bU5mbFo4LVJqVzRRcDR3Z3VxSFg3UkFJNlpLb2F1U3JGT1N0TDVMdi0wN0JXQ3cwdUhKZEdLOVdYdl81Nms1QmlqcTJScUNvcGdXd0tpbUFUNXBPMkZjc1ZKVzhSSWxFalo5Z1",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV08yNC15SXJ2a0VheVlBeThKclJWWk1mR3ZfTTEzNWVHczdCYm5mTXV0Zi1HZWdfUDFOOWdvandEbk5MR293bU5mbFo4LVJqVzRRcDR3Z3VxSFg3UkFJNlpLb2F1U3JGT1N0TDVMdi0wN0JXQ3cwdUhKZEdLOVdYdl81Nms1QmlqcTJScUNvcGdXd0tpbUFUNXBPMkZjc1ZKVzhSSWxFalo5Z1hRbzFMNTVJRUpDemlxM2JvOA?oc=5",
-      "score": 25.2,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "finance",
-      "region": "AU",
-      "first_seen": "2026-12-23T05:50:42+00:00",
-      "raw_samples": [
-        {
-          "published": "Tue, 22 Dec 2026 10:15:01 GMT",
-          "source": "The Motley Fool"
-        }
-      ]
-    },
-    {
-      "id": "e75e6b4c391f",
-      "title": "Are Trump Accounts worth it? Experts weigh in on pros, cons, and pitfalls. - Yahoo Finance",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxOR0cyQ1FjNENjTmZoR05kTFoyRkRwZGhUdG1HNmtmZUJ6QW1LYlNPVW9nblJhUng2VkpLczRXWTQ5WnFZVVEzaWg0aHpvX3drR3o1YmUtRlU1NmpDaVRrNWx0Qk9ySFRyUXlTS1VSUXhxeTF1M0tmRGJWMjZsQmtLbkJTQkRmWVphUllDc0hsR20xa3VzdE96SnV2cUVnWGNweUZQV1FIU1Jvc1",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOR0cyQ1FjNENjTmZoR05kTFoyRkRwZGhUdG1HNmtmZUJ6QW1LYlNPVW9nblJhUng2VkpLczRXWTQ5WnFZVVEzaWg0aHpvX3drR3o1YmUtRlU1NmpDaVRrNWx0Qk9ySFRyUXlTS1VSUXhxeTF1M0tmRGJWMjZsQmtLbkJTQkRmWVphUllDc0hsR20xa3VzdE96SnV2cUVnWGNweUZQV1FIU1Jvc1h2UG1zZHJkdE1Qc21iTXkwb0xpamVPWUpNQXN2eFdxcHl3NzZFcFo4eU5Ka3JRNXZ6MzNZ?oc=5",
-      "score": 21.6,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "finance",
-      "region": "AU",
-      "first_seen": "2026-12-23T05:50:42+00:00",
-      "raw_samples": [
-        {
-          "published": "Tue, 22 Dec 2026 15:36:01 GMT",
-          "source": "Yahoo Finance"
         }
       ]
     }
