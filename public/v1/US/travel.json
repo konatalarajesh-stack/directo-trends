@@ -2,30 +2,10 @@
   "schema_version": 1,
   "niche": "travel",
   "region": "US",
-  "generated_at": "2026-12-23T13:45:03+00:00",
+  "generated_at": "2026-12-23T22:59:10+00:00",
   "cache_ttl_hours": 6,
-  "count": 20,
+  "count": 19,
   "trends": [
-    {
-      "id": "5d57ea17a900",
-      "title": "Heavy Pacific Northwest snow snarls Christmas travel and knocks out power for hundreds of thousands - AP News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQTHBGV0tWbFg4NzE2RFctcDhBcW5EZEdOakg1QzVUS1MyZnJvS0dveElhZlZmNmpoSUFOQzdPZHgwd0JUbmtSZ00tMDdLVmN4UTBodzhibE9yNGNiUG9hUHlPb3NWTFJfTXhVUmlMUWtBbjhzNTZmWjZsenJBUVpIZ1ZvUTZaZ1F4X1NIQ3MxTlB0WGM2NlF3ZU9sWXg1NjN5VXctOA?oc=5\" t",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTHBGV0tWbFg4NzE2RFctcDhBcW5EZEdOakg1QzVUS1MyZnJvS0dveElhZlZmNmpoSUFOQzdPZHgwd0JUbmtSZ00tMDdLVmN4UTBodzhibE9yNGNiUG9hUHlPb3NWTFJfTXhVUmlMUWtBbjhzNTZmWjZsenJBUVpIZ1ZvUTZaZ1F4X1NIQ3MxTlB0WGM2NlF3ZU9sWXg1NjN5VXctOA?oc=5",
-      "score": 90.0,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-23T13:36:04+00:00",
-      "raw_samples": [
-        {
-          "published": "Mon, 21 Dec 2026 22:51:00 GMT",
-          "source": "AP News"
-        }
-      ]
-    },
     {
       "id": "c86502aaa445",
       "title": "Winter storm threatens holiday travel across U.S. ahead of Christmas. Maps show latest forecast. - CBS News",
@@ -38,19 +18,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-23T13:36:04+00:00",
+      "first_seen": "2026-12-23T22:50:17+00:00",
       "raw_samples": [
         {
-          "published": "Wed, 23 Dec 2026 11:35:28 GMT",
+          "published": "Wed, 23 Dec 2026 19:59:00 GMT",
           "source": "CBS News"
         }
       ]
     },
     {
-      "id": "8e75aae55877",
-      "title": "Severe weather threatens busy US holiday travel - BBC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ERkNYMGtKclFtNFFzc2xLRDVlTnNTZW5qb0VTaTFxZUxnTEpTTndEb1lEMXQxbVU4NzdRZmVmZy1jWFpBVkdva0JTVkR4ZWNyU0FsRU44SkFFT2M?oc=5\" target=\"_blank\">Severe weather threatens busy US holiday travel</a>&nbsp;&nbsp;<font color=\"#6f6f6f\"",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ERkNYMGtKclFtNFFzc2xLRDVlTnNTZW5qb0VTaTFxZUxnTEpTTndEb1lEMXQxbVU4NzdRZmVmZy1jWFpBVkdva0JTVkR4ZWNyU0FsRU44SkFFT2M?oc=5",
+      "id": "e7734ed6bd62",
+      "title": "Christmas travel outlook: The best and worst routes to take ahead of the holiday - FOX Weather",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQRjZOUVkwUHp0SXVyemFrOFhIOTU3Rl9xYnJONlFwM2hLTHZ2QjVPUjd0TjFwRldZUzdMNDNLdUh3TnAycWVmX2dfVXRoaVQwQUk0TjJfY2JCeWRXQnlaT3BkZ2VMYkRfY1dMazlHalVDVG1CRTV6RFEwOGYxYnF1WDhCVEh0VWVRcDZXX1hDNmpNYktpaEhrc3hR0gGfAUFVX3lxTE0tMmJYR2",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRjZOUVkwUHp0SXVyemFrOFhIOTU3Rl9xYnJONlFwM2hLTHZ2QjVPUjd0TjFwRldZUzdMNDNLdUh3TnAycWVmX2dfVXRoaVQwQUk0TjJfY2JCeWRXQnlaT3BkZ2VMYkRfY1dMazlHalVDVG1CRTV6RFEwOGYxYnF1WDhCVEh0VWVRcDZXX1hDNmpNYktpaEhrc3hR0gGfAUFVX3lxTE0tMmJYR2Iyd2k5M05GVDNfUnotRXZpQTlNakN2aTg1TTdrbkF0OWp4MHRqNFRMSW1iZEtzTFItV0ZKTlVrSEhHRm51bllwTndUeTBzYm8yUnRPOWl4T1k0eHlEWkpKUVpWNXAzeUw4TmFSeDhGcG5xQTBIRGpqZjJjcFFKYUNrQjBySnNzdjRTT2M0YU9xX2l0SWtsZzdGQQ?oc=5",
       "score": 82.8,
       "sources": [
         "google_news"
@@ -58,51 +38,11 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-23T13:36:04+00:00",
+      "first_seen": "2026-12-23T22:50:17+00:00",
       "raw_samples": [
         {
-          "published": "Wed, 23 Dec 2026 03:45:09 GMT",
-          "source": "BBC"
-        }
-      ]
-    },
-    {
-      "id": "55d47a023cc5",
-      "title": "Holiday week weather: Strong winter storm to bring arctic blast, travel troubles - NOAA (.gov)",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOVkpIeEdTSUI2QWphTGpEYzdYZkN1V1FrS1kyV3VqUzFUUFZLU3kxeXZOYm5YUEFzZlZNU1d4SXg0bndONEZKTWMyaFV0WmFYNm1tNDF5NXdCNlFwd0dkZGRaMVE2MlFJNTgtUlBxVmR2cDJkZmdqMDNsZGNFQnFmRmNQTE9TZHVWYTFhSjVXaFM0elV2dmJwTHVNaXBqMWpicjVUeElqbw?oc=",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVkpIeEdTSUI2QWphTGpEYzdYZkN1V1FrS1kyV3VqUzFUUFZLU3kxeXZOYm5YUEFzZlZNU1d4SXg0bndONEZKTWMyaFV0WmFYNm1tNDF5NXdCNlFwd0dkZGRaMVE2MlFJNTgtUlBxVmR2cDJkZmdqMDNsZGNFQnFmRmNQTE9TZHVWYTFhSjVXaFM0elV2dmJwTHVNaXBqMWpicjVUeElqbw?oc=5",
-      "score": 79.2,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-23T13:36:04+00:00",
-      "raw_samples": [
-        {
-          "published": "Tue, 22 Dec 2026 16:21:00 GMT",
-          "source": "NOAA (.gov)"
-        }
-      ]
-    },
-    {
-      "id": "34971c83351d",
-      "title": "Christmas storm snarls holiday travel with deadly tornadoes and blizzards - NBC News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3ZXU3pyZWxldlAyMHVJQ1F5Z0tGSW1Kby1jZFROeUJFRHZlSTlnWE1lS3VyMDJfeV9oY29jR1lodFl0U1R1cklDUjkzZHFDUGlpSW5waXF5R3FOS2lmbU1HenBfTEhfRTA3SS1yZkVDbjNnNjRfN0dQZXg5S1lZdDdsM3VnVWN3S3Q5RnliYjRheDZXS05CUEVKbFNqajhQblRGampocTVfNk",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3ZXU3pyZWxldlAyMHVJQ1F5Z0tGSW1Kby1jZFROeUJFRHZlSTlnWE1lS3VyMDJfeV9oY29jR1lodFl0U1R1cklDUjkzZHFDUGlpSW5waXF5R3FOS2lmbU1HenBfTEhfRTA3SS1yZkVDbjNnNjRfN0dQZXg5S1lZdDdsM3VnVWN3S3Q5RnliYjRheDZXS05CUEVKbFNqajhQblRGampocTVfNkd4dlVDUlhnZXU?oc=5",
-      "score": 75.6,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-23T13:36:04+00:00",
-      "raw_samples": [
-        {
-          "published": "Wed, 23 Dec 2026 11:35:07 GMT",
-          "source": "NBC News"
+          "published": "Wed, 23 Dec 2026 18:57:00 GMT",
+          "source": "FOX Weather"
         }
       ]
     },
@@ -111,6 +51,70 @@
       "title": "Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week - The New York Times",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOTlNUYU0zcl9tZDEzamdONHdadk82RmkwSnlQTDhySV9oUVJ1MmphamNza3REdkNVMnRGTThPQ2tIam5LaUVvU1RQR0hXc2hVY252Q3JnUXFBZ3BEdUptdnBXQmtadlBQWmJza3Z5MWRwTDJiSTBPNlJabHVCQzg5aW82UQ?oc=5\" target=\"_blank\">Weather Maps and Snow Tracker",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTlNUYU0zcl9tZDEzamdONHdadk82RmkwSnlQTDhySV9oUVJ1MmphamNza3REdkNVMnRGTThPQ2tIam5LaUVvU1RQR0hXc2hVY252Q3JnUXFBZ3BEdUptdnBXQmtadlBQWmJza3Z5MWRwTDJiSTBPNlJabHVCQzg5aW82UQ?oc=5",
+      "score": 79.2,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-23T22:50:17+00:00",
+      "raw_samples": [
+        {
+          "published": "Wed, 23 Dec 2026 20:55:00 GMT",
+          "source": "The New York Times"
+        }
+      ]
+    },
+    {
+      "id": "e85dddbcd691",
+      "title": "Snow and heavy rains are making a mess of Christmas holiday travel - NPR",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQLU1NbFVZNlNRaVAwZjNQMmo0X0ltZEJNeGY5akFwQUZqcUlxd3JlTU5PLVdKNDAwZGtBZ1MtblNKNUtHTnpUbFI3RVRDblJGSmZqd3lHb1k4Y01OQVBudUpFMHkwdUlaMVIzeUtDRGZoUDlzZXpnZXBhaXhkZkFnZDZCcDhQVUFnYmNmV0NxQzBmX1M1UGIycDZwamJOOS1Wd05TM0s0d3Z6dD",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLU1NbFVZNlNRaVAwZjNQMmo0X0ltZEJNeGY5akFwQUZqcUlxd3JlTU5PLVdKNDAwZGtBZ1MtblNKNUtHTnpUbFI3RVRDblJGSmZqd3lHb1k4Y01OQVBudUpFMHkwdUlaMVIzeUtDRGZoUDlzZXpnZXBhaXhkZkFnZDZCcDhQVUFnYmNmV0NxQzBmX1M1UGIycDZwamJOOS1Wd05TM0s0d3Z6dDhGRWRsaw?oc=5",
+      "score": 75.6,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-23T22:50:17+00:00",
+      "raw_samples": [
+        {
+          "published": "Wed, 23 Dec 2026 17:19:49 GMT",
+          "source": "NPR"
+        },
+        {
+          "published": "Wed, 23 Dec 2026 16:35:07 GMT",
+          "source": "PBS"
+        }
+      ]
+    },
+    {
+      "id": "69cf7e7c18de",
+      "title": "Confessions of a Travel Writer - Memphis magazine",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE5hLW14WXBILUk2bnU3YmlGX0F6dmdLcE4tVks5MjA2TmxkQzVOVWEwQU5uQzkteW5wSm5famczeGdkenI3SDNtcGd0LXVaLUZ0S043REczVEpPX2EzMWJ4WGRnNzhCZWpndlY1eGs4UG9GTVpTaE1j?oc=5\" target=\"_blank\">Confessions of a Travel Writer</a>&nbsp;&nbsp;<",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hLW14WXBILUk2bnU3YmlGX0F6dmdLcE4tVks5MjA2TmxkQzVOVWEwQU5uQzkteW5wSm5famczeGdkenI3SDNtcGd0LXVaLUZ0S043REczVEpPX2EzMWJ4WGRnNzhCZWpndlY1eGs4UG9GTVpTaE1j?oc=5",
+      "score": 75.6,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-23T22:50:17+00:00",
+      "raw_samples": [
+        {
+          "published": "Wed, 23 Dec 2026 14:00:00 GMT",
+          "source": "Memphis magazine"
+        }
+      ]
+    },
+    {
+      "id": "d96441deab3b",
+      "title": "Inflation is making holiday travel more expensive for Nebraskans - Nebraska Public Media",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOVZwWmhGdm9YYzBNU1UtZ214b3lmQWhVWkhvbW5EZzJ4ZnpZdXN4TV9xTVphU05lbmw5QllMUzR4WDJ2WXh1NkcyR2dZdUVPcktzVjE2eFdBcFRvZU5HWjB4TUcwc2NyNGpydmxRdmNFSTlqMDBuYkJScWRrRHFIWlVNVGF4WGVCMnB6WDFpVTlWVHA1VldyZ3Zjd0RmT0dDWm5tU3hVXzVmeX",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOVZwWmhGdm9YYzBNU1UtZ214b3lmQWhVWkhvbW5EZzJ4ZnpZdXN4TV9xTVphU05lbmw5QllMUzR4WDJ2WXh1NkcyR2dZdUVPcktzVjE2eFdBcFRvZU5HWjB4TUcwc2NyNGpydmxRdmNFSTlqMDBuYkJScWRrRHFIWlVNVGF4WGVCMnB6WDFpVTlWVHA1VldyZ3Zjd0RmT0dDWm5tU3hVXzVmeXZjZ2Q4NzctM0g1T3I1dl9B?oc=5",
       "score": 72.0,
       "sources": [
         "google_news"
@@ -118,19 +122,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-23T13:36:04+00:00",
+      "first_seen": "2026-12-23T22:50:17+00:00",
       "raw_samples": [
         {
-          "published": "Wed, 23 Dec 2026 11:23:00 GMT",
-          "source": "The New York Times"
+          "published": "Wed, 23 Dec 2026 19:41:58 GMT",
+          "source": "Nebraska Public Media"
         }
       ]
     },
     {
-      "id": "13ea4c8252fb",
-      "title": "Millions expected to travel across the state as holidays approach - WCJB | TV20",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOcTkwc3ItZVJSWU0zXzJ3dU9sZDk1SjA1S2oxN3FlS0MxSm1vVnU2NThxQzBTMTJqakVFQXlnc09qRnlTZmVwVndjZkpKY0lIdkNBZ0FIMWlkYlJYNGJWZC13bXFXbldFemxuVEVVbElzSTBlb3JvRTIybXhOd2c4bmtTenlwRkNfc21IRlY0XzR0QdIBpgFBVV95cUxNZlprRllFc1RBenBHeU",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcTkwc3ItZVJSWU0zXzJ3dU9sZDk1SjA1S2oxN3FlS0MxSm1vVnU2NThxQzBTMTJqakVFQXlnc09qRnlTZmVwVndjZkpKY0lIdkNBZ0FIMWlkYlJYNGJWZC13bXFXbldFemxuVEVVbElzSTBlb3JvRTIybXhOd2c4bmtTenlwRkNfc21IRlY0XzR0QdIBpgFBVV95cUxNZlprRllFc1RBenBHeUNmV3BpRUltRGIxVlM1dW1pRjZJLTNmS0FGX1FWcVJtUEprelZ5V1ZOVTdVNVVseGR3SkZuLTY5Z1FNS1pFNm4xaHVSZHBLSGo4TXU2cVJTN0ZKVlhYbUUxU0l2bHJGVnNfb0F2Z3lpSlBRNVlIZUE3c0daUlJZRW5BdTA4UnR2N25mSElEQzlZRncyS3ZIdld3?oc=5",
+      "id": "34971c83351d",
+      "title": "Christmas storm snarls holiday travel with deadly tornadoes and blizzards - NBC News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3ZXU3pyZWxldlAyMHVJQ1F5Z0tGSW1Kby1jZFROeUJFRHZlSTlnWE1lS3VyMDJfeV9oY29jR1lodFl0U1R1cklDUjkzZHFDUGlpSW5waXF5R3FOS2lmbU1HenBfTEhfRTA3SS1yZkVDbjNnNjRfN0dQZXg5S1lZdDdsM3VnVWN3S3Q5RnliYjRheDZXS05CUEVKbFNqajhQblRGampocTVfNk",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3ZXU3pyZWxldlAyMHVJQ1F5Z0tGSW1Kby1jZFROeUJFRHZlSTlnWE1lS3VyMDJfeV9oY29jR1lodFl0U1R1cklDUjkzZHFDUGlpSW5waXF5R3FOS2lmbU1HenBfTEhfRTA3SS1yZkVDbjNnNjRfN0dQZXg5S1lZdDdsM3VnVWN3S3Q5RnliYjRheDZXS05CUEVKbFNqajhQblRGampocTVfNkd4dlVDUlhnZXU?oc=5",
       "score": 68.4,
       "sources": [
         "google_news"
@@ -138,19 +142,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-23T13:36:04+00:00",
+      "first_seen": "2026-12-23T22:50:17+00:00",
       "raw_samples": [
         {
-          "published": "Wed, 23 Dec 2026 11:05:00 GMT",
-          "source": "WCJB | TV20"
+          "published": "Wed, 23 Dec 2026 14:17:06 GMT",
+          "source": "NBC News"
         }
       ]
     },
     {
-      "id": "faa3262e6e69",
-      "title": "Trump-Eisenkot Meeting, Trump's Red Cross HQ Sale, Holiday Travel Disruptions - NPR",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWnNFT2l0SUxiSlZrNzJnZXNBNGFHZjFLN0JqNkY2OGgtY2FUMDVqenh6MmtDR1lvdUppc1FubmdpNlBwUDhsQmZ6a2pzZnE4am9JS3REZXUzSTZ2dXY0TXliYzF3NDRCTGVES2pDUGdidDlpTkloUV9uQzF6amgzalV2M0o4WDF5UHBaM2FOM2xCTTkxNGxpUmVTTE9LcDg4dTY2ZVhRenY4OD",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWnNFT2l0SUxiSlZrNzJnZXNBNGFHZjFLN0JqNkY2OGgtY2FUMDVqenh6MmtDR1lvdUppc1FubmdpNlBwUDhsQmZ6a2pzZnE4am9JS3REZXUzSTZ2dXY0TXliYzF3NDRCTGVES2pDUGdidDlpTkloUV9uQzF6amgzalV2M0o4WDF5UHBaM2FOM2xCTTkxNGxpUmVTTE9LcDg4dTY2ZVhRenY4ODhSblBkeTB3dkpqc2tIWW1J?oc=5",
+      "id": "31afb1df8677",
+      "title": "Christmas week storm threatens travel across most of the U.S.: What to expect day by day - Yahoo",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS0o0dDhTV1NyVGdQYnoybmtPckoxNWxocGN2UTUtNG4xZ1Z0R21weDZVYjdMVlFFR0tPb2RiRjNRanRIMTlnZnBvYXNXU3ByYncyVzJ5bmFfejU1aDd1ZXNWbHVwZGRQcVJSS2ZsRnVxdWppN0FlMDRsSWN4ZEZOU0gxNkpxTXZ5MGwtMVhPMkJVMTVRZ0xZeEV0S3VBZ0ZIempJQ1gwS0xHVH",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS0o0dDhTV1NyVGdQYnoybmtPckoxNWxocGN2UTUtNG4xZ1Z0R21weDZVYjdMVlFFR0tPb2RiRjNRanRIMTlnZnBvYXNXU3ByYncyVzJ5bmFfejU1aDd1ZXNWbHVwZGRQcVJSS2ZsRnVxdWppN0FlMDRsSWN4ZEZOU0gxNkpxTXZ5MGwtMVhPMkJVMTVRZ0xZeEV0S3VBZ0ZIempJQ1gwS0xHVHJoLWtIdkpwNU5tYndS?oc=5",
       "score": 64.8,
       "sources": [
         "google_news"
@@ -158,39 +162,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-23T13:36:04+00:00",
+      "first_seen": "2026-12-23T22:50:17+00:00",
       "raw_samples": [
         {
-          "published": "Wed, 23 Dec 2026 11:00:01 GMT",
-          "source": "NPR"
+          "published": "Wed, 23 Dec 2026 22:17:34 GMT",
+          "source": "Yahoo"
         }
       ]
     },
     {
-      "id": "330698d6b689",
-      "title": "AAA predicts Wednesday will be busiest travel day before Christmas - WAFB",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPaDNsNXUxaDZuQ0F0aWE3Q1VBQS0zODlkcUpyeWotRlpEZGhkU0hRNzFqM0hKNTU1b0x4MVhrSlJQVUk2OHFodlVtRnRTVmF6YlBYZE05TlNGcHFqY1o5emJJT3czX1pjQnFyaEVpb0o1R0ljdTBtX2RlZV8wVmR5VE1jMXBKSUQ3ZmZEbmVIOFhlSjNydFoycHRqTHRydk5S?oc=5\" target=",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaDNsNXUxaDZuQ0F0aWE3Q1VBQS0zODlkcUpyeWotRlpEZGhkU0hRNzFqM0hKNTU1b0x4MVhrSlJQVUk2OHFodlVtRnRTVmF6YlBYZE05TlNGcHFqY1o5emJJT3czX1pjQnFyaEVpb0o1R0ljdTBtX2RlZV8wVmR5VE1jMXBKSUQ3ZmZEbmVIOFhlSjNydFoycHRqTHRydk5S?oc=5",
-      "score": 61.2,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-23T13:36:04+00:00",
-      "raw_samples": [
-        {
-          "published": "Wed, 23 Dec 2026 11:45:00 GMT",
-          "source": "WAFB"
-        }
-      ]
-    },
-    {
-      "id": "fcf475a19418",
-      "title": "How Travel Advisors Have Defied The Naysayers And Monetized AI - Forbes",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNWjlMakdmblBZOVp2RXZad3NqM0xhSnhSeWZNTGJ1bHptcjE4OE1Lc2JmdTdhMXJhNHJpOFhJSk9BNDJjT2szSWctREI2RU5GSW13VnVLQlEtM25xM0ZxZjY0Z3pET1lpVmlwbXItNmpURUV2RkRkNHBwQjN2ZjRtbFRLMUZsT284V1NvS2NXLUZIVlVuNEZiazAwR1NOYmVrc0VhWUVBd2VHdT",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWjlMakdmblBZOVp2RXZad3NqM0xhSnhSeWZNTGJ1bHptcjE4OE1Lc2JmdTdhMXJhNHJpOFhJSk9BNDJjT2szSWctREI2RU5GSW13VnVLQlEtM25xM0ZxZjY0Z3pET1lpVmlwbXItNmpURUV2RkRkNHBwQjN2ZjRtbFRLMUZsT284V1NvS2NXLUZIVlVuNEZiazAwR1NOYmVrc0VhWUVBd2VHdTJGVVRkcFRqV2tyVi1vTlptOA?oc=5",
+      "id": "8e75aae55877",
+      "title": "Severe weather threatens busy US holiday travel - BBC",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ERkNYMGtKclFtNFFzc2xLRDVlTnNTZW5qb0VTaTFxZUxnTEpTTndEb1lEMXQxbVU4NzdRZmVmZy1jWFpBVkdva0JTVkR4ZWNyU0FsRU44SkFFT2M?oc=5\" target=\"_blank\">Severe weather threatens busy US holiday travel</a>&nbsp;&nbsp;<font color=\"#6f6f6f\"",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ERkNYMGtKclFtNFFzc2xLRDVlTnNTZW5qb0VTaTFxZUxnTEpTTndEb1lEMXQxbVU4NzdRZmVmZy1jWFpBVkdva0JTVkR4ZWNyU0FsRU44SkFFT2M?oc=5",
       "score": 57.6,
       "sources": [
         "google_news"
@@ -198,19 +182,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-23T13:36:04+00:00",
+      "first_seen": "2026-12-23T22:50:17+00:00",
       "raw_samples": [
         {
-          "published": "Wed, 23 Dec 2026 10:48:00 GMT",
-          "source": "Forbes"
+          "published": "Wed, 23 Dec 2026 12:54:11 GMT",
+          "source": "BBC"
         }
       ]
     },
     {
-      "id": "87e7e1e386e0",
-      "title": "Snow causing difficult travel across parts of Minnesota; stretch of I-35 closed - MPR News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNcWItU2YwN29fSl9objZlTFVHWTllY1dCd2FXY0NIZHVnczNXUS1lRDk0TTkyMzktclRrM1FGZ1dKUWFaWnBHRmduLXlma3NfMEo0RktpdkZ1NEhvYUdKOWtsZG1BYTBEYUZ2YWIyY2ZyRHdULUowRUFwaW5DdF9MMHVxMnVsclU?oc=5\" target=\"_blank\">Snow causing difficult t",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcWItU2YwN29fSl9objZlTFVHWTllY1dCd2FXY0NIZHVnczNXUS1lRDk0TTkyMzktclRrM1FGZ1dKUWFaWnBHRmduLXlma3NfMEo0RktpdkZ1NEhvYUdKOWtsZG1BYTBEYUZ2YWIyY2ZyRHdULUowRUFwaW5DdF9MMHVxMnVsclU?oc=5",
+      "id": "68e727139016",
+      "title": "Tracking the winter storm impacting holiday travel across the US - CNN",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOeW5FSGtMc2Z0emhRZkQ0RkNkMmNya1pad0VUdjFWdWpFSmI4RVliQ0VFeTJFSktKQV9rWjdfQUlKZ0M0WWRrODB3ODBqSllpVEt2RWtQRFhMbEs1TjJIdWZfSnJ5M1YyZ0R4ZEdfNDNDS0tkMGVIT210elFwVjU3VE5aZjM?oc=5\" target=\"_blank\">Tracking the winter storm im",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeW5FSGtMc2Z0emhRZkQ0RkNkMmNya1pad0VUdjFWdWpFSmI4RVliQ0VFeTJFSktKQV9rWjdfQUlKZ0M0WWRrODB3ODBqSllpVEt2RWtQRFhMbEs1TjJIdWZfSnJ5M1YyZ0R4ZEdfNDNDS0tkMGVIT210elFwVjU3VE5aZjM?oc=5",
       "score": 54.0,
       "sources": [
         "google_news"
@@ -218,19 +202,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-23T13:36:04+00:00",
+      "first_seen": "2026-12-23T22:50:17+00:00",
       "raw_samples": [
         {
-          "published": "Wed, 23 Dec 2026 13:15:16 GMT",
-          "source": "MPR News"
+          "published": "Wed, 23 Dec 2026 16:22:42 GMT",
+          "source": "CNN"
         }
       ]
     },
     {
-      "id": "06aa813017dd",
-      "title": "150 million on alert as deadly cross-country storm unleashes chaos - The Weather Channel",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE01STEzM2xFbVNTTDhsLTl6NTJpLUVaeU5rOTlJUXN5NXpPci1MMl9FR3hVRWVLMW1nUk5wV1dzcGRZXzBsQ2NEeU5PUW4tYUlTa0wzWVpmYlRsUkZISjhIaFJZbnhETzZ0VTVLTU9hNTFJVWVBNFlEXw?oc=5\" target=\"_blank\">150 million on alert as deadly cross-country ",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01STEzM2xFbVNTTDhsLTl6NTJpLUVaeU5rOTlJUXN5NXpPci1MMl9FR3hVRWVLMW1nUk5wV1dzcGRZXzBsQ2NEeU5PUW4tYUlTa0wzWVpmYlRsUkZISjhIaFJZbnhETzZ0VTVLTU9hNTFJVWVBNFlEXw?oc=5",
+      "id": "74c138862346",
+      "title": "AAA expects millions of Texans to travel for holidays - Spectrum News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPc1JldXZZMjJwRkZzb1AtNTNFVFZFRFp2dlgtZXQ2T1NZNmRvXy04SjRYWEF6UHRCbGxkSlZzclRfa0Q2a2JNM0s4d0RhdzJyTE9PaFFXcVdMUm9Ua1ZsZUZuT1czTndWNVFhZGtYenZYbUdSVEJSZVNKdF9LYzlMRU5qN0JsOVBtQ3VJSmV4aEd0T1M1aXhIY0lBbGViRWdxUHNVbGI2M3kxTy",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc1JldXZZMjJwRkZzb1AtNTNFVFZFRFp2dlgtZXQ2T1NZNmRvXy04SjRYWEF6UHRCbGxkSlZzclRfa0Q2a2JNM0s4d0RhdzJyTE9PaFFXcVdMUm9Ua1ZsZUZuT1czTndWNVFhZGtYenZYbUdSVEJSZVNKdF9LYzlMRU5qN0JsOVBtQ3VJSmV4aEd0T1M1aXhIY0lBbGViRWdxUHNVbGI2M3kxTy1zRUE?oc=5",
       "score": 50.4,
       "sources": [
         "google_news"
@@ -238,19 +222,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-23T13:36:04+00:00",
+      "first_seen": "2026-12-23T22:50:17+00:00",
       "raw_samples": [
         {
-          "published": "Wed, 23 Dec 2026 11:23:00 GMT",
-          "source": "The Weather Channel"
+          "published": "Wed, 23 Dec 2026 21:00:00 GMT",
+          "source": "Spectrum News"
         }
       ]
     },
     {
-      "id": "edf6e56bbcd8",
-      "title": "Christmas travel alert: Heavy rain, gusty winds and flooding concerns before a cold Christmas day - Queen City News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZXFsVTllSGgza0t3cl9vdUxuekxNcnIxN25zY1FJNktwRDRZdVpiTWJJc3ZFc05qdkItd2k5d05UOUlCZGMyeEh1ckkzZ2o1Nk5PWE5fWmNybno3anlKejZoMVI2bW9TUzA5SGpQYmdyTHJVelZwMnRfSzVBdTRja1dzTy1LQ1ZsZ1BwbVFialJfWFdkVFIyTWNrQjlMdEZ5MEU3RHdtdU1sRU",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZXFsVTllSGgza0t3cl9vdUxuekxNcnIxN25zY1FJNktwRDRZdVpiTWJJc3ZFc05qdkItd2k5d05UOUlCZGMyeEh1ckkzZ2o1Nk5PWE5fWmNybno3anlKejZoMVI2bW9TUzA5SGpQYmdyTHJVelZwMnRfSzVBdTRja1dzTy1LQ1ZsZ1BwbVFialJfWFdkVFIyTWNrQjlMdEZ5MEU3RHdtdU1sRUFUU3lVUm1hUHlTTi1kRjZNWDVhN1U2MmJ2Q1dWakdWUTJnWGxQbmJGekZfa1VKRG5l?oc=5",
+      "id": "5a0a1abdbde4",
+      "title": "Holiday travel rush underway at Bay Area airports - NBC Bay Area",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOWkJyTWFQTWF6ZDIwS0VSNmtNZEMwdXViYm53elpBd2ZzY1FWcUM2T3pkNzZhZ2Fid2k2NjZIMEhSLTA0VF9DV3Fvc2RBN1lJOXc4bHR1QThEUm8tcXQ3ZmxxbEx0TFBSNG83a09kZEpKY3NPWlBvTFNtLTBWdUlkU9IBiAFBVV95cUxNR2xPeUhTR3RVNkNhXzR2LUcxUWljUE5hT180YUxTND",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWkJyTWFQTWF6ZDIwS0VSNmtNZEMwdXViYm53elpBd2ZzY1FWcUM2T3pkNzZhZ2Fid2k2NjZIMEhSLTA0VF9DV3Fvc2RBN1lJOXc4bHR1QThEUm8tcXQ3ZmxxbEx0TFBSNG83a09kZEpKY3NPWlBvTFNtLTBWdUlkU9IBiAFBVV95cUxNR2xPeUhTR3RVNkNhXzR2LUcxUWljUE5hT180YUxTNDJDS1dEOXRIaG5xeld1ckJOWlI4RW5MbmRxRmR2NVNOOFZmYWdadkxobkl5QW5DblpyaWlLTUh0c3JZUm9nZFptZ3NrN25NNUtrNVlxR0NUWFVkSVBpT29kV3gwSzhRR0ZL?oc=5",
       "score": 46.8,
       "sources": [
         "google_news"
@@ -258,19 +242,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-23T13:36:04+00:00",
+      "first_seen": "2026-12-23T22:50:17+00:00",
       "raw_samples": [
         {
-          "published": "Wed, 23 Dec 2026 12:16:31 GMT",
-          "source": "Queen City News"
+          "published": "Wed, 23 Dec 2026 19:48:05 GMT",
+          "source": "NBC Bay Area"
         }
       ]
     },
     {
-      "id": "46c661e5141b",
-      "title": "Kansas City travel updates: Roads wet, slightly slick at 6 a.m. - KMBC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNUTJUME9XRVZlQzdqN3BTbXJNSW84UU9TclBGU2JXaDJVbVRqSzNueXdlNFUtM2laUDhfOHJ3OTRoRTRacl9LTlg5UlBIVW8zUlN6Mi01d1NMdnFORVdaR0c1eHpsWlBCUlBDdTRKOEdOLWJRbjR2MUpEZGhrWDdqc2JuY1hrSE96cGtHSURoVQ?oc=5\" target=\"_blank\">Kansas City t",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUTJUME9XRVZlQzdqN3BTbXJNSW84UU9TclBGU2JXaDJVbVRqSzNueXdlNFUtM2laUDhfOHJ3OTRoRTRacl9LTlg5UlBIVW8zUlN6Mi01d1NMdnFORVdaR0c1eHpsWlBCUlBDdTRKOEdOLWJRbjR2MUpEZGhrWDdqc2JuY1hrSE96cGtHSURoVQ?oc=5",
+      "id": "a0baf4138d57",
+      "title": "Dozens of flight delays reported at Nashville International Airport as Christmas travel takes off - WSMV",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOaHB5WWtZMm5PUHV4b2Fab0JucGloOUNHMFBqNzlJSEJCZjcxd1F2RXpMbVp0cHVvNGpsRVlMel9xZjAxY21WemlmTzBCcTJETHhMVXBDLVlmNEFQd0ZrOU9ERUZZMzJraVBtZG9vSEVkbXoyRjFTeXdOVzFWTzZoTENYYTBJZkd1WndiYkptWURRdFlQenl0ODVsb2tfZUZPNXlDX0pfeDhmRm",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaHB5WWtZMm5PUHV4b2Fab0JucGloOUNHMFBqNzlJSEJCZjcxd1F2RXpMbVp0cHVvNGpsRVlMel9xZjAxY21WemlmTzBCcTJETHhMVXBDLVlmNEFQd0ZrOU9ERUZZMzJraVBtZG9vSEVkbXoyRjFTeXdOVzFWTzZoTENYYTBJZkd1WndiYkptWURRdFlQenl0ODVsb2tfZUZPNXlDX0pfeDhmRmZ1cGppd2JqMWtvdzNIZ1NkRDN3?oc=5",
       "score": 43.2,
       "sources": [
         "google_news"
@@ -278,19 +262,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-23T13:36:04+00:00",
+      "first_seen": "2026-12-23T22:50:17+00:00",
       "raw_samples": [
         {
-          "published": "Wed, 23 Dec 2026 12:20:00 GMT",
-          "source": "KMBC"
+          "published": "Wed, 23 Dec 2026 21:42:00 GMT",
+          "source": "WSMV"
         }
       ]
     },
     {
-      "id": "ebca7b174736",
-      "title": "I Live in Italy, and These Are 5 Outfit Mistakes I See Tourists Make Every Winter—Plus What to Wear Instead - Travel + Leisure",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbDd0YkxwTHRlb3UxNHJnZ2tVZDhab2JWRUs3ZmlKMnJpRTluNDFyVGVKMVJxanJYaXZCUFFldnhpaU0yOTJfcDd6OGM4VzR0ckx5QVZmMmZ1bFozY2lDRXVyU0pHQXczNnExM0dfcHhJUTM0aUkxQVhpZDlqTEVWeVBqcEx3TnExLTNxZjYwak1tcmN3R0ZKQkk1cjdra3BMcmpieXBBZmUwTn",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbDd0YkxwTHRlb3UxNHJnZ2tVZDhab2JWRUs3ZmlKMnJpRTluNDFyVGVKMVJxanJYaXZCUFFldnhpaU0yOTJfcDd6OGM4VzR0ckx5QVZmMmZ1bFozY2lDRXVyU0pHQXczNnExM0dfcHhJUTM0aUkxQVhpZDlqTEVWeVBqcEx3TnExLTNxZjYwak1tcmN3R0ZKQkk1cjdra3BMcmpieXBBZmUwTnA5YUg4SFIyZzVoSC1BbVZB?oc=5",
+      "id": "ad6f947dadf6",
+      "title": "Drivers in western Mass. prep for messy holiday travel - Western Mass News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOUGJIWlZ2TE01TUJtMXNmeGd2ak5YaEVyRl9qaFJlbHdXVGtHRmpwTmo5dl83M1BGUmhvVVZYZlp1VTI0RkNpemtuaEcxWGZXV2pXaUNUdk1JbzY2ak5yWnhSVU9NcjRuRlo5eEtxQk1sQXJWQkpCZ3RRR251TFNQTUl5MjV6R0JrTzZWMTJsYTNWRmdn?oc=5\" target=\"_blank\">Drivers",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUGJIWlZ2TE01TUJtMXNmeGd2ak5YaEVyRl9qaFJlbHdXVGtHRmpwTmo5dl83M1BGUmhvVVZYZlp1VTI0RkNpemtuaEcxWGZXV2pXaUNUdk1JbzY2ak5yWnhSVU9NcjRuRlo5eEtxQk1sQXJWQkpCZ3RRR251TFNQTUl5MjV6R0JrTzZWMTJsYTNWRmdn?oc=5",
       "score": 39.6,
       "sources": [
         "google_news"
@@ -298,19 +282,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-23T13:36:04+00:00",
+      "first_seen": "2026-12-23T22:50:17+00:00",
       "raw_samples": [
         {
-          "published": "Wed, 23 Dec 2026 12:30:00 GMT",
-          "source": "Travel + Leisure"
+          "published": "Wed, 23 Dec 2026 21:35:00 GMT",
+          "source": "Western Mass News"
         }
       ]
     },
     {
-      "id": "3f9c9d49ecd5",
-      "title": "Is your flight delayed? Check your Christmas travel plans at MIA and FLL - Miami Herald",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE4ySjRDU2l2dkQ3WTltRllXQlJzNW91S1g2X0JBT0dZM1FuZ3IxMThSMlZ2QmsxOC1BNjUxTFp5ZzFyRFJqS3dOS09Md1MzT05UUlpYRnhEWkZXaFV1akZkVjF4NzZVYm1aSTV0TjU2Y0nSAXBBVV95cUxQRU5RTW9TQVVROC1tNW5ISlFlMGo5Wmc1bURnTDd2eWVZN05JQkVic3dMbkI5SXpIU2",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4ySjRDU2l2dkQ3WTltRllXQlJzNW91S1g2X0JBT0dZM1FuZ3IxMThSMlZ2QmsxOC1BNjUxTFp5ZzFyRFJqS3dOS09Md1MzT05UUlpYRnhEWkZXaFV1akZkVjF4NzZVYm1aSTV0TjU2Y0nSAXBBVV95cUxQRU5RTW9TQVVROC1tNW5ISlFlMGo5Wmc1bURnTDd2eWVZN05JQkVic3dMbkI5SXpIU285d3lqQ3h3d2FfTG9UcTFibVJzTzN3QjVKZEY1QnZuNGQ0c0g1dUIxSGJNMTB6ZkRlMjdEampL?oc=5",
+      "id": "aeb8e5b3980a",
+      "title": "Rain, snow could affect last-minute holiday travel in Michigan - WILX",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPaXE3bTZrbDkyYV9iZHhwejQtUXlYMzhxYWVYOEJKX2JFdWJnTlFTYXVZX3d4c3p0UHAzTUxmNzJMRDcxWVJTRFZROXhRNEs5QTJ2WGx5S0dBa0dwV1h6OUg3OEZSMUFIYkt5REVBNk14LVdkMWZOeWx6NFdmcjVtZ0ZUbm0wWW5uZnJFcjJzbUdxQ1NZdHfSAaoBQVVfeXFMTXZRX3BQcEJCdU",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaXE3bTZrbDkyYV9iZHhwejQtUXlYMzhxYWVYOEJKX2JFdWJnTlFTYXVZX3d4c3p0UHAzTUxmNzJMRDcxWVJTRFZROXhRNEs5QTJ2WGx5S0dBa0dwV1h6OUg3OEZSMUFIYkt5REVBNk14LVdkMWZOeWx6NFdmcjVtZ0ZUbm0wWW5uZnJFcjJzbUdxQ1NZdHfSAaoBQVVfeXFMTXZRX3BQcEJCdU8yejNJYUZSVGxQUzM0N2NzaVZfT3VlYXNLWVNjTmN5eXhISDNXaG4zb1ZDUGVHcXU5Q0ZTZVdxUmJRSWVVaFlMSHJzMGU4am9FVkl3cE93OFJ3Z1NrNVgwSGZvYkpvNzlHR2ZkUFo4cjhnV1VWbDk1VmRoMHV6Z2Q4NTZQaEhMN2ktUjY3ZHkyb3U5bXBiYk5ZUUxXZkRmR3c?oc=5",
       "score": 36.0,
       "sources": [
         "google_news"
@@ -318,19 +302,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-23T13:36:04+00:00",
+      "first_seen": "2026-12-23T22:50:17+00:00",
       "raw_samples": [
         {
-          "published": "Wed, 23 Dec 2026 12:01:10 GMT",
-          "source": "Miami Herald"
+          "published": "Wed, 23 Dec 2026 22:31:00 GMT",
+          "source": "WILX"
         }
       ]
     },
     {
-      "id": "31659ca729c8",
-      "title": "Holiday travel rush begins at San Antonio International Airport amid winter storm threat - KSAT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPMEVVb1llX0JjZEo4R3VnR1VYTTBqOU9ZOXd1VVJxOFRqT0JZejE4TXlnX0x0Y3R5dHB2MEtCNEhuMzNWWV8zVkdmUF8zcGVQdWFNVjNhU2hydmtzekZhbHRja3pIdFFxZXZfQno2TnR0elhncVFDUC1uSXdBUERWbFR1V0cyLUdKYjJTVWZvOG9obmE2WDI5aGxrV3UtOWpzdEdlNGx4RU10N3",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMEVVb1llX0JjZEo4R3VnR1VYTTBqOU9ZOXd1VVJxOFRqT0JZejE4TXlnX0x0Y3R5dHB2MEtCNEhuMzNWWV8zVkdmUF8zcGVQdWFNVjNhU2hydmtzekZhbHRja3pIdFFxZXZfQno2TnR0elhncVFDUC1uSXdBUERWbFR1V0cyLUdKYjJTVWZvOG9obmE2WDI5aGxrV3UtOWpzdEdlNGx4RU10N3hVc1hGNUxGM2wyaldwQ2FoOUJMQ0E1SmFqak5UVXlQTTc?oc=5",
+      "id": "e6700d7c8b11",
+      "title": "Hawaii Invests Nearly $1 Million in Cellphone Tracking to Inform Tourism Planning - Governing",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdUNIMUxBTEZZVHA0cDA4Z3ltYWhGZW9DNm50YkVKQWtsWWk2dFpCXzBGYmRLd3JVaGIyZDFCYzJOQ3NlTGMwX0lHMUk5YWpkcW0wM3QzVGtrT2V3OHRlX0ZwZmxUYktaM01JRWFhSWtYYkR1a2ZZUWFLSjNQcjB6NlpvT2FRRzJvcmJNOFZ1ai1TZTVSQ3c4UDd3UXBVM0prZjczS2ZYYUJpdW",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdUNIMUxBTEZZVHA0cDA4Z3ltYWhGZW9DNm50YkVKQWtsWWk2dFpCXzBGYmRLd3JVaGIyZDFCYzJOQ3NlTGMwX0lHMUk5YWpkcW0wM3QzVGtrT2V3OHRlX0ZwZmxUYktaM01JRWFhSWtYYkR1a2ZZUWFLSjNQcjB6NlpvT2FRRzJvcmJNOFZ1ai1TZTVSQ3c4UDd3UXBVM0prZjczS2ZYYUJpdWROVjQ4RGZLR21qdDBUTldHRnR3cUl5bnVjRFVFNlhjN0U3Rlp1c2c?oc=5",
       "score": 32.4,
       "sources": [
         "google_news"
@@ -338,19 +322,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-23T13:36:04+00:00",
+      "first_seen": "2026-12-23T22:50:17+00:00",
       "raw_samples": [
         {
-          "published": "Wed, 23 Dec 2026 13:24:39 GMT",
-          "source": "KSAT"
+          "published": "Wed, 23 Dec 2026 22:22:03 GMT",
+          "source": "Governing"
         }
       ]
     },
     {
-      "id": "08fa41be37ef",
-      "title": "Holiday travel rush underway as storm threatens delays for millions across DC region - FOX 5 DC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYUFQNHB2X24tbkVhRUhqWC1GcTlleThKUGJSdHAzYWZfb0lkc3JaTDFwTlZhNUlheTU4VTdWdDlteVgtYUxSd3dsemF4TUFEbENYWjVpZEt1RmZWUGZuLTI2V0tkTzBCU1ZiVFN1cFhTUDNMeUh0Z0ZPSVdSbm1FUlo5QUt3TFFRVlN1RGdqd3liUDBrbG9SYVl4YzVudEgxUTZnRlZDdDDSAa",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYUFQNHB2X24tbkVhRUhqWC1GcTlleThKUGJSdHAzYWZfb0lkc3JaTDFwTlZhNUlheTU4VTdWdDlteVgtYUxSd3dsemF4TUFEbENYWjVpZEt1RmZWUGZuLTI2V0tkTzBCU1ZiVFN1cFhTUDNMeUh0Z0ZPSVdSbm1FUlo5QUt3TFFRVlN1RGdqd3liUDBrbG9SYVl4YzVudEgxUTZnRlZDdDDSAa4BQVVfeXFMUEFvdFgydklMd295TEJBYTV1UTdoMy1Jc1R1cmhyXzNURVBKLVJzV3dQWEJDc1dvVlloOGY2N3prbTR1QkhrZzMtYVEtU1RsNDhYTTNBSHA4LU90UkYwRDhsNW1MOExaczBTTDBZMHlyYTJublZkNTBrTXFsZWY2cl9xeFJnNjRnUmhmaU9pS1VTcUFURDhpX181MkhEazNLMWpKSUpwMUgzb1RKZ0pn?oc=5",
+      "id": "e556d43e3410",
+      "title": "A Fashion Designer’s Favorite Travel Jeans and Tuna Sandwich - The New York Times",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPOWlfUEw3V1FQZkFSbk9CdFpaaFdRYW5sYkE3SlBzaTJMWHh0d1cycVltOXhlTjUtSE9neEtRU19wNU9QMUZncXNoQkpPckNuaW5DenZMMTZGdnpaU3BxSThsTUg5LUFtc2M2OGloV2ZMX1VtNmxCRWlpODc1OFVibFZjYUNOT2dyOE1rdDJFVU9lREVLWXVnUm4xdVI?oc=5\" target=\"_bla",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOWlfUEw3V1FQZkFSbk9CdFpaaFdRYW5sYkE3SlBzaTJMWHh0d1cycVltOXhlTjUtSE9neEtRU19wNU9QMUZncXNoQkpPckNuaW5DenZMMTZGdnpaU3BxSThsTUg5LUFtc2M2OGloV2ZMX1VtNmxCRWlpODc1OFVibFZjYUNOT2dyOE1rdDJFVU9lREVLWXVnUm4xdVI?oc=5",
       "score": 28.8,
       "sources": [
         "google_news"
@@ -358,19 +342,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-23T13:36:04+00:00",
+      "first_seen": "2026-12-23T22:50:17+00:00",
       "raw_samples": [
         {
-          "published": "Wed, 23 Dec 2026 13:07:24 GMT",
-          "source": "FOX 5 DC"
+          "published": "Wed, 23 Dec 2026 20:26:00 GMT",
+          "source": "The New York Times"
         }
       ]
     },
     {
-      "id": "dcaba67ba6b7",
-      "title": "Holiday travel weather delays possible as storms impact U.S. ahead of Christmas - Bay News 9",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcXA0VGhPYzlPbnFDejdaX2NIX3NhMEtYVWt6R1V0N0FDczd1eWEzMjB2OGwxMkNUN05RaTNrcjdPRjlqV2k4ODZUWXJJT0xuQU4zVmJDLWxZOWJ1RS15b3dON1p3REhiTThsc2Q4MWtYbGJJUnZPcThfc3NWLVJ1Q1BlOG1aYzVuZm5KanZfd0tpLWc1NEV0REx6dURPcEVETkI0RW40UzBXNl",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcXA0VGhPYzlPbnFDejdaX2NIX3NhMEtYVWt6R1V0N0FDczd1eWEzMjB2OGwxMkNUN05RaTNrcjdPRjlqV2k4ODZUWXJJT0xuQU4zVmJDLWxZOWJ1RS15b3dON1p3REhiTThsc2Q4MWtYbGJJUnZPcThfc3NWLVJ1Q1BlOG1aYzVuZm5KanZfd0tpLWc1NEV0REx6dURPcEVETkI0RW40UzBXNlh0V0o5OGpUUjQyZ1hfTFNESjVucWg?oc=5",
+      "id": "1afadcd7ba8b",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas - BBC",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rTml2Smp6Q3AwNVFoSzFsVU5xOUpuOGZtd18xejBIOXVfSFFGOFdQcjRqTU5lNnlaYnRlbW43aGU0dEo3VlZYV0cyczhQdlh0R3Y0UDBIMm5WRm8?oc=5\" target=\"_blank\">Severe weather sweeps across US on busiest travel day before Christmas</a>&nbsp;&nbs",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rTml2Smp6Q3AwNVFoSzFsVU5xOUpuOGZtd18xejBIOXVfSFFGOFdQcjRqTU5lNnlaYnRlbW43aGU0dEo3VlZYV0cyczhQdlh0R3Y0UDBIMm5WRm8?oc=5",
       "score": 25.2,
       "sources": [
         "google_news"
@@ -378,19 +362,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-23T13:36:04+00:00",
+      "first_seen": "2026-12-23T22:50:17+00:00",
       "raw_samples": [
         {
-          "published": "Wed, 23 Dec 2026 09:33:00 GMT",
-          "source": "Bay News 9"
+          "published": "Wed, 23 Dec 2026 22:16:20 GMT",
+          "source": "BBC"
         }
       ]
     },
     {
-      "id": "bf5cdb88b9a0",
-      "title": "Hawai’i Tourism Authority opens CEO search after finalist withdraws - Big Island Now",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOcC0zOVdZR0lYTEo3NzJkUjh2aDlVT0lrTXRVR0lnbnVKd1ZIQWR4WWF0cm5GbWUxRWZUWWc1eTlwNS1KMWZ1THBJc2NmS3ZwaFF5V0NfQjQ1dFUtazg3ZjZXT1Y2UHF3Umg4dGp1RVp0LWppbElsaW5TQ3hSelItUVlNeDF1eE5JcC1oV2xhWFNKcmF5c00yTEwyaW9iM2hLM0I5bVRB?oc=5\"",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcC0zOVdZR0lYTEo3NzJkUjh2aDlVT0lrTXRVR0lnbnVKd1ZIQWR4WWF0cm5GbWUxRWZUWWc1eTlwNS1KMWZ1THBJc2NmS3ZwaFF5V0NfQjQ1dFUtazg3ZjZXT1Y2UHF3Umg4dGp1RVp0LWppbElsaW5TQ3hSelItUVlNeDF1eE5JcC1oV2xhWFNKcmF5c00yTEwyaW9iM2hLM0I5bVRB?oc=5",
+      "id": "1a2e6ee49ecf",
+      "title": "Tennessee drivers prepare for wet Christmas travel - WSMV",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNRlFrNUdGSTB4ZTNfRXZFSkVDOGV0MVI2X0YtYTFHekVIOERVcUNpOVdvUVc4NXFGLW5oYUVDZU4zdElDV3pnU293TUVkMHJfTXZtMk9mbzhScmg1UDJ0QkJGaHdkZkwtdnBJTW9qMXhGeWxkVlVQQ3J4NGpOSmlzVzByVGNvdw?oc=5\" target=\"_blank\">Tennessee drivers prepare",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRlFrNUdGSTB4ZTNfRXZFSkVDOGV0MVI2X0YtYTFHekVIOERVcUNpOVdvUVc4NXFGLW5oYUVDZU4zdElDV3pnU293TUVkMHJfTXZtMk9mbzhScmg1UDJ0QkJGaHdkZkwtdnBJTW9qMXhGeWxkVlVQQ3J4NGpOSmlzVzByVGNvdw?oc=5",
       "score": 21.6,
       "sources": [
         "google_news"
@@ -398,11 +382,11 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-23T13:36:04+00:00",
+      "first_seen": "2026-12-23T22:50:17+00:00",
       "raw_samples": [
         {
-          "published": "Wed, 23 Dec 2026 13:00:00 GMT",
-          "source": "Big Island Now"
+          "published": "Wed, 23 Dec 2026 20:29:00 GMT",
+          "source": "WSMV"
         }
       ]
     }
