@@ -2,9 +2,9 @@
   "schema_version": 1,
   "niche": "travel",
   "region": "US",
-  "generated_at": "2026-12-27T05:40:26+00:00",
+  "generated_at": "2026-12-27T13:10:44+00:00",
   "cache_ttl_hours": 6,
-  "count": 18,
+  "count": 19,
   "trends": [
     {
       "id": "acecc57855b5",
@@ -18,7 +18,7 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-27T05:31:31+00:00",
+      "first_seen": "2026-12-27T13:01:42+00:00",
       "raw_samples": [
         {
           "published": "Sat, 26 Dec 2026 23:30:51 GMT",
@@ -27,10 +27,10 @@
       ]
     },
     {
-      "id": "87e1ec6c5d99",
-      "title": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts - NBC News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbGpUM3VVSzBDaG43eWl4NkRmemJNWnlYYTMxOFpmUlkteVNLZ2NTZEhsZ3NkN0QtX0Q3MHhLM1NKWno5cEJCbXh6MlB6ZTdTWm1BeVhEcnMxTjBiYmQ0SnJ2aXZsS0VhRFFtcXMxeFFCMmdUUHBZRU5fSVJwckVQTjFCMWduMUJJOHBJ?oc=5\" target=\"_blank\">Nor’easter threaten",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbGpUM3VVSzBDaG43eWl4NkRmemJNWnlYYTMxOFpmUlkteVNLZ2NTZEhsZ3NkN0QtX0Q3MHhLM1NKWno5cEJCbXh6MlB6ZTdTWm1BeVhEcnMxTjBiYmQ0SnJ2aXZsS0VhRFFtcXMxeFFCMmdUUHBZRU5fSVJwckVQTjFCMWduMUJJOHBJ?oc=5",
+      "id": "9bd677c8d153",
+      "title": "Travel Juneau looks back on challenges during record tourist season - Juneau Empire",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPdndJZm1QZFM0S3prRnBFUWhrUkt4RFluSC13NE1GMlFTM3pvNzVZcHdyNG9wdkNiTHBHS19XMlF4UUFaSk9NdC03LWVnazRIbTJCMnV6a0Y1NGNWSjhlNEMtRGR1cXYwQnl3ZndfNFV0b2k4ZGNNUmNINTBKdnFWaURtc01oa0tfeDFoNS1Iam1hZlBETlpfZ1U3N2FsbFE4ZWt2QmZ2TG16R2",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdndJZm1QZFM0S3prRnBFUWhrUkt4RFluSC13NE1GMlFTM3pvNzVZcHdyNG9wdkNiTHBHS19XMlF4UUFaSk9NdC03LWVnazRIbTJCMnV6a0Y1NGNWSjhlNEMtRGR1cXYwQnl3ZndfNFV0b2k4ZGNNUmNINTBKdnFWaURtc01oa0tfeDFoNS1Iam1hZlBETlpfZ1U3N2FsbFE4ZWt2QmZ2TG16R2Fo?oc=5",
       "score": 86.4,
       "sources": [
         "google_news"
@@ -38,7 +38,27 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-27T05:31:31+00:00",
+      "first_seen": "2026-12-27T13:01:42+00:00",
+      "raw_samples": [
+        {
+          "published": "Sun, 27 Dec 2026 12:31:15 GMT",
+          "source": "Juneau Empire"
+        }
+      ]
+    },
+    {
+      "id": "87e1ec6c5d99",
+      "title": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts - NBC News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbGpUM3VVSzBDaG43eWl4NkRmemJNWnlYYTMxOFpmUlkteVNLZ2NTZEhsZ3NkN0QtX0Q3MHhLM1NKWno5cEJCbXh6MlB6ZTdTWm1BeVhEcnMxTjBiYmQ0SnJ2aXZsS0VhRFFtcXMxeFFCMmdUUHBZRU5fSVJwckVQTjFCMWduMUJJOHBJ?oc=5\" target=\"_blank\">Nor’easter threaten",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbGpUM3VVSzBDaG43eWl4NkRmemJNWnlYYTMxOFpmUlkteVNLZ2NTZEhsZ3NkN0QtX0Q3MHhLM1NKWno5cEJCbXh6MlB6ZTdTWm1BeVhEcnMxTjBiYmQ0SnJ2aXZsS0VhRFFtcXMxeFFCMmdUUHBZRU5fSVJwckVQTjFCMWduMUJJOHBJ?oc=5",
+      "score": 82.8,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-27T13:01:42+00:00",
       "raw_samples": [
         {
           "published": "Sat, 26 Dec 2026 16:53:00 GMT",
@@ -47,22 +67,62 @@
       ]
     },
     {
-      "id": "7a54457e0a86",
-      "title": "Browns Travel to Baltimore for Week 16 2026 - Cleveland Browns",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOT0xPSlZCZmlrLWxrRzhabDJhcVJUSDFOWnQxWVdHMUZwMU5uYms2MkZCZ2ZJSHF3SXN4em9WYmhsaHBRTUdBZ08xdS00UGYxV3hLYmQ2TlZ0OXplZi1fXzIySXd5QW9qWmhRNEFKVkRpelFKdkdNclFMZkNBdTNVVkN0bnJwZTJxQ0E?oc=5\" target=\"_blank\">Browns Travel to Bal",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOT0xPSlZCZmlrLWxrRzhabDJhcVJUSDFOWnQxWVdHMUZwMU5uYms2MkZCZ2ZJSHF3SXN4em9WYmhsaHBRTUdBZ08xdS00UGYxV3hLYmQ2TlZ0OXplZi1fXzIySXd5QW9qWmhRNEFKVkRpelFKdkdNclFMZkNBdTNVVkN0bnJwZTJxQ0E?oc=5",
-      "score": 82.8,
+      "id": "b041dcd9ecba",
+      "title": "Travel Advisor Bookings — and Influence — Are Increasing Ahead of the New Year - TravelAge West",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOYlpMaXF2ZGhwY2FYR1VUMm9jRjhveTJYQlllRU1tanZFUTBSaW5QRWN4b3JYV2hCUnlObWZxb1lMVFFuVldqZXlSalRhUktoRlZBV3lmekZtemIyVUo0Q29xQzMwUGd4RlhIcmVVeFhZbUtWZHczYnFjdk5FNmhnckYzN3ZPTFZScFItS21mdw?oc=5\" target=\"_blank\">Travel Adviso",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYlpMaXF2ZGhwY2FYR1VUMm9jRjhveTJYQlllRU1tanZFUTBSaW5QRWN4b3JYV2hCUnlObWZxb1lMVFFuVldqZXlSalRhUktoRlZBV3lmekZtemIyVUo0Q29xQzMwUGd4RlhIcmVVeFhZbUtWZHczYnFjdk5FNmhnckYzN3ZPTFZScFItS21mdw?oc=5",
+      "score": 79.2,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-27T05:31:31+00:00",
+      "first_seen": "2026-12-27T13:01:42+00:00",
       "raw_samples": [
         {
-          "published": "Sat, 26 Dec 2026 21:22:11 GMT",
-          "source": "Cleveland Browns"
+          "published": "Sun, 27 Dec 2026 12:03:29 GMT",
+          "source": "TravelAge West"
+        }
+      ]
+    },
+    {
+      "id": "b1504ed42656",
+      "title": "Sierra avalanche danger, highway closures create hazardous travel conditions - ABC10",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSUI3UTlBZ3Njd1J0c3VDdUN5a3BQUVNHSW9GTFY5QTJfUzBjTnZhRnJnTE9fekpVR21ETGw1TUxqV0h0NGtweHRjdUt0N1FCZWpOWlVRZjczSVhvWG10U1BWbUdxeUozTWYxc09HbDg3bFZtTXgwbVNMOXJTb2hhbjhEWDlhbDZjNjNHUHdrQXFNMXNmUE5VUVJJVVA5WmppMmpRX0xuV1dpOV",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSUI3UTlBZ3Njd1J0c3VDdUN5a3BQUVNHSW9GTFY5QTJfUzBjTnZhRnJnTE9fekpVR21ETGw1TUxqV0h0NGtweHRjdUt0N1FCZWpOWlVRZjczSVhvWG10U1BWbUdxeUozTWYxc09HbDg3bFZtTXgwbVNMOXJTb2hhbjhEWDlhbDZjNjNHUHdrQXFNMXNmUE5VUVJJVVA5WmppMmpRX0xuV1dpOVdjQ3BEQ3ItQ3lKM2Nwc2I1Vy1ZWDJhMG9CX1AyeUFlUndWdWhMUi1iR3Q4d0NXMV9XLWM4SlVHZVJvY1hBRGxnTEpGQWFycTBtOVJTd0h3NW9rQQ?oc=5",
+      "score": 75.6,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-27T13:01:42+00:00",
+      "raw_samples": [
+        {
+          "published": "Sun, 27 Dec 2026 06:02:00 GMT",
+          "source": "ABC10"
+        }
+      ]
+    },
+    {
+      "id": "b8fccd58bd13",
+      "title": "Planning a family vacation in 2027? Discover 10 travel trends focused on affordable adventures, unique experiences and meaningful family time. See link below ⬇️\n\n📸 Allison Tibaldi - Facebook",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX05UVGlHcW1EbXR4dDdwdjZ6Ykc4OFpQeTFtWHBNVkNGNlBnNjBUbnFmTXlaR0t6MXhPb01Ua1BVMHdYejFKRURjczNaeGhvSVFfUl81bnZDRHB6SnVoRXl3QVYtd1czems0dGNZaWhUdkdpTUk5clJGSklZbHFNTkpkakZkTHd2QXdBWDVsT2R2cDhxYmpIMXUtaHdBaFNBX09iVnYtNkgwT0",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX05UVGlHcW1EbXR4dDdwdjZ6Ykc4OFpQeTFtWHBNVkNGNlBnNjBUbnFmTXlaR0t6MXhPb01Ua1BVMHdYejFKRURjczNaeGhvSVFfUl81bnZDRHB6SnVoRXl3QVYtd1czems0dGNZaWhUdkdpTUk5clJGSklZbHFNTkpkakZkTHd2QXdBWDVsT2R2cDhxYmpIMXUtaHdBaFNBX09iVnYtNkgwT0w3Q2RyU3g0TTh1eG5ILThHUG9qckVlOFRPYWhfTS1FRkxXeFlKOG9FWFhVTmNjWjFGd3Y0?oc=5",
+      "score": 72.0,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-27T13:01:42+00:00",
+      "raw_samples": [
+        {
+          "published": "Sun, 27 Dec 2026 11:00:08 GMT",
+          "source": "Facebook"
         }
       ]
     },
@@ -71,14 +131,14 @@
       "title": "US storm continues to disrupt holiday travel - BBC",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4WUxvdkR5YWswc1k1MlFTcjdzdk83eWwxNG9pRmRKRlNBcUE4Q2pvZ3A2NFhOUlJsckFtc0JoT3pxYzg2bjgybmRSX251Mm5NRk11b1I0NnJsNmM?oc=5\" target=\"_blank\">US storm continues to disrupt holiday travel</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BB",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4WUxvdkR5YWswc1k1MlFTcjdzdk83eWwxNG9pRmRKRlNBcUE4Q2pvZ3A2NFhOUlJsckFtc0JoT3pxYzg2bjgybmRSX251Mm5NRk11b1I0NnJsNmM?oc=5",
-      "score": 79.2,
+      "score": 68.4,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-27T05:31:31+00:00",
+      "first_seen": "2026-12-27T13:01:42+00:00",
       "raw_samples": [
         {
           "published": "Sat, 26 Dec 2026 15:12:08 GMT",
@@ -87,50 +147,10 @@
       ]
     },
     {
-      "id": "12af4f99a37f",
-      "title": "Post-Christmas travel rush underway as winter storms threaten to cause disruptions - NBC 5 Chicago",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMlhCQ2NRNWVGTE9KWWlKekNUekh5U3FsTVlWZjkyRnRtWGtKWVVscWdHZ1E3X2JJS1BlS1c3T0o3ZDZrT0JJVXBWNlQwd09XNmpaUkNXNDVSNjhxcmxJNVgxQlZvNlVTcU1YeUtYTURyZ25WSjFIa1RBT19NcU1vMkI0eUdkd3hvdktxOWxiU3FRZC1qNnl1THU5VkJjYWt2Q3B0T25LSWE3Ml",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMlhCQ2NRNWVGTE9KWWlKekNUekh5U3FsTVlWZjkyRnRtWGtKWVVscWdHZ1E3X2JJS1BlS1c3T0o3ZDZrT0JJVXBWNlQwd09XNmpaUkNXNDVSNjhxcmxJNVgxQlZvNlVTcU1YeUtYTURyZ25WSjFIa1RBT19NcU1vMkI0eUdkd3hvdktxOWxiU3FRZC1qNnl1THU5VkJjYWt2Q3B0T25LSWE3MlJvcGpMa1NiTUR3czZselhkdnJ1aEV6N0Q3R1FxdNIB0AFBVV95cUxQc3BHVnZVVHpoQVVoSmZLMzFqZFNyS0xjY3JQVTNOMVA0Z2VXbjdFd3NnU2ZfekZTOWhCbUVwamVYb0Y5UHh0ZDVJQ0o0MkEwYmdQamFvQzNkM0lVSFd5TmVmM18xUE5hbEc5SkxlVW9DOFJubDFfZG1VNnIxUzl1eThaWDVud2tmOHpIUEVyTjU4SmM5b2lmRUxvZmd6aVA5a0NEWndQVVRXekJWNndWeHM2VzZseDcydHpEZjZGLXAya3RLUmp0VkU4U2p6b3JX?oc=5",
-      "score": 75.6,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-27T05:31:31+00:00",
-      "raw_samples": [
-        {
-          "published": "Sat, 26 Dec 2026 23:12:30 GMT",
-          "source": "NBC 5 Chicago"
-        }
-      ]
-    },
-    {
-      "id": "051e05ba4eb8",
-      "title": "Powerful Nor'Easter will disrupt travel Sunday Night and Monday - WBAL-TV",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQOEJLTFRuZEZETGhHTmZPMm44VUNWNGIzdlRWV01acF9jNDRHcE5kelBGaTdia3F6T0lJRWhCb01jTTlGLWg3TnA1N0s2eXVNQ3lrcnA0UHhJU0tZYXoxdEFsSXNVaWdIcXdWZ0c5dHdza3ltRUF6VTJpbEJneV9TSWZ3bFJ2Qk9OM0ZGWlNHMEhSajhRTFlJQV9mVEp1NDc2a3k4Vnln?oc=5\"",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOEJLTFRuZEZETGhHTmZPMm44VUNWNGIzdlRWV01acF9jNDRHcE5kelBGaTdia3F6T0lJRWhCb01jTTlGLWg3TnA1N0s2eXVNQ3lrcnA0UHhJU0tZYXoxdEFsSXNVaWdIcXdWZ0c5dHdza3ltRUF6VTJpbEJneV9TSWZ3bFJ2Qk9OM0ZGWlNHMEhSajhRTFlJQV9mVEp1NDc2a3k4Vnln?oc=5",
-      "score": 72.0,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-27T05:31:31+00:00",
-      "raw_samples": [
-        {
-          "published": "Sat, 26 Dec 2026 23:29:00 GMT",
-          "source": "WBAL-TV"
-        }
-      ]
-    },
-    {
-      "id": "cfa1ffeef652",
-      "title": "Hawaii Tourism Authority promotes Kauai at Seahawks Christmas Day game - Hawaii News Now",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQRlN6cEgzYkFJY3gzRkV1dzVCYXJrNFFqRURkZTZNVnhyVXRpT0RndHIxeEVoa0lrRmt0ejAwYTJYek9KVzZqX3UwTWxLMU1veTAxdnNJM18xenF4akEwaGZ3UE1TUHRYV2I4TTAydi1CaE1sdWtsWkVXQTNXMnVvdUZZRjBIU1pwR0tqY04tMDRiZkdJOVFGQkpBYWk4N2N3a0l1OUdFTTRGS2",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRlN6cEgzYkFJY3gzRkV1dzVCYXJrNFFqRURkZTZNVnhyVXRpT0RndHIxeEVoa0lrRmt0ejAwYTJYek9KVzZqX3UwTWxLMU1veTAxdnNJM18xenF4akEwaGZ3UE1TUHRYV2I4TTAydi1CaE1sdWtsWkVXQTNXMnVvdUZZRjBIU1pwR0tqY04tMDRiZkdJOVFGQkpBYWk4N2N3a0l1OUdFTTRGS2lKbnfSAcIBQVVfeXFMT09KQUdCY1NRTUltaUhHZ2s2RTloUVA3dWdWUW1GOVpmU0F1MmpmV1czRGhxeUN4UDJkd3YxOE8wbXgxajRSR1NIR2FLZDVBbEhISGhRUmk4WTQxT1IyUER1SVh2QW9xVU4xYzdkRVZMR1I3QjVxX1JPVG9URTduWVc0QWNtYWE2U0hQZFlHT0kzX3NRTFU5ZTdDNnZ4cmRfWkRRV3dYa1c1TWFzeDRndkUzRy02OXFkczRVQTctYjlrQnc?oc=5",
+      "id": "b91c5eefd97f",
+      "title": "What Are the Most Popular Places to Visit in the United States in 2027? - Travel Pulse",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxORnBwdkdJM0dGcXVmM0djLU5KUTRIc2l5MTl4cC1wNHNnczdBUXZ1YnpXeDlfdXJOS2FKb3ZLWm5BOFpDTVp4U1hvcWpnaHA1ZFdrazEwS2FodVpQa1JaMUdSM01jVmNSS0JWSFhBclVKZmNST0hIdmliT0xtX0ZtMVpuVHh6a2h0T3ZpN2oxRU1sV1ZKN01QZjFrNjZYd0pXenEzNWlCUE5uMH",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORnBwdkdJM0dGcXVmM0djLU5KUTRIc2l5MTl4cC1wNHNnczdBUXZ1YnpXeDlfdXJOS2FKb3ZLWm5BOFpDTVp4U1hvcWpnaHA1ZFdrazEwS2FodVpQa1JaMUdSM01jVmNSS0JWSFhBclVKZmNST0hIdmliT0xtX0ZtMVpuVHh6a2h0T3ZpN2oxRU1sV1ZKN01QZjFrNjZYd0pXenEzNWlCUE5uMHBQUWV3b1pKVGhnUEE?oc=5",
       "score": 64.8,
       "sources": [
         "google_news"
@@ -138,159 +158,31 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-27T05:31:31+00:00",
+      "first_seen": "2026-12-27T13:01:42+00:00",
       "raw_samples": [
         {
-          "published": "Sun, 27 Dec 2026 00:42:00 GMT",
-          "source": "Hawaii News Now"
-        },
-        {
-          "published": "Sun, 27 Dec 2026 02:59:34 GMT",
-          "source": "KITV"
+          "published": "Sun, 27 Dec 2026 12:00:00 GMT",
+          "source": "Travel Pulse"
         }
       ]
     },
     {
-      "id": "e83ef55fe0ee",
-      "title": "Weather: Nor’Easter likely to snarl Monday travel - The Ithaca Voice",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOTGtveG1ia1U2cnJYaURYbjl2MWtpajhGVWh4d0dXNFFHMGhvLTIzTzRfbml6YkJseFV6YUkzTzNfY3Z5MFN1c0JfMm5qVjFxeFQzTlNXNUdZTndMSzdiaklPQW9CbGhWUThZckQ2cVJ0eHZpVUlzQ3llekFib283eEdTLXZrNDQ?oc=5\" target=\"_blank\">Weather: Nor’Easter like",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTGtveG1ia1U2cnJYaURYbjl2MWtpajhGVWh4d0dXNFFHMGhvLTIzTzRfbml6YkJseFV6YUkzTzNfY3Z5MFN1c0JfMm5qVjFxeFQzTlNXNUdZTndMSzdiaklPQW9CbGhWUThZckQ2cVJ0eHZpVUlzQ3llekFib283eEdTLXZrNDQ?oc=5",
-      "score": 64.8,
+      "id": "7d57b3a1f203",
+      "title": "The 20 Most Popular Holiday Travel Destinations For Americans - Forbes",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNa0Zwb0JnQjhESlczcmY4WEdsb3A4akVrdktzYjh0Q0FYaVRnQ1FGUlMtX0NxS2tvYUJFclVGVkdKWVhtYUx4SkR2cnVLUmdZSlNFR2R2Qm94bmtFZ1hYWEZEbFhkWm9Uek83eGtvakJmaU1YbnRkbVVELWJWb0M5bXlpcHRFTExraFdsRTdBNEwzUVRRVDB2NzRQNTdmY0hQT3pjXzNmQ1MwR2",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa0Zwb0JnQjhESlczcmY4WEdsb3A4akVrdktzYjh0Q0FYaVRnQ1FGUlMtX0NxS2tvYUJFclVGVkdKWVhtYUx4SkR2cnVLUmdZSlNFR2R2Qm94bmtFZ1hYWEZEbFhkWm9Uek83eGtvakJmaU1YbnRkbVVELWJWb0M5bXlpcHRFTExraFdsRTdBNEwzUVRRVDB2NzRQNTdmY0hQT3pjXzNmQ1MwR2xnZkM1N0VZVQ?oc=5",
+      "score": 61.2,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-27T05:31:31+00:00",
+      "first_seen": "2026-12-27T13:01:42+00:00",
       "raw_samples": [
         {
-          "published": "Sun, 27 Dec 2026 02:26:20 GMT",
-          "source": "The Ithaca Voice"
-        }
-      ]
-    },
-    {
-      "id": "38abf26a0ead",
-      "title": "Home after the holiday: How a flood watch and ground delays are impacting travel - WRAL",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNTUpJZ2tiTkIxa2dNcVFwVEJza1hyTEpOUHVjUHp3dU9jQTd2SFZubGFWUVU3Z185bFhmMTZNdzA3WE9jOHF6TEJhcDAydExocllua1luQU9LUkVDdk5XX181Q1dCX3VJRUY1aXVIYzFOYnpDX3pDS2hLUjRUMGhWblBvVkRpaks1bTRic0VzZ0NuWTZZZ0dPNkhuS0tlU1E?oc=5\" target=\"",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTUpJZ2tiTkIxa2dNcVFwVEJza1hyTEpOUHVjUHp3dU9jQTd2SFZubGFWUVU3Z185bFhmMTZNdzA3WE9jOHF6TEJhcDAydExocllua1luQU9LUkVDdk5XX181Q1dCX3VJRUY1aXVIYzFOYnpDX3pDS2hLUjRUMGhWblBvVkRpaks1bTRic0VzZ0NuWTZZZ0dPNkhuS0tlU1E?oc=5",
-      "score": 57.6,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-27T05:31:31+00:00",
-      "raw_samples": [
-        {
-          "published": "Sun, 27 Dec 2026 02:13:27 GMT",
-          "source": "WRAL"
-        }
-      ]
-    },
-    {
-      "id": "bb6b0d2e879f",
-      "title": "Winter storms could disrupt Reno and Sierra travel through New Year’s Day - KOLO | 8 News Now",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQeDFjNHdfbllsRE12SF9oMnVHdDljd3JVRkowZVVGOEtNaG9OUDMyUlNKUmxCMlh1NEM2WGJGTEZmMy05d095eWFMZHNuZEVIWUF4bjJHZ2NzOFNTbk9lUkZvbU1fQS1VMUowcThLZXFRUDFULWpsS2VncFVOUWE3UHJ1Rk9WY1ZMQ3FFT0ZWSmx6eGMweEFlVzdhZlVOWTRYSTBPVDln0gG6AU",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeDFjNHdfbllsRE12SF9oMnVHdDljd3JVRkowZVVGOEtNaG9OUDMyUlNKUmxCMlh1NEM2WGJGTEZmMy05d095eWFMZHNuZEVIWUF4bjJHZ2NzOFNTbk9lUkZvbU1fQS1VMUowcThLZXFRUDFULWpsS2VncFVOUWE3UHJ1Rk9WY1ZMQ3FFT0ZWSmx6eGMweEFlVzdhZlVOWTRYSTBPVDln0gG6AUFVX3lxTE1qTnk2dDVzeTJHREJPdXY1VU50cDhRRFY5WElSb0I5V25pMVpSbjE5aTQtSkJIY1U4aV95a1FURGFvQVo1ZGkyQ1l5MjBJTmVHT1p4T0VRQnlMbkFKakREQ3pHcGZaOGwzX2daZ1hHRmFjYUxYOEh4aHhYelo2aXNZWnJ5Y3NURVVTX1dpRXdHb0ozRDhyODRnellQNmlNRkhwWkhIZkJpbU9HYWY0el9sSXlKckNrV1VPZw?oc=5",
-      "score": 54.0,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-27T05:31:31+00:00",
-      "raw_samples": [
-        {
-          "published": "Sat, 26 Dec 2026 22:46:00 GMT",
-          "source": "KOLO | 8 News Now"
-        }
-      ]
-    },
-    {
-      "id": "0d4f4878d058",
-      "title": "TRAVEL PHOTOS: Week 16 at New Orleans Saints - Arizona Cardinals",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPRTJidEhOaE9acm05R1AzRUtnTUN4LWVQT0dFN2I4R2hqT25IV2JOeGlnVEtoVWJ5bTBYa0NzTEREdTU5dXNhYzV6SEpYQmJTMDN2czk5WXVDeUlKTGtSU0dKczR2ZlcyckJKRWpJQU8yd1hOMUFuOUxJc0pRUkU1MFZaUno?oc=5\" target=\"_blank\">TRAVEL PHOTOS: Week 16 at Ne",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRTJidEhOaE9acm05R1AzRUtnTUN4LWVQT0dFN2I4R2hqT25IV2JOeGlnVEtoVWJ5bTBYa0NzTEREdTU5dXNhYzV6SEpYQmJTMDN2czk5WXVDeUlKTGtSU0dKczR2ZlcyckJKRWpJQU8yd1hOMUFuOUxJc0pRUkU1MFZaUno?oc=5",
-      "score": 46.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-27T05:31:31+00:00",
-      "raw_samples": [
-        {
-          "published": "Sat, 26 Dec 2026 23:17:45 GMT",
-          "source": "Arizona Cardinals"
-        }
-      ]
-    },
-    {
-      "id": "1f7dab38199e",
-      "title": "Holiday travel picks back up at Orlando International Airport - WESH",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNVGgyRzYzeWotVmFnem1idHhPUkpKVHE0RC1pbGdFUUgtbU5QaUZlcjVwY2N6clFrdFp6R2JwV1dZZ0VVQVlzV1RlNWxnZm9NeGFnazFpc2dqYmE1NVBiQVhheTV0a0p2aU45c215aTVCOTJvaHpYckZRZ2ZSNXJuc05VSXNZNkd2WDI3cDhJR0Vsa1J2czBPS210QWJ6S1dj?oc=5\" target=",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVGgyRzYzeWotVmFnem1idHhPUkpKVHE0RC1pbGdFUUgtbU5QaUZlcjVwY2N6clFrdFp6R2JwV1dZZ0VVQVlzV1RlNWxnZm9NeGFnazFpc2dqYmE1NVBiQVhheTV0a0p2aU45c215aTVCOTJvaHpYckZRZ2ZSNXJuc05VSXNZNkd2WDI3cDhJR0Vsa1J2czBPS210QWJ6S1dj?oc=5",
-      "score": 43.2,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-27T05:31:31+00:00",
-      "raw_samples": [
-        {
-          "published": "Sat, 26 Dec 2026 23:19:00 GMT",
-          "source": "WESH"
-        }
-      ]
-    },
-    {
-      "id": "fb667e465d17",
-      "title": "Craig Schlosser Tourism Role Backed by County - On New Jersey",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EWVpFMXV3NVA1ZnZsb3h4TDFzYUUzV29sc19jVFktQ3BpUTFITkMzQ3V0Vm9GLTE5RzlHUV9kOXVEY2t6RlRnVWx1c0dzSGNwR0x1RGxnUmMyT1Z6ZmJtMlpFbmhsWUIz?oc=5\" target=\"_blank\">Craig Schlosser Tourism Role Backed by County</a>&nbsp;&nbsp;<font ",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EWVpFMXV3NVA1ZnZsb3h4TDFzYUUzV29sc19jVFktQ3BpUTFITkMzQ3V0Vm9GLTE5RzlHUV9kOXVEY2t6RlRnVWx1c0dzSGNwR0x1RGxnUmMyT1Z6ZmJtMlpFbmhsWUIz?oc=5",
-      "score": 39.6,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-27T05:31:31+00:00",
-      "raw_samples": [
-        {
-          "published": "Sat, 26 Dec 2026 23:01:43 GMT",
-          "source": "On New Jersey"
-        }
-      ]
-    },
-    {
-      "id": "f618c52ee039",
-      "title": "Pop-Tarts Bowl Travel Guide: What Oklahoma State Cowboys Fans Need to Know in Orlando - Yahoo",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWmVHY0FMdjF0cVhLNmhlYWppMk9PMnF1bHdhcEtPOTQ4NU5wTHQ4YUJXdld2M3BtU3ptRTJxVDlSeHBUUnFlbkhHblA1Ti1yYXdwQ3lyeTgzcTZaYlJIZW5xenZSZGpqSlJGWjVkUlJYLVpOZjNhNDBSaGFwYnNCWGF2UkI4S3lNLVg1VTJPQnZ4QWtreE1uZWpJcTE3Yk9HSjFXWkpma3ZKRz",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWmVHY0FMdjF0cVhLNmhlYWppMk9PMnF1bHdhcEtPOTQ4NU5wTHQ4YUJXdld2M3BtU3ptRTJxVDlSeHBUUnFlbkhHblA1Ti1yYXdwQ3lyeTgzcTZaYlJIZW5xenZSZGpqSlJGWjVkUlJYLVpOZjNhNDBSaGFwYnNCWGF2UkI4S3lNLVg1VTJPQnZ4QWtreE1uZWpJcTE3Yk9HSjFXWkpma3ZKRzBLZzJEaElEYVd1MDBCLUcw?oc=5",
-      "score": 36.0,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-27T05:31:31+00:00",
-      "raw_samples": [
-        {
-          "published": "Sat, 26 Dec 2026 21:01:56 GMT",
-          "source": "Yahoo"
-        },
-        {
-          "published": "Sat, 26 Dec 2026 20:30:12 GMT",
-          "source": "Yahoo"
+          "published": "Sun, 27 Dec 2026 02:02:17 GMT",
+          "source": "Forbes"
         }
       ]
     },
@@ -299,14 +191,14 @@
       "title": "Updated holiday travel advice ahead of nor'easter - ABC7 New York",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sRDNSa0R1aklHb2NPUzJnRFdaOVpRVzhkRm5RVzU3OFJMZE8yZjZybTJ3aGZNZ05XcUtkUkZSTGVrTlJaTlY4ZkF6a04wSzQ?oc=5\" target=\"_blank\">Updated holiday travel advice ahead of nor'easter</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC7 New York",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sRDNSa0R1aklHb2NPUzJnRFdaOVpRVzhkRm5RVzU3OFJMZE8yZjZybTJ3aGZNZ05XcUtkUkZSTGVrTlJaTlY4ZkF6a04wSzQ?oc=5",
-      "score": 36.0,
+      "score": 57.6,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-27T05:31:31+00:00",
+      "first_seen": "2026-12-27T13:01:42+00:00",
       "raw_samples": [
         {
           "published": "Sun, 27 Dec 2026 04:37:23 GMT",
@@ -315,10 +207,134 @@
       ]
     },
     {
-      "id": "ac626ebe9df0",
-      "title": "Powerful Northeast storm expected to impact travel - ABC News - Breaking News, Latest News and Videos",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQa3VjenNTcmJMUW9GR2RjT2JfWjJEOGx4LVBsWll4SkRqRzFvWFQzdmYyamR0bl9ENjFUQ1hiQXVab3U0dFlhZ0poWVFaTWVpOF9Hdy1SeGZ6NDNrbHkxQWR6dWgwT00wa2d2NjlDOC1ab09Pd3luQzRaWW9PM1JfbURib0hwcUVVQnZxa01POWJkTTjSAZgBQVVfeXFMT1pYVHkyUnVCaVVwal",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa3VjenNTcmJMUW9GR2RjT2JfWjJEOGx4LVBsWll4SkRqRzFvWFQzdmYyamR0bl9ENjFUQ1hiQXVab3U0dFlhZ0poWVFaTWVpOF9Hdy1SeGZ6NDNrbHkxQWR6dWgwT00wa2d2NjlDOC1ab09Pd3luQzRaWW9PM1JfbURib0hwcUVVQnZxa01POWJkTTjSAZgBQVVfeXFMT1pYVHkyUnVCaVVwalB1TmFNTDR2TFRBWVVfcFFjRHZWN1JfVFI3dUY3LXZVY1VDY2RJYTRoOWhWUGwwTmpGbWdfT1RkNEhVODlYdVdjZ01KMTVwTVAtYmNOR280MEFhb09LMGw2SjVyR0MwaFFHRzBNYmhJOGh4UHM2SmhwR3hTX2NGZURNUDBTUXpZeFo4bXA?oc=5",
+      "id": "08c00fe3afd2",
+      "title": "Chattanooga holiday events deliver late-season boost for tourism and local businesses - WTVC",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxQdzZwX0RBejMxYkhQdjV2R2lWTDFxZ0IydUx1WXRXZVhFd0ZSWVVWd05tM0lOcHFxTUJZUF9Bd1VFdTZCUHItcTh6OEkyRl9WU2VjWmxKaFowMk42OEN1ZUJwZ3k4dWNjTzJYY0dTNXBSb0IxLTR1TkFfRnZqY0t0UnFLLW9vUWlaTnUzUlVYcUJTREhLb2tfNFNhZXBaUTRxVDdpOTNOVlJKZm",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdzZwX0RBejMxYkhQdjV2R2lWTDFxZ0IydUx1WXRXZVhFd0ZSWVVWd05tM0lOcHFxTUJZUF9Bd1VFdTZCUHItcTh6OEkyRl9WU2VjWmxKaFowMk42OEN1ZUJwZ3k4dWNjTzJYY0dTNXBSb0IxLTR1TkFfRnZqY0t0UnFLLW9vUWlaTnUzUlVYcUJTREhLb2tfNFNhZXBaUTRxVDdpOTNOVlJKZmgtU0tHMWkxUWJZc1dBYkVIMXdR?oc=5",
+      "score": 50.4,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-27T13:01:42+00:00",
+      "raw_samples": [
+        {
+          "published": "Sun, 27 Dec 2026 05:00:43 GMT",
+          "source": "WTVC"
+        }
+      ]
+    },
+    {
+      "id": "7a4416fd5b3d",
+      "title": "Holiday travel picks up at Albuquerque’s Sunport, parking garage full - KOB 4",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX3JuOTRBZkNHYmpiWkY2M2s0bHFmUnZZdS16YXlOWXd5WjdxYnFfeDc3ZHZUcmhvcGRNeDYwYW5hSnNzdkdoSkFwdE9XV0Zva0Nld2RaNmdJS3pJbjZzZ3ROQkY3cHJtQi1YSmhkNWprLXZraVlXdmpWcGJlY1ZoUUJXNU1OWjV3dlFXS1FDNlJvZkxmX1hmTklvMVhaU2xFWUh3RHRQemlaeX",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX3JuOTRBZkNHYmpiWkY2M2s0bHFmUnZZdS16YXlOWXd5WjdxYnFfeDc3ZHZUcmhvcGRNeDYwYW5hSnNzdkdoSkFwdE9XV0Zva0Nld2RaNmdJS3pJbjZzZ3ROQkY3cHJtQi1YSmhkNWprLXZraVlXdmpWcGJlY1ZoUUJXNU1OWjV3dlFXS1FDNlJvZkxmX1hmTklvMVhaU2xFWUh3RHRQemlaeXRWTXR2NjZ6TGdoNW1s?oc=5",
+      "score": 46.8,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-27T13:01:42+00:00",
+      "raw_samples": [
+        {
+          "published": "Sun, 27 Dec 2026 06:25:49 GMT",
+          "source": "KOB 4"
+        }
+      ]
+    },
+    {
+      "id": "f618c52ee039",
+      "title": "Pop-Tarts Bowl Travel Guide: What Oklahoma State Cowboys Fans Need to Know in Orlando - Yahoo",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWmVHY0FMdjF0cVhLNmhlYWppMk9PMnF1bHdhcEtPOTQ4NU5wTHQ4YUJXdld2M3BtU3ptRTJxVDlSeHBUUnFlbkhHblA1Ti1yYXdwQ3lyeTgzcTZaYlJIZW5xenZSZGpqSlJGWjVkUlJYLVpOZjNhNDBSaGFwYnNCWGF2UkI4S3lNLVg1VTJPQnZ4QWtreE1uZWpJcTE3Yk9HSjFXWkpma3ZKRz",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWmVHY0FMdjF0cVhLNmhlYWppMk9PMnF1bHdhcEtPOTQ4NU5wTHQ4YUJXdld2M3BtU3ptRTJxVDlSeHBUUnFlbkhHblA1Ti1yYXdwQ3lyeTgzcTZaYlJIZW5xenZSZGpqSlJGWjVkUlJYLVpOZjNhNDBSaGFwYnNCWGF2UkI4S3lNLVg1VTJPQnZ4QWtreE1uZWpJcTE3Yk9HSjFXWkpma3ZKRzBLZzJEaElEYVd1MDBCLUcw?oc=5",
+      "score": 43.2,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-27T13:01:42+00:00",
+      "raw_samples": [
+        {
+          "published": "Sat, 26 Dec 2026 21:01:56 GMT",
+          "source": "Yahoo"
+        }
+      ]
+    },
+    {
+      "id": "6f6af4d095f3",
+      "title": "My Grandma, 89, Has Traveled to 72 Countries—These Are the 15 Items She Never Flies Without, From $9 - Travel + Leisure",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQYjRLRnZpRzdhNUt0NDlkTzhqTy1CcHZFUjlZTFZoX3V0dm50WjU2MUxzcmQwYVBSVWlqcUVTaU10Ny1RRkhkOFB4ajBMemdQcWh1U181RFBtWUY3MlNqVG1ISFlQbm9SQ1VDZXhsTExreWhvdWdUcWluTmJoWmdTaFBKRXFrbEJLQ3oxdjByMldnbVpkZkM2NDZWYzJvNUp3eUhHb0psVV8ycD",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYjRLRnZpRzdhNUt0NDlkTzhqTy1CcHZFUjlZTFZoX3V0dm50WjU2MUxzcmQwYVBSVWlqcUVTaU10Ny1RRkhkOFB4ajBMemdQcWh1U181RFBtWUY3MlNqVG1ISFlQbm9SQ1VDZXhsTExreWhvdWdUcWluTmJoWmdTaFBKRXFrbEJLQ3oxdjByMldnbVpkZkM2NDZWYzJvNUp3eUhHb0psVV8ycDl6WnJEV2ZXTElyUVB1WWw2aEY1RQ?oc=5",
+      "score": 39.6,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-27T13:01:42+00:00",
+      "raw_samples": [
+        {
+          "published": "Sun, 27 Dec 2026 11:30:00 GMT",
+          "source": "Travel + Leisure"
+        }
+      ]
+    },
+    {
+      "id": "d4a661b702b1",
+      "title": "Solo, but not alone: Mature women embrace small-group travel - Jefferson City News Tribune",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPQnJFLTMzNjVCMzBIMURyR3ljdi1NTDFtMGRwYzR5VnlGRmpBejRPSVJ6LWpxQ0t2NU1hdnJ5cXpJREpubU9VWG1YYkYxaUUzSmFkdEJITkh0c0NqOFY0c0drdzdaamJ2dkNsV1pselFpMmZMTFBkVTlMbHZmYWNfQUV2aVlBQm5Uam9ER2NOVkE4YWpNd2c?oc=5\" target=\"_blank\">Solo",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQnJFLTMzNjVCMzBIMURyR3ljdi1NTDFtMGRwYzR5VnlGRmpBejRPSVJ6LWpxQ0t2NU1hdnJ5cXpJREpubU9VWG1YYkYxaUUzSmFkdEJITkh0c0NqOFY0c0drdzdaamJ2dkNsV1pselFpMmZMTFBkVTlMbHZmYWNfQUV2aVlBQm5Uam9ER2NOVkE4YWpNd2c?oc=5",
+      "score": 37.8,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-27T13:01:42+00:00",
+      "raw_samples": [
+        {
+          "published": "Sun, 27 Dec 2026 10:00:00 GMT",
+          "source": "Jefferson City News Tribune"
+        },
+        {
+          "published": "Sun, 27 Dec 2026 06:30:00 GMT",
+          "source": "TelegraphHerald.com"
+        }
+      ]
+    },
+    {
+      "id": "bb742cb1915f",
+      "title": "5 dead during Georgia Christmas travel period as troopers investigate 82 crashes - WSB-TV",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcy1IUDlBc19GdVUzUF9lN0RhdjBRUGpwWEZReWlhSElrS3lHNlhscFNpaUFsRnJmNXVMSHhYQ3hqMEM1T0ZKdm1jdFlLUXZmSjRLdXBtb2phalNlMXZUbTZqN2c3bmVCUjlveGI5ZV9HTnZEYkkzQXpJbndGdUVyVEFsRTFlWm03eGE1eDNJcjNkSVR5QnNvRU1FZ3N6QW9sRDZLcXE2dW41T0",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcy1IUDlBc19GdVUzUF9lN0RhdjBRUGpwWEZReWlhSElrS3lHNlhscFNpaUFsRnJmNXVMSHhYQ3hqMEM1T0ZKdm1jdFlLUXZmSjRLdXBtb2phalNlMXZUbTZqN2c3bmVCUjlveGI5ZV9HTnZEYkkzQXpJbndGdUVyVEFsRTFlWm03eGE1eDNJcjNkSVR5QnNvRU1FZ3N6QW9sRDZLcXE2dW41T0lKOVVaZGtQZ1ZXRHRQSWdNaXQwbDBtS09pVkJ4UE9icGRPQ0c2MHI2T9IB6AFBVV95cUxPN2FCMEtTZjlxeUc1RTRmUDFpWl8yTWRSNlQyWTlSQ0xRaWdWcHVaYWtOMm14ZDBMdmp0bFYzWkNKS2dNeTMwdDQxZXAyMFg1Mm4wdjlldVRlSlBmUmx2SHZzSngzUkw0QmtsWjdKMlhMYkYxNkZmeWxkOG9OV0c2UXBCbnltTTQ3OGtrTWtSSVFHX2JUeWRyWEZOYk91VEhsU19tOVNfZlJ2SFVOcE5ZNUhZaUk2UWE2eXV0VDc5bzFvWjVOd3UxdWY1MmlIOUdQUXdJWFFIRU9JMEh0b3RpdzAtOVV4cEc5?oc=5",
+      "score": 36.0,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-27T13:01:42+00:00",
+      "raw_samples": [
+        {
+          "published": "Sun, 27 Dec 2026 12:43:00 GMT",
+          "source": "WSB-TV"
+        }
+      ]
+    },
+    {
+      "id": "79db17ca7c8d",
+      "title": "Winter weather creates major travel impacts across the Sierra - KTVN",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOamlrWkJzeUVacUJGSlllMHFnQ3BDa0swbGFhQ2ZsSVRxTEx5d29lcjNVMkpBbkdtMUlFSXJTOS04TWRJX2dpRUdHSTVacC0wTmt6R0dvNmZmMk4tRUxQRU53bnNLUVBHZllwb3hpVHF3OVJrWFJUa2hlU2k2QTRKZjI0c0NidVB0QUpkVVgtSDIwUnhLUzB4NFY0V3pCWlE4WXEtbXlPTmZWaW",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOamlrWkJzeUVacUJGSlllMHFnQ3BDa0swbGFhQ2ZsSVRxTEx5d29lcjNVMkpBbkdtMUlFSXJTOS04TWRJX2dpRUdHSTVacC0wTmt6R0dvNmZmMk4tRUxQRU53bnNLUVBHZllwb3hpVHF3OVJrWFJUa2hlU2k2QTRKZjI0c0NidVB0QUpkVVgtSDIwUnhLUzB4NFY0V3pCWlE4WXEtbXlPTmZWaWYzUW1rYkxYLW80Z3NicTdGVmR6VHRvS0oyQmNaRUhUa1pMOWNiZ21oTFViVHpzWTl0Q01BZGdZNA?oc=5",
       "score": 32.4,
       "sources": [
         "google_news"
@@ -326,11 +342,11 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-27T05:31:31+00:00",
+      "first_seen": "2026-12-27T13:01:42+00:00",
       "raw_samples": [
         {
-          "published": "Sat, 26 Dec 2026 20:34:53 GMT",
-          "source": "ABC News - Breaking News, Latest News and Videos"
+          "published": "Sun, 27 Dec 2026 06:31:11 GMT",
+          "source": "KTVN"
         }
       ]
     },
@@ -346,7 +362,7 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-27T05:31:31+00:00",
+      "first_seen": "2026-12-27T13:01:42+00:00",
       "raw_samples": [
         {
           "published": "Fri, 25 Dec 2026 18:50:32 GMT",
@@ -355,10 +371,10 @@
       ]
     },
     {
-      "id": "03402ca14963",
-      "title": "A powerful nor'easter could disrupt flights Monday and Tuesday. Here's what to do if yours is delayed or canceled. - Yahoo",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxQcVFmZXN0NkZqbHpvQlRtRVFkYXNyOHVmMndGaXVFSHRUc0hTbURlSjQ5UlRlSEdpMlJnM2ZuRWg2eHI3YkNqZm9YeER4NG9pZmhkTHZ4WVVaelVwb2djanR4N0w5WkdPQW03bndGMGhOT1M2ZHRTak9RRExNNHM3WEIxZWRSWG1fSGd3RWJNSEREMHktOXpCVGZ4aWV3NFpYQk92N2Q4Q1FPUl",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQcVFmZXN0NkZqbHpvQlRtRVFkYXNyOHVmMndGaXVFSHRUc0hTbURlSjQ5UlRlSEdpMlJnM2ZuRWg2eHI3YkNqZm9YeER4NG9pZmhkTHZ4WVVaelVwb2djanR4N0w5WkdPQW03bndGMGhOT1M2ZHRTak9RRExNNHM3WEIxZWRSWG1fSGd3RWJNSEREMHktOXpCVGZ4aWV3NFpYQk92N2Q4Q1FPUlQ3Zm4zMldjUXNzTXM4MU5SSjhLX3RBbXZNeWI1N0dHMm9EaTNpbmJuUnJvR2JZcmdHTXpyWV9nWHFwX0RvX1U5Rkx2aDR5V1M4Z21QRg?oc=5",
+      "id": "4f356502cf45",
+      "title": "I’m Travel + Leisure’s Editor in Chief—Here Are 12 of the Best Hotels I Visited in 2026 - Travel + Leisure",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOLVI0RWFyZlF2TnM5LVM0bUh4cVZCVFR0ckQyU0t2RnZILVRSMmpOMmNvc1lmS0ZFOHdwMHNlbEhaTDBaZ2VqeUs1SWRJRVBLN2NLM0xPeGptNDFrdVVTX0VIV2gwSktjTUdZR0tmTzd6cjY3Uk5QVmZUR0JVV094MF9wZlk?oc=5\" target=\"_blank\">I’m Travel + Leisure’s Edito",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLVI0RWFyZlF2TnM5LVM0bUh4cVZCVFR0ckQyU0t2RnZILVRSMmpOMmNvc1lmS0ZFOHdwMHNlbEhaTDBaZ2VqeUs1SWRJRVBLN2NLM0xPeGptNDFrdVVTX0VIV2gwSktjTUdZR0tmTzd6cjY3Uk5QVmZUR0JVV094MF9wZlk?oc=5",
       "score": 25.2,
       "sources": [
         "google_news"
@@ -366,11 +382,11 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-27T05:31:31+00:00",
+      "first_seen": "2026-12-27T13:01:42+00:00",
       "raw_samples": [
         {
-          "published": "Sat, 26 Dec 2026 23:17:11 GMT",
-          "source": "Yahoo"
+          "published": "Sat, 26 Dec 2026 20:20:00 GMT",
+          "source": "Travel + Leisure"
         }
       ]
     }
