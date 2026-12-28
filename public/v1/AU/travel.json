@@ -2,15 +2,35 @@
   "schema_version": 1,
   "niche": "travel",
   "region": "AU",
-  "generated_at": "2026-12-28T06:12:15+00:00",
+  "generated_at": "2026-12-28T16:33:44+00:00",
   "cache_ttl_hours": 6,
-  "count": 17,
+  "count": 19,
   "trends": [
     {
-      "id": "dc93ed385296",
-      "title": "'Zero trust': Family loses $7k after Booking.com scam - ABC News & Headlines – Australian Broadcasting Corporation",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQV0JFcnBTRmkxQ0MxeHRNMHNLZHlibnJCR1dlR0piQ1R5OV9CcHJnZ1FrQjBRV1BhcDR1anRsQ21UelZXYXFxdlN5SmVFUUZKdU00LS1GcHpueVFNVjFHZV9tUlkxRXdfcjFFYUt2STdrQk1FZXZEcll4WFc4ZHh5TEhDR25ESDJxRUFGazEtU3hNWE5DQURz?oc=5\" target=\"_blank\">'Ze",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV0JFcnBTRmkxQ0MxeHRNMHNLZHlibnJCR1dlR0piQ1R5OV9CcHJnZ1FrQjBRV1BhcDR1anRsQ21UelZXYXFxdlN5SmVFUUZKdU00LS1GcHpueVFNVjFHZV9tUlkxRXdfcjFFYUt2STdrQk1FZXZEcll4WFc4ZHh5TEhDR25ESDJxRUFGazEtU3hNWE5DQURz?oc=5",
+      "id": "7c5b9f05a5bc",
+      "title": "Camel farm and animal refuge at risk of closure amid tourism slump - ABC News & Headlines – Australian Broadcasting Corporation",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPX0Fac3RqemR3ck1tSXQ5ZWRoZkZWUlQ2QVdtMERzNFl4XzBaVTE3SkkzdlBRZWMyZ2hQZV9KQnZWTnNWbU5RZlRlbUFpVXJwa2pBUExoLWVvZjVWSkFtSTRPSVRHQXd5emZxT0Q1M29qVFQxNUQtdlZwUW5jdGQ4NWpJVXJKS1pyQ0hFbGxRTVhlZXAtTDFVSk15QVpFYkZFYVE?oc=5\" targ",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX0Fac3RqemR3ck1tSXQ5ZWRoZkZWUlQ2QVdtMERzNFl4XzBaVTE3SkkzdlBRZWMyZ2hQZV9KQnZWTnNWbU5RZlRlbUFpVXJwa2pBUExoLWVvZjVWSkFtSTRPSVRHQXd5emZxT0Q1M29qVFQxNUQtdlZwUW5jdGQ4NWpJVXJKS1pyQ0hFbGxRTVhlZXAtTDFVSk15QVpFYkZFYVE?oc=5",
+      "score": 90.0,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "AU",
+      "first_seen": "2026-12-28T16:24:52+00:00",
+      "raw_samples": [
+        {
+          "published": "Mon, 28 Dec 2026 07:38:26 GMT",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        }
+      ]
+    },
+    {
+      "id": "265df5c66758",
+      "title": "Travel writing often ruins the places it loves – but it could protect them instead - The Conversation",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWVPSnNyVHg4V3B5dmIzbVRGaHFjSWNxRjdMWUNVdV9ubng3ejFJaWRwNzUyMU14bHBuZDJYU1pLQVV0OTRseVFkVU5GeC02RzVETHRLZkhyal93Y0ZzbGpieGhweVAwRFFtUDJUYjN1ekZQMnRnXzdRZE1nXzlCVmEtSF9aQmFFdnVfSEJGRm10MVlmWUtvZ1ROQkFCWUY0X2lhUzZ2b0tTZW",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWVPSnNyVHg4V3B5dmIzbVRGaHFjSWNxRjdMWUNVdV9ubng3ejFJaWRwNzUyMU14bHBuZDJYU1pLQVV0OTRseVFkVU5GeC02RzVETHRLZkhyal93Y0ZzbGpieGhweVAwRFFtUDJUYjN1ekZQMnRnXzdRZE1nXzlCVmEtSF9aQmFFdnVfSEJGRm10MVlmWUtvZ1ROQkFCWUY0X2lhUzZ2b0tTZWpIQUlocl83a0tiQQ?oc=5",
       "score": 86.4,
       "sources": [
         "google_news"
@@ -18,11 +38,31 @@
       "source_count": 1,
       "niche": "travel",
       "region": "AU",
-      "first_seen": "2026-12-28T06:03:17+00:00",
+      "first_seen": "2026-12-28T16:24:52+00:00",
       "raw_samples": [
         {
-          "published": "Sat, 26 Dec 2026 18:42:33 GMT",
-          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+          "published": "Mon, 28 Dec 2026 10:43:05 GMT",
+          "source": "The Conversation"
+        }
+      ]
+    },
+    {
+      "id": "97ce118acbf0",
+      "title": "Tourism boost - The Recorder",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBuUHI3dldLZV9vQUQ4anB5NTJ0RnpvV0hObUJlX1VhYmhrSTlLY2Exd1FJNUhYaEFqRHl6Sm44NWlPZl8xLXpNdGItZld4T1BMcmZMd3luaWRueUhpVExrSERKRmFOQUU1M3VaOVZiczE?oc=5\" target=\"_blank\">Tourism boost</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The R",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuUHI3dldLZV9vQUQ4anB5NTJ0RnpvV0hObUJlX1VhYmhrSTlLY2Exd1FJNUhYaEFqRHl6Sm44NWlPZl8xLXpNdGItZld4T1BMcmZMd3luaWRueUhpVExrSERKRmFOQUU1M3VaOVZiczE?oc=5",
+      "score": 82.8,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "AU",
+      "first_seen": "2026-12-28T16:24:52+00:00",
+      "raw_samples": [
+        {
+          "published": "Mon, 28 Dec 2026 10:00:05 GMT",
+          "source": "The Recorder"
         }
       ]
     },
@@ -31,50 +71,6 @@
       "title": "Free Transperth travel announced for New Year’s Eve revellers - WAtoday",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNXQ2U3BGLUdyVUFNbmFyOUhvVGRaRUMxUHo2a1N2LThmVUhmNEVXbVNham9MUWIzUUU4YUlPTndMVF81Zm1UM1FGQ04yZ1Q0RmRRakFjRUE5YUtaajNvdTRPVVVTUktvMS0wTFI0eDgwcTVCTDhkSUFTejJiTGo3TjFpR2J0d09fQXFzVm11eUktRy0tR0tLRE9QTUVhM195dzd3OWRNVEZtSl",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNXQ2U3BGLUdyVUFNbmFyOUhvVGRaRUMxUHo2a1N2LThmVUhmNEVXbVNham9MUWIzUUU4YUlPTndMVF81Zm1UM1FGQ04yZ1Q0RmRRakFjRUE5YUtaajNvdTRPVVVTUktvMS0wTFI0eDgwcTVCTDhkSUFTejJiTGo3TjFpR2J0d09fQXFzVm11eUktRy0tR0tLRE9QTUVhM195dzd3OWRNVEZtSlRWa2t4ekNEN1VseElpVWs1SS1DdlozeUJvX0VMWDRjTi1DRUVpMWc?oc=5",
-      "score": 82.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "AU",
-      "first_seen": "2026-12-28T06:03:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Mon, 28 Dec 2026 02:32:40 GMT",
-          "source": "WAtoday"
-        },
-        {
-          "published": "Mon, 28 Dec 2026 02:32:40 GMT",
-          "source": "SMH.com.au"
-        }
-      ]
-    },
-    {
-      "id": "dc7a07185370",
-      "title": "‘Lots of fun for families’: Wanneroo mayor pushes for tourism hub at former Dizzy Lamb Park - 6PR",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1NBUndtSG14cVJIMzAxSFc3Q1ZNOXY3Q2U3Wko1YUtLMklzWDMtOUxfb0ZEQlFFNFloYloxZ2E5Zm9zUWYzbmlURWZEc0hqaUo4RjY5aWMtdTVtbzFQWFBWZlZ3X2Z3TXRPLW5LUGc2cFdJbV9hOFdTVGpxQlc1MC11bG4yZ2V5U2J4RldKZVAxakZtdkhTeGo1c0J4REM5X3JNZmh2OWZsTU",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1NBUndtSG14cVJIMzAxSFc3Q1ZNOXY3Q2U3Wko1YUtLMklzWDMtOUxfb0ZEQlFFNFloYloxZ2E5Zm9zUWYzbmlURWZEc0hqaUo4RjY5aWMtdTVtbzFQWFBWZlZ3X2Z3TXRPLW5LUGc2cFdJbV9hOFdTVGpxQlc1MC11bG4yZ2V5U2J4RldKZVAxakZtdkhTeGo1c0J4REM5X3JNZmh2OWZsTU00MUM3UFJB?oc=5",
-      "score": 82.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "AU",
-      "first_seen": "2026-12-28T06:03:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Sun, 27 Dec 2026 23:57:24 GMT",
-          "source": "6PR"
-        }
-      ]
-    },
-    {
-      "id": "d2af81afa0fc",
-      "title": "Travel Guides 2027 destinations decoded: All the hints and cast clues into where they’re holidaying next season - Nine.com.au",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigJBVV95cUxOaE0zaTVjVG1rM3hSVjBVVXRFamhHYW02LXNUdzBhc1ljYXBveDlvR0N1eEJmZ3JsR1AyT1hsV2l3aHNrblZDNnNyMmhMWWxmME5VcnMwaGNmUXVtX013NFdlQU1NY0tKR01hanE0SUp3LXJXV3VMTkVLdFRmcTl4RmMybnNtVy1hY2tHWkdxWmZfQnNPUXRyMEY1aHBWN1NFOVZvU1gtdWkxTH",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOaE0zaTVjVG1rM3hSVjBVVXRFamhHYW02LXNUdzBhc1ljYXBveDlvR0N1eEJmZ3JsR1AyT1hsV2l3aHNrblZDNnNyMmhMWWxmME5VcnMwaGNmUXVtX013NFdlQU1NY0tKR01hanE0SUp3LXJXV3VMTkVLdFRmcTl4RmMybnNtVy1hY2tHWkdxWmZfQnNPUXRyMEY1aHBWN1NFOVZvU1gtdWkxTHdhVm1mZ1VjQjVpVzdUVVpNTFN5S09xRkhHdjV2THMwSkViVlBEQnZSbmtUUzRLcjF0enJHOTNNTXJSS2E2bEdXT1pNcHMtbnE2MFd3WXhweG5mTVRvNVJ0X0lheGlaQQ?oc=5",
       "score": 79.2,
       "sources": [
         "google_news"
@@ -82,19 +78,59 @@
       "source_count": 1,
       "niche": "travel",
       "region": "AU",
-      "first_seen": "2026-12-28T06:03:17+00:00",
+      "first_seen": "2026-12-28T16:24:52+00:00",
       "raw_samples": [
         {
-          "published": "Sun, 27 Dec 2026 19:00:00 GMT",
-          "source": "Nine.com.au"
+          "published": "Mon, 28 Dec 2026 02:32:40 GMT",
+          "source": "WAtoday"
         }
       ]
     },
     {
-      "id": "dc4e42345e83",
-      "title": "Brutal Nor’easter to potentially cripple air travel across US - News24",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUzJGbjEtY2w2dG5Va01fNE13aWpjZ29pb0tMV2ppLTY4NjI2UDJWYnVpTFBxMDFWUEU2NVBOQ0ZHWDRybUNPa1B2QS1GZVNaY2pMbmNLQ0JoNlpDam5iN2hIZ0NjTFdfeEVuZjEzN3p1TDhXS1R1eFRqRlZnNDhhZm4xbXlKS2F5OFFsVlkwZFV1cTNWcjZZTGJ2alRJSHFZMVlTT1kzOFRDcz",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUzJGbjEtY2w2dG5Va01fNE13aWpjZ29pb0tMV2ppLTY4NjI2UDJWYnVpTFBxMDFWUEU2NVBOQ0ZHWDRybUNPa1B2QS1GZVNaY2pMbmNLQ0JoNlpDam5iN2hIZ0NjTFdfeEVuZjEzN3p1TDhXS1R1eFRqRlZnNDhhZm4xbXlKS2F5OFFsVlkwZFV1cTNWcjZZTGJ2alRJSHFZMVlTT1kzOFRDczVHb0xFVW1vOUpnVjNzSlJfMzl3R2hQaXR6aXlyQXc5RWJzdUJ5aHNpUNIB2gFBVV95cUxPQVEwS1ZqcHJhaTBuY2p1QUQ1YWxXTUJrcDF5UENQSXVNVlU1WUJIdUxlS19ZVHVyWS1GRmNkUTRjSlc2XzlzekswSlE2TTBfWUFjQlZFYnlZY3VnQTZVbjd1Q2l3ZnNBbXNiV2NXNVNmTEVvVS1SbFRpQmlQaDBKMDFrRzY5eWx6Rk05UDR1T3hFNUlNbmdyOVJ5ZXlGdDl1ZkJabFpuZllSemJWU1dFal9LZkIwc1RucFhia0YzeHR2THVVU0xPbWZUWWxWS0xWeXFQR1ZDODZZZw?oc=5",
+      "id": "4b71e20f1af1",
+      "title": "Burabai Opens Winter Tourism Season With Festival Attracting 3,000 Visitors - The Astana Times",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMFdRLUN6MWJmV1lFNTJfdGRtVnpsc0s5N1dXSHlJUGZ4LTZVbDctUEM2ME9EZHVhQy1tbkFoQ1FHS1lxWWt5YkJTckJfR3B0aGJoVjBhSGtaaVJtVEZ1SDNRTi1OQzFmTHN2QUtIQUJyRFliYXFJT3VVdUZJMENYcWpVRVBvZXJuWVg2TzNOWF84UXh1ZDRLWGpRQ2gtT0lYMVVVdVhMTnNLX1",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMFdRLUN6MWJmV1lFNTJfdGRtVnpsc0s5N1dXSHlJUGZ4LTZVbDctUEM2ME9EZHVhQy1tbkFoQ1FHS1lxWWt5YkJTckJfR3B0aGJoVjBhSGtaaVJtVEZ1SDNRTi1OQzFmTHN2QUtIQUJyRFliYXFJT3VVdUZJMENYcWpVRVBvZXJuWVg2TzNOWF84UXh1ZDRLWGpRQ2gtT0lYMVVVdVhMTnNLX1k?oc=5",
+      "score": 75.6,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "AU",
+      "first_seen": "2026-12-28T16:24:52+00:00",
+      "raw_samples": [
+        {
+          "published": "Mon, 28 Dec 2026 08:59:28 GMT",
+          "source": "The Astana Times"
+        }
+      ]
+    },
+    {
+      "id": "5e3ee9cd0013",
+      "title": "The Non-Negotiables Shaping Asia's Travel Interest Today: Agoda - www.aap.com.au",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE02bFU0Z1g2eHZPd3lsRTRFZnV1aUU1X1JJOXF6V2FVMlJqRmNsX3NlSkh5blB5UlQ0U3VWME4tZHdEczJIZDlPWndnVEhxN1JobHNIRnVDY0d6dkJFTmRkeDlrUGYzOWJ6?oc=5\" target=\"_blank\">The Non-Negotiables Shaping Asia's Travel Interest Today: Agoda</a>",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02bFU0Z1g2eHZPd3lsRTRFZnV1aUU1X1JJOXF6V2FVMlJqRmNsX3NlSkh5blB5UlQ0U3VWME4tZHdEczJIZDlPWndnVEhxN1JobHNIRnVDY0d6dkJFTmRkeDlrUGYzOWJ6?oc=5",
+      "score": 72.0,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "AU",
+      "first_seen": "2026-12-28T16:24:52+00:00",
+      "raw_samples": [
+        {
+          "published": "Mon, 28 Dec 2026 08:40:14 GMT",
+          "source": "www.aap.com.au"
+        }
+      ]
+    },
+    {
+      "id": "ae9df8a23f05",
+      "title": "Türkiye has strength to compete with tourism rivals, says industry chief - Hürriyet Daily News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQU3FqMU9ja3hYaTF2S0h5YzZtNHI2Rm5KR2xqMmM1bVVvdmlJTlNwZXl6Yy1YVlRTV1lXVDl6V1FoNmc2RDQzbndkLUx3bVJQZE5hdV9mZmVlMTlBV1g3Z3FJX3BtNVNlTV9nbFpSbjJPNDJNejJfaHZpcno1bDd3VUx2X0pPY3E2cS1yOEVlcm1PU3Y3dHFGUTR6dUFCOTE1ZjYyRXFqbjZyZW",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU3FqMU9ja3hYaTF2S0h5YzZtNHI2Rm5KR2xqMmM1bVVvdmlJTlNwZXl6Yy1YVlRTV1lXVDl6V1FoNmc2RDQzbndkLUx3bVJQZE5hdV9mZmVlMTlBV1g3Z3FJX3BtNVNlTV9nbFpSbjJPNDJNejJfaHZpcno1bDd3VUx2X0pPY3E2cS1yOEVlcm1PU3Y3dHFGUTR6dUFCOTE1ZjYyRXFqbjZyZWEtcGVteDhR?oc=5",
       "score": 68.4,
       "sources": [
         "google_news"
@@ -102,31 +138,11 @@
       "source_count": 1,
       "niche": "travel",
       "region": "AU",
-      "first_seen": "2026-12-28T06:03:17+00:00",
+      "first_seen": "2026-12-28T16:24:52+00:00",
       "raw_samples": [
         {
-          "published": "Mon, 28 Dec 2026 01:17:08 GMT",
-          "source": "News24"
-        }
-      ]
-    },
-    {
-      "id": "119bacc9d809",
-      "title": "Powerful storm poised to hit US east coast amid busy holiday travel season - The Guardian",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNOW8xUUl1SXQtWDJuTFMyVHJnWW5rcENjak80UlJlWm8zc0l4UzJ0ajhIdkFXZW5mNWdqQnhSOE1JQTEzT2JCVjg4Q18zWlBnNlo5ckMwWG5EZmg5UUtEVDloS3FESkZoTUtubXR5RWdGV1dSZ0RTR3JpOEVkUHd4SUlLaGVaQzZuOGxJYjYzZU05N3ZS?oc=5\" target=\"_blank\">Powerfu",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOW8xUUl1SXQtWDJuTFMyVHJnWW5rcENjak80UlJlWm8zc0l4UzJ0ajhIdkFXZW5mNWdqQnhSOE1JQTEzT2JCVjg4Q18zWlBnNlo5ckMwWG5EZmg5UUtEVDloS3FESkZoTUtubXR5RWdGV1dSZ0RTR3JpOEVkUHd4SUlLaGVaQzZuOGxJYjYzZU05N3ZS?oc=5",
-      "score": 64.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "AU",
-      "first_seen": "2026-12-28T06:03:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Sun, 27 Dec 2026 20:55:00 GMT",
-          "source": "The Guardian"
+          "published": "Mon, 28 Dec 2026 07:25:53 GMT",
+          "source": "Hürriyet Daily News"
         }
       ]
     },
@@ -135,14 +151,14 @@
       "title": "Your next trip, all in one place with Travel Booking - CommBank",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PWG12MnVUbFk4NkROZXloaEZfdFkyZ1NLM3BUUUxQcm9YdTZCNUxxQ3FLYnBDeHJ0WWpyWVRlYXNBcElabjB3eHZBTE9ockpTR3ZXcVFnRGNWcDF3dkRSMzI3WnU?oc=5\" target=\"_blank\">Your next trip, all in one place with Travel Booking</a>&nbsp;&nbsp;<fon",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PWG12MnVUbFk4NkROZXloaEZfdFkyZ1NLM3BUUUxQcm9YdTZCNUxxQ3FLYnBDeHJ0WWpyWVRlYXNBcElabjB3eHZBTE9ockpTR3ZXcVFnRGNWcDF3dkRSMzI3WnU?oc=5",
-      "score": 61.2,
+      "score": 64.8,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "travel",
       "region": "AU",
-      "first_seen": "2026-12-28T06:03:17+00:00",
+      "first_seen": "2026-12-28T16:24:52+00:00",
       "raw_samples": [
         {
           "published": "Wed, 23 Dec 2026 08:00:00 GMT",
@@ -151,10 +167,30 @@
       ]
     },
     {
-      "id": "b3bbf906bcfc",
-      "title": "Where Will Surfers Travel in 2027? The Biggest Surf Vacation Trends, Hottest Destinations, and Hidden Gems - SURFER Magazine",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYMW4xSXBDRUEtWThOUVE5UjU4ZWkxZUJvZmszQ3o2NmtnOThMWWlIMFVLNWVtUDZfYUFXUmNWOENNbDNLRTRhZXZ4ZEhJYk9Hb3dtNHZ5TEloNEJzcTBWczhB?oc=5\" target=\"_blank\">Where Will Surfers Travel in 2027? The Biggest Surf Vacation Trends, Hottes",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYMW4xSXBDRUEtWThOUVE5UjU4ZWkxZUJvZmszQ3o2NmtnOThMWWlIMFVLNWVtUDZfYUFXUmNWOENNbDNLRTRhZXZ4ZEhJYk9Hb3dtNHZ5TEloNEJzcTBWczhB?oc=5",
+      "id": "72064512da37",
+      "title": "These 4 Ridiculous Travel Trends Might Actually Make Your Next Vacation Better - Fodors Travel Guide",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNdzZhdVdGSGZDc3FlZ3hscGowWHJHOUhrWjVfX00yRFJ4WkFWbHJGSXcyRUlkek5QNjRxMEd0V3BvZ0dTUmozVkJhaGJxWEdqbmJ0LUJkT2dWMm1OZ29qLXl0RlNiT2R6MUxSSzVzWUl1SUJrTVR5bTZueFc1Q21kVUpLZE51RTdNa2JXS3YzTlcwSk5maDZ3?oc=5\" target=\"_blank\">The",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdzZhdVdGSGZDc3FlZ3hscGowWHJHOUhrWjVfX00yRFJ4WkFWbHJGSXcyRUlkek5QNjRxMEd0V3BvZ0dTUmozVkJhaGJxWEdqbmJ0LUJkT2dWMm1OZ29qLXl0RlNiT2R6MUxSSzVzWUl1SUJrTVR5bTZueFc1Q21kVUpLZE51RTdNa2JXS3YzTlcwSk5maDZ3?oc=5",
+      "score": 61.2,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "AU",
+      "first_seen": "2026-12-28T16:24:52+00:00",
+      "raw_samples": [
+        {
+          "published": "Mon, 28 Dec 2026 12:00:38 GMT",
+          "source": "Fodors Travel Guide"
+        }
+      ]
+    },
+    {
+      "id": "d2af81afa0fc",
+      "title": "Travel Guides 2027 destinations decoded: All the hints and cast clues into where they’re holidaying next season - Nine.com.au",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigJBVV95cUxOaE0zaTVjVG1rM3hSVjBVVXRFamhHYW02LXNUdzBhc1ljYXBveDlvR0N1eEJmZ3JsR1AyT1hsV2l3aHNrblZDNnNyMmhMWWxmME5VcnMwaGNmUXVtX013NFdlQU1NY0tKR01hanE0SUp3LXJXV3VMTkVLdFRmcTl4RmMybnNtVy1hY2tHWkdxWmZfQnNPUXRyMEY1aHBWN1NFOVZvU1gtdWkxTH",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOaE0zaTVjVG1rM3hSVjBVVXRFamhHYW02LXNUdzBhc1ljYXBveDlvR0N1eEJmZ3JsR1AyT1hsV2l3aHNrblZDNnNyMmhMWWxmME5VcnMwaGNmUXVtX013NFdlQU1NY0tKR01hanE0SUp3LXJXV3VMTkVLdFRmcTl4RmMybnNtVy1hY2tHWkdxWmZfQnNPUXRyMEY1aHBWN1NFOVZvU1gtdWkxTHdhVm1mZ1VjQjVpVzdUVVpNTFN5S09xRkhHdjV2THMwSkViVlBEQnZSbmtUUzRLcjF0enJHOTNNTXJSS2E2bEdXT1pNcHMtbnE2MFd3WXhweG5mTVRvNVJ0X0lheGlaQQ?oc=5",
       "score": 57.6,
       "sources": [
         "google_news"
@@ -162,19 +198,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "AU",
-      "first_seen": "2026-12-28T06:03:17+00:00",
+      "first_seen": "2026-12-28T16:24:52+00:00",
       "raw_samples": [
         {
-          "published": "Sun, 27 Dec 2026 16:30:20 GMT",
-          "source": "SURFER Magazine"
+          "published": "Sun, 27 Dec 2026 19:00:00 GMT",
+          "source": "Nine.com.au"
         }
       ]
     },
     {
-      "id": "d024f68ae3a0",
-      "title": "LNER: Do not travel warning as 'extremely busy' services expected - BBC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CYXozLWwzX0tnWHlXTVJFVjZsdGRONmFrM2xXUmgyY0Y5V0NHVFdudXM4dmJSTjg3dDFIRTFSZDNnYzVDdnpxamtPRmZVdlBacEVpdnN1aG9vOXc?oc=5\" target=\"_blank\">LNER: Do not travel warning as 'extremely busy' services expected</a>&nbsp;&nbsp;<fo",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CYXozLWwzX0tnWHlXTVJFVjZsdGRONmFrM2xXUmgyY0Y5V0NHVFdudXM4dmJSTjg3dDFIRTFSZDNnYzVDdnpxamtPRmZVdlBacEVpdnN1aG9vOXc?oc=5",
+      "id": "5b138891615a",
+      "title": "North Korea pitches Mount Paektu as a family vacation - 데일리NK",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPOXRvVW9tQlcwQkR2d09qZ0JaaEFkYzc5dzNNSEUyM2hFQnBFMl9yMXp0a1JiN3pMRFBnODUzb0NmU0VwYl9DYzV3MFMxY1BaOHNlZ3k0MFpOM21CRjc5bjNadW5fV1VxN0lLTTM4U0J1Ni03LWRjQm9GeG9KelZHX21mcVU?oc=5\" target=\"_blank\">North Korea pitches Mount Pa",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOXRvVW9tQlcwQkR2d09qZ0JaaEFkYzc5dzNNSEUyM2hFQnBFMl9yMXp0a1JiN3pMRFBnODUzb0NmU0VwYl9DYzV3MFMxY1BaOHNlZ3k0MFpOM21CRjc5bjNadW5fV1VxN0lLTTM4U0J1Ni03LWRjQm9GeG9KelZHX21mcVU?oc=5",
       "score": 54.0,
       "sources": [
         "google_news"
@@ -182,11 +218,11 @@
       "source_count": 1,
       "niche": "travel",
       "region": "AU",
-      "first_seen": "2026-12-28T06:03:17+00:00",
+      "first_seen": "2026-12-28T16:24:52+00:00",
       "raw_samples": [
         {
-          "published": "Sun, 27 Dec 2026 19:16:26 GMT",
-          "source": "BBC"
+          "published": "Mon, 28 Dec 2026 14:01:36 GMT",
+          "source": "데일리NK"
         }
       ]
     },
@@ -202,7 +238,7 @@
       "source_count": 1,
       "niche": "travel",
       "region": "AU",
-      "first_seen": "2026-12-28T06:03:17+00:00",
+      "first_seen": "2026-12-28T16:24:52+00:00",
       "raw_samples": [
         {
           "published": "Mon, 28 Dec 2026 06:00:04 GMT",
@@ -211,30 +247,22 @@
       ]
     },
     {
-      "id": "0616ebd799e5",
-      "title": "Plan ahead: The best time to visit each of Australia’s favourite destinations - The Age",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSEg5WWJMUzE2SUNkM3dZa216OTdzOF9fTlk2MWh5UXBlTVVqM0NzWERtQ2hkVFpSbnhud3U2M3poeEVoaThock5RakZiRWZXR2EyVTBnQloySEpjTTFUcU5Rem1vUXhGWkxHcl93NjNpNkpoUGJFLXB5MkNja0dtTE9udU81b2RqMGd4MTQ2cVNBdDRnalNtZW5vajN6ekpFOS1pM2FlZ1doSH",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSEg5WWJMUzE2SUNkM3dZa216OTdzOF9fTlk2MWh5UXBlTVVqM0NzWERtQ2hkVFpSbnhud3U2M3poeEVoaThock5RakZiRWZXR2EyVTBnQloySEpjTTFUcU5Rem1vUXhGWkxHcl93NjNpNkpoUGJFLXB5MkNja0dtTE9udU81b2RqMGd4MTQ2cVNBdDRnalNtZW5vajN6ekpFOS1pM2FlZ1doSHcxczB1M1ZYZElIMVVVVUhlakotbTBOcUVrTGlDYU10VUJ5VVVxWG16R2dLVlZLLXdpSUE5ZlZaS204TUU?oc=5",
-      "score": 48.0,
+      "id": "119bacc9d809",
+      "title": "Powerful storm poised to hit US east coast amid busy holiday travel season - The Guardian",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNOW8xUUl1SXQtWDJuTFMyVHJnWW5rcENjak80UlJlWm8zc0l4UzJ0ajhIdkFXZW5mNWdqQnhSOE1JQTEzT2JCVjg4Q18zWlBnNlo5ckMwWG5EZmg5UUtEVDloS3FESkZoTUtubXR5RWdGV1dSZ0RTR3JpOEVkUHd4SUlLaGVaQzZuOGxJYjYzZU05N3ZS?oc=5\" target=\"_blank\">Powerfu",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOW8xUUl1SXQtWDJuTFMyVHJnWW5rcENjak80UlJlWm8zc0l4UzJ0ajhIdkFXZW5mNWdqQnhSOE1JQTEzT2JCVjg4Q18zWlBnNlo5ckMwWG5EZmg5UUtEVDloS3FESkZoTUtubXR5RWdGV1dSZ0RTR3JpOEVkUHd4SUlLaGVaQzZuOGxJYjYzZU05N3ZS?oc=5",
+      "score": 46.8,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "travel",
       "region": "AU",
-      "first_seen": "2026-12-28T06:03:17+00:00",
+      "first_seen": "2026-12-28T16:24:52+00:00",
       "raw_samples": [
         {
-          "published": "Sun, 27 Dec 2026 18:00:00 GMT",
-          "source": "The Age"
-        },
-        {
-          "published": "Sun, 27 Dec 2026 18:00:00 GMT",
-          "source": "Brisbane Times"
-        },
-        {
-          "published": "Sun, 27 Dec 2026 18:00:00 GMT",
-          "source": "SMH.com.au"
+          "published": "Sun, 27 Dec 2026 20:55:00 GMT",
+          "source": "The Guardian"
         }
       ]
     },
@@ -243,26 +271,6 @@
       "title": "Unlikely NSW beach town named among world's hottest travel destinations for 2027 - 7NEWS",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOeEhzSng2MzBlbUpzUmJTWG5jU0ZfMmNKR25udzlodnJoU2pWY0NuZTdxZ3NZUzFhcl9HdUxwcWp1a1cwdEtGTDdHVUlVOE1LakpHbS1DbXVPekJ0VURuQXZBY3FrUGZDNzRHSG0wSzBsTjlhRWFweF9wbV9UUWU4cC0zc0FWUHpLRWtKcGtIbUhZcDJvWG5iTVB2aElpblFfS0dPRFNfc0I5OD",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeEhzSng2MzBlbUpzUmJTWG5jU0ZfMmNKR25udzlodnJoU2pWY0NuZTdxZ3NZUzFhcl9HdUxwcWp1a1cwdEtGTDdHVUlVOE1LakpHbS1DbXVPekJ0VURuQXZBY3FrUGZDNzRHSG0wSzBsTjlhRWFweF9wbV9UUWU4cC0zc0FWUHpLRWtKcGtIbUhZcDJvWG5iTVB2aElpblFfS0dPRFNfc0I5ODJOeG1uc0ZzeW81WEpDRWfSAb8BQVVfeXFMTTY2SEZuMTZtdFpKQW1lZ19RVDBXN1hNZF9pR0xmOHV2TkhSb09ReFU3WEdHa1NNeWctSUwxUk1wVVREWlRqZzNrR3pWSlZITWVxWnVZWnc3enVLdm1zVEpkblNmMTlSbjZla3VhdVVtSkZOQlNUOTMzTDlxb0NyOHNVYmt3Z2dTN2tLZ1dVdk1ZWVhleXRoRzBVNGhPY3dQVnRtcG0zNnFwNDBPNWMtOWxEQ1FwMXo4Wjd3dkNoSEU?oc=5",
-      "score": 46.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "AU",
-      "first_seen": "2026-12-28T06:03:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Sat, 26 Dec 2026 22:14:00 GMT",
-          "source": "7NEWS"
-        }
-      ]
-    },
-    {
-      "id": "e54f76bce406",
-      "title": "China's JD Health, Ant Health, Trip.Com Expand Inbound Medical Tourism Services - Yicai Global",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNd2ZYczBuUEFQejlGbk5qcEt1WmtNa1hUYVhuLUR5SDY5SVZEWWtKMmJhb2tydktmT0E3Y2RqdUwyRFZqcEtCQ0JCd1JrVGg1YjYzYTM4UFc3QS1rakNic1ZBUjQ5bnBCaXl0MzV4VWQ2SkZQa25TbFZQRzRDNmNkNnFJdHpaRDdpdUVxWV8tcFVHeXlYUzhlYkRHVk5lNmgxNFlYNUFEZGJRbj",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd2ZYczBuUEFQejlGbk5qcEt1WmtNa1hUYVhuLUR5SDY5SVZEWWtKMmJhb2tydktmT0E3Y2RqdUwyRFZqcEtCQ0JCd1JrVGg1YjYzYTM4UFc3QS1rakNic1ZBUjQ5bnBCaXl0MzV4VWQ2SkZQa25TbFZQRzRDNmNkNnFJdHpaRDdpdUVxWV8tcFVHeXlYUzhlYkRHVk5lNmgxNFlYNUFEZGJRbjRI?oc=5",
       "score": 43.2,
       "sources": [
         "google_news"
@@ -270,19 +278,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "AU",
-      "first_seen": "2026-12-28T06:03:17+00:00",
+      "first_seen": "2026-12-28T16:24:52+00:00",
       "raw_samples": [
         {
-          "published": "Mon, 28 Dec 2026 05:23:01 GMT",
-          "source": "Yicai Global"
+          "published": "Sat, 26 Dec 2026 22:20:29 GMT",
+          "source": "7NEWS"
         }
       ]
     },
     {
-      "id": "cbe105d7802b",
-      "title": "Researchers say COVID-19 permanently changed Micronesian tourism - ABC News & Headlines – Australian Broadcasting Corporation",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPY1hsWFZSZTlvU0NzV0FNc3llV3gxV2xJSlhYUzdBeDJDcDJFTm1MU0lhb0dVY0Zib1l1bXQ4anIwcThpTjlnS2hqTzFiTUtULTJfMDlRYXEwcDRFcDVKVUdkYUJ1UXZkSnQxc0VranU1MmY1bTJfVm1WSjZPQXBpN0RLbkFNc2s?oc=5\" target=\"_blank\">Researchers say COVID-19",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY1hsWFZSZTlvU0NzV0FNc3llV3gxV2xJSlhYUzdBeDJDcDJFTm1MU0lhb0dVY0Zib1l1bXQ4anIwcThpTjlnS2hqTzFiTUtULTJfMDlRYXEwcDRFcDVKVUdkYUJ1UXZkSnQxc0VranU1MmY1bTJfVm1WSjZPQXBpN0RLbkFNc2s?oc=5",
+      "id": "16dc3c9fa080",
+      "title": "Thousands of travellers’ personal data fall into scammers’ hands – Latvian travel agency warns customers - Baltic News Network",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNelFXZlAybkxpbzFTT1hUVTliZDh6MTJMU3NtSG9ta1lydGtfR2djWjh0SWdlcnBVdlloSWp0REduWF81Qnl1VmhZZWx6UjlOcjl2Vl91bDZDMDdCY0N0TVV1Z3dhaXdMYUU1WkxLa1dsVTl6alNNOGJtUk9BQ0gyVHRBei1GTW03Mjk4blJERFZYUXJtU3g4RkxTSk13MjBBdWYxWWxHbXd4UW",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNelFXZlAybkxpbzFTT1hUVTliZDh6MTJMU3NtSG9ta1lydGtfR2djWjh0SWdlcnBVdlloSWp0REduWF81Qnl1VmhZZWx6UjlOcjl2Vl91bDZDMDdCY0N0TVV1Z3dhaXdMYUU1WkxLa1dsVTl6alNNOGJtUk9BQ0gyVHRBei1GTW03Mjk4blJERFZYUXJtU3g4RkxTSk13MjBBdWYxWWxHbXd4UW9vbW5JdXV1NGE0WXpUcXUtRlVoQmprME0zTko3OTY1SDZKOG42TXc?oc=5",
       "score": 36.0,
       "sources": [
         "google_news"
@@ -290,10 +298,74 @@
       "source_count": 1,
       "niche": "travel",
       "region": "AU",
-      "first_seen": "2026-12-28T06:03:17+00:00",
+      "first_seen": "2026-12-28T16:24:52+00:00",
       "raw_samples": [
         {
-          "published": "Sun, 27 Dec 2026 20:00:00 GMT",
+          "published": "Mon, 28 Dec 2026 15:03:26 GMT",
+          "source": "Baltic News Network"
+        }
+      ]
+    },
+    {
+      "id": "0616ebd799e5",
+      "title": "Plan ahead: The best time to visit each of Australia’s favourite destinations - The Age",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSEg5WWJMUzE2SUNkM3dZa216OTdzOF9fTlk2MWh5UXBlTVVqM0NzWERtQ2hkVFpSbnhud3U2M3poeEVoaThock5RakZiRWZXR2EyVTBnQloySEpjTTFUcU5Rem1vUXhGWkxHcl93NjNpNkpoUGJFLXB5MkNja0dtTE9udU81b2RqMGd4MTQ2cVNBdDRnalNtZW5vajN6ekpFOS1pM2FlZ1doSH",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSEg5WWJMUzE2SUNkM3dZa216OTdzOF9fTlk2MWh5UXBlTVVqM0NzWERtQ2hkVFpSbnhud3U2M3poeEVoaThock5RakZiRWZXR2EyVTBnQloySEpjTTFUcU5Rem1vUXhGWkxHcl93NjNpNkpoUGJFLXB5MkNja0dtTE9udU81b2RqMGd4MTQ2cVNBdDRnalNtZW5vajN6ekpFOS1pM2FlZ1doSHcxczB1M1ZYZElIMVVVVUhlakotbTBOcUVrTGlDYU10VUJ5VVVxWG16R2dLVlZLLXdpSUE5ZlZaS204TUU?oc=5",
+      "score": 34.2,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "AU",
+      "first_seen": "2026-12-28T16:24:52+00:00",
+      "raw_samples": [
+        {
+          "published": "Sun, 27 Dec 2026 18:00:00 GMT",
+          "source": "The Age"
+        },
+        {
+          "published": "Sun, 27 Dec 2026 18:00:00 GMT",
+          "source": "SMH.com.au"
+        }
+      ]
+    },
+    {
+      "id": "fa6c3ddd70a9",
+      "title": "High prices and air connectivity challenge Goa tourism - TravelMole",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IOWduTzBzWV9pMVZrcGV2R3NCckliTjVxdnk0VjdNV1ZTLXdKYVYyVHJGSm5LRjBsd01xcVNDWXJOZGsyY05paURWeXBPMHdpQjA3ZmlVX3RJUDR4bjVN?oc=5\" target=\"_blank\">High prices and air connectivity challenge Goa tourism</a>&nbsp;&nbsp;<font col",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IOWduTzBzWV9pMVZrcGV2R3NCckliTjVxdnk0VjdNV1ZTLXdKYVYyVHJGSm5LRjBsd01xcVNDWXJOZGsyY05paURWeXBPMHdpQjA3ZmlVX3RJUDR4bjVN?oc=5",
+      "score": 32.4,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "AU",
+      "first_seen": "2026-12-28T16:24:52+00:00",
+      "raw_samples": [
+        {
+          "published": "Mon, 28 Dec 2026 06:08:49 GMT",
+          "source": "TravelMole"
+        }
+      ]
+    },
+    {
+      "id": "dc93ed385296",
+      "title": "'Zero trust': Family loses $7k after Booking.com scam - ABC News & Headlines – Australian Broadcasting Corporation",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQV0JFcnBTRmkxQ0MxeHRNMHNLZHlibnJCR1dlR0piQ1R5OV9CcHJnZ1FrQjBRV1BhcDR1anRsQ21UelZXYXFxdlN5SmVFUUZKdU00LS1GcHpueVFNVjFHZV9tUlkxRXdfcjFFYUt2STdrQk1FZXZEcll4WFc4ZHh5TEhDR25ESDJxRUFGazEtU3hNWE5DQURz?oc=5\" target=\"_blank\">'Ze",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV0JFcnBTRmkxQ0MxeHRNMHNLZHlibnJCR1dlR0piQ1R5OV9CcHJnZ1FrQjBRV1BhcDR1anRsQ21UelZXYXFxdlN5SmVFUUZKdU00LS1GcHpueVFNVjFHZV9tUlkxRXdfcjFFYUt2STdrQk1FZXZEcll4WFc4ZHh5TEhDR25ESDJxRUFGazEtU3hNWE5DQURz?oc=5",
+      "score": 25.2,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "AU",
+      "first_seen": "2026-12-28T16:24:52+00:00",
+      "raw_samples": [
+        {
+          "published": "Sat, 26 Dec 2026 18:42:33 GMT",
           "source": "ABC News & Headlines – Australian Broadcasting Corporation"
         }
       ]
@@ -303,46 +375,6 @@
       "title": "Partnered, retired, and still judged for travelling solo - ABC News & Headlines – Australian Broadcasting Corporation",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOLTVGVEg3VFFmcXIyZGhCb1NFNXJVYllCQkszQjlkN0l2SENhem95eXA1NkhOcFJ2VmppdmM3SXpNM1VlOU9jQ1llcGxrVm1mLVBKczRaUUtua1UzdzF0Ny12VEFUYUdxTmhNVWlScjcyTzBuT3pZcUd5ZHpvM2IxSFR4SnhLY3k2NjBYQXRsRVBoUDNPRWFZMQ?oc=5\" target=\"_blank\">P",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLTVGVEg3VFFmcXIyZGhCb1NFNXJVYllCQkszQjlkN0l2SENhem95eXA1NkhOcFJ2VmppdmM3SXpNM1VlOU9jQ1llcGxrVm1mLVBKczRaUUtua1UzdzF0Ny12VEFUYUdxTmhNVWlScjcyTzBuT3pZcUd5ZHpvM2IxSFR4SnhLY3k2NjBYQXRsRVBoUDNPRWFZMQ?oc=5",
-      "score": 28.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "AU",
-      "first_seen": "2026-12-28T06:03:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Sat, 26 Dec 2026 18:52:40 GMT",
-          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-        }
-      ]
-    },
-    {
-      "id": "4cd97e0646c5",
-      "title": "What two years in Latin America taught me about staying safe - SMH.com.au",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQNVc5cVpseU1pa29pOHl5TTJyWGxnSDcycU9iQVBZb0lfYXJzVzlVeUVQRFlCcGMwbGxoZC1ERG1QcVhfTFBaUU5wVDNLWW05NURLdEVHTVBFcDdxR2R0WFhfa3Zvc1M1TjdHa3N4SWZkdkw5SzBLbkVNTFRDdG1LQS16VUxLNkdBSXpIdkgwb2cyMlBBbUpKZmtoWHdKVTZwTkhOTnQ2UjdhWW",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNVc5cVpseU1pa29pOHl5TTJyWGxnSDcycU9iQVBZb0lfYXJzVzlVeUVQRFlCcGMwbGxoZC1ERG1QcVhfTFBaUU5wVDNLWW05NURLdEVHTVBFcDdxR2R0WFhfa3Zvc1M1TjdHa3N4SWZkdkw5SzBLbkVNTFRDdG1LQS16VUxLNkdBSXpIdkgwb2cyMlBBbUpKZmtoWHdKVTZwTkhOTnQ2UjdhWWtKSTZpZ3dLV25IMnpVdDVraFNyTV9Sck9KM2NsQTEzS3RJZw?oc=5",
-      "score": 25.2,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "AU",
-      "first_seen": "2026-12-28T06:03:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Sun, 27 Dec 2026 18:00:00 GMT",
-          "source": "SMH.com.au"
-        }
-      ]
-    },
-    {
-      "id": "ae79879bdcb1",
-      "title": "The island that is 'the nearest thing to utopia' is at a turning point - ABC News & Headlines – Australian Broadcasting Corporation",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDEydEdVWHRUcEhZNVE3V2pJQ25UVlczX1VFRWJpcE5sNEUxRWk5WmdodTBXbW9HMTFaVEZQSzBYNUJFcjg4XzdYYjVqcWVVZ1dfQzJWU0hUcnI2dUZJZUpNa2F1eWJwNDhKR3J1bGRucWpKdFkyODlnYTNNSnYyVGNtbEF3ZmptYS1iWTRFekRRdHd1cDE0?oc=5\" target=\"_blank\">The",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDEydEdVWHRUcEhZNVE3V2pJQ25UVlczX1VFRWJpcE5sNEUxRWk5WmdodTBXbW9HMTFaVEZQSzBYNUJFcjg4XzdYYjVqcWVVZ1dfQzJWU0hUcnI2dUZJZUpNa2F1eWJwNDhKR3J1bGRucWpKdFkyODlnYTNNSnYyVGNtbEF3ZmptYS1iWTRFekRRdHd1cDE0?oc=5",
       "score": 21.6,
       "sources": [
         "google_news"
@@ -350,10 +382,10 @@
       "source_count": 1,
       "niche": "travel",
       "region": "AU",
-      "first_seen": "2026-12-28T06:03:17+00:00",
+      "first_seen": "2026-12-28T16:24:52+00:00",
       "raw_samples": [
         {
-          "published": "Sun, 27 Dec 2026 23:37:50 GMT",
+          "published": "Sat, 26 Dec 2026 18:52:40 GMT",
           "source": "ABC News & Headlines – Australian Broadcasting Corporation"
         }
       ]
