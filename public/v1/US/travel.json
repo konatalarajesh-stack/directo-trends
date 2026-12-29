@@ -2,15 +2,15 @@
   "schema_version": 1,
   "niche": "travel",
   "region": "US",
-  "generated_at": "2026-12-28T16:33:44+00:00",
+  "generated_at": "2026-12-29T01:55:22+00:00",
   "cache_ttl_hours": 6,
-  "count": 20,
+  "count": 19,
   "trends": [
     {
-      "id": "cf61e36f8a8c",
-      "title": "Travel pay claims move to VA.gov and VA app in spring 2027 - VA News (.gov)",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5ONi01TlJEaklfcnZka3duZ2ljVHd6c1F2S0JHQ0JNQ2NXb0hCT0c5UlZ3TnFBNUJyOWFkWTFObHdRenkzREJZbW9EbUVEMzFvdWF6c3JoeDZhZjdoRnJnUlM3WVRILUlRakNBTllLcw?oc=5\" target=\"_blank\">Travel pay claims move to VA.gov and VA app in spring 202",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ONi01TlJEaklfcnZka3duZ2ljVHd6c1F2S0JHQ0JNQ2NXb0hCT0c5UlZ3TnFBNUJyOWFkWTFObHdRenkzREJZbW9EbUVEMzFvdWF6c3JoeDZhZjdoRnJnUlM3WVRILUlRakNBTllLcw?oc=5",
+      "id": "bf02efbbe34c",
+      "title": "Do not travel in parts of Virginia Monday morning - Virginia Department of Transportation (.gov)",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQRmxnOTU0Z0k4XzdZZDFjam1IaDlzdFZSQi03cU9kOG9GQnZjWU5KR0s1MXY5VnhYUHdrNzhZcXRnNDF6bWhXTjJyQ205MU5QVWlVNklxazkyRksxM1VCdUVYQXRfRFFwLU5YLUxEeFhmbF9rM2FSR0dCd21veURiXzJNWGR0ZkJ3bTlSM1pETExsRjZVbGxWZTMydjExSkRsc2NxT2tic3A0ZG",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRmxnOTU0Z0k4XzdZZDFjam1IaDlzdFZSQi03cU9kOG9GQnZjWU5KR0s1MXY5VnhYUHdrNzhZcXRnNDF6bWhXTjJyQ205MU5QVWlVNklxazkyRksxM1VCdUVYQXRfRFFwLU5YLUxEeFhmbF9rM2FSR0dCd21veURiXzJNWGR0ZkJ3bTlSM1pETExsRjZVbGxWZTMydjExSkRsc2NxT2tic3A0ZGt5cFl3?oc=5",
       "score": 90.0,
       "sources": [
         "google_news"
@@ -18,7 +18,67 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-28T16:24:49+00:00",
+      "first_seen": "2026-12-29T01:46:34+00:00",
+      "raw_samples": [
+        {
+          "published": "Mon, 28 Dec 2026 12:50:22 GMT",
+          "source": "Virginia Department of Transportation (.gov)"
+        }
+      ]
+    },
+    {
+      "id": "408e8b80862c",
+      "title": "Christmas travel weather tracker maps: Snow, delays and more - The Weather Channel",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQUNOUkNJUmM4T2wwMjMzcFIwNnJFT2lmckZYLVhMSDlTblVVTU5ac3dZZTE4UElUeW1GS1RjTzN4dHFWb1licFFJRUNzNDJMN1k5N1NwUmpRV0lnOHp2bnhqSlBUUFU5MW5id0ptZG9yT1VEcDh3bHpFWkh3UVV4UG40WHppQm5DXzBR?oc=5\" target=\"_blank\">Christmas travel we",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQUNOUkNJUmM4T2wwMjMzcFIwNnJFT2lmckZYLVhMSDlTblVVTU5ac3dZZTE4UElUeW1GS1RjTzN4dHFWb1licFFJRUNzNDJMN1k5N1NwUmpRV0lnOHp2bnhqSlBUUFU5MW5id0ptZG9yT1VEcDh3bHpFWkh3UVV4UG40WHppQm5DXzBR?oc=5",
+      "score": 86.4,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-29T01:46:34+00:00",
+      "raw_samples": [
+        {
+          "published": "Mon, 28 Dec 2026 22:00:00 GMT",
+          "source": "The Weather Channel"
+        }
+      ]
+    },
+    {
+      "id": "0ebcb5b67486",
+      "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover - CNBC",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPV3FfLUdSR1djcU45YnlVRlhESTFZd0I0a3dpX0RScXNCdkdZUWoydzFGOFl2dkZ6UzlPVENfNWhFSTFMLTM2c0RYQ1c0RTkzYWpxeGdPT1pzcGotVTRyTXYzRHlhaDZvSHJFS2cxY2JGUVhTYlJORlJ5Y2xHNTBjQldQTnFxWjlSUjNFR3FB0gGTAUFVX3lxTE8yWGZYYzdCRGt0dG5FN0hRMW",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV3FfLUdSR1djcU45YnlVRlhESTFZd0I0a3dpX0RScXNCdkdZUWoydzFGOFl2dkZ6UzlPVENfNWhFSTFMLTM2c0RYQ1c0RTkzYWpxeGdPT1pzcGotVTRyTXYzRHlhaDZvSHJFS2cxY2JGUVhTYlJORlJ5Y2xHNTBjQldQTnFxWjlSUjNFR3FB0gGTAUFVX3lxTE8yWGZYYzdCRGt0dG5FN0hRMWtvZ05mTTdJUnF6TjF3d0NrOUNPdlc5dUMzZUQ4UFFONnMwbHVMN3d2eEkwUFlEQVlRMXdkWVhJbW5TSE1vM0g5aklxYjFRQmpQTmxQYnU1Qm1OQ3RBVmlLem5CR1hWX2FRX1RsZ0pMNVpwTklwa01lQXZxclRRTzFsaw?oc=5",
+      "score": 82.8,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-29T01:46:34+00:00",
+      "raw_samples": [
+        {
+          "published": "Mon, 28 Dec 2026 19:49:20 GMT",
+          "source": "CNBC"
+        }
+      ]
+    },
+    {
+      "id": "cf61e36f8a8c",
+      "title": "Travel pay claims move to VA.gov and VA app in spring 2027 - VA News (.gov)",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5ONi01TlJEaklfcnZka3duZ2ljVHd6c1F2S0JHQ0JNQ2NXb0hCT0c5UlZ3TnFBNUJyOWFkWTFObHdRenkzREJZbW9EbUVEMzFvdWF6c3JoeDZhZjdoRnJnUlM3WVRILUlRakNBTllLcw?oc=5\" target=\"_blank\">Travel pay claims move to VA.gov and VA app in spring 202",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ONi01TlJEaklfcnZka3duZ2ljVHd6c1F2S0JHQ0JNQ2NXb0hCT0c5UlZ3TnFBNUJyOWFkWTFObHdRenkzREJZbW9EbUVEMzFvdWF6c3JoeDZhZjdoRnJnUlM3WVRILUlRakNBTllLcw?oc=5",
+      "score": 79.2,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-29T01:46:34+00:00",
       "raw_samples": [
         {
           "published": "Mon, 28 Dec 2026 15:30:00 GMT",
@@ -27,38 +87,18 @@
       ]
     },
     {
-      "id": "58b22835b818",
-      "title": "Nor'easter bringing snow, rain and gusty winds could cause a holiday travel headache. Maps show its track. - CBS News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPVnVlMGdobXluTlUzdDFMLURCdjc5ODgxOU5QOEN5TnRITUR3bl9wUTg3TUY1cnFXTW0zbmVPWTIwbU5TUVJhanZzWVZkOXVuc0lzRjRUaVYzUzhmTUM5bk90WGdLa2RJeFhTemp5emVhWXdHeDltdll5c3RYam1SX2RuWGdLUTJYTFU4b0JTTmxzWFE?oc=5\" target=\"_blank\">Nor'east",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVnVlMGdobXluTlUzdDFMLURCdjc5ODgxOU5QOEN5TnRITUR3bl9wUTg3TUY1cnFXTW0zbmVPWTIwbU5TUVJhanZzWVZkOXVuc0lzRjRUaVYzUzhmTUM5bk90WGdLa2RJeFhTemp5emVhWXdHeDltdll5c3RYam1SX2RuWGdLUTJYTFU4b0JTTmxzWFE?oc=5",
-      "score": 86.4,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-28T16:24:49+00:00",
-      "raw_samples": [
-        {
-          "published": "Mon, 28 Dec 2026 14:11:07 GMT",
-          "source": "CBS News"
-        }
-      ]
-    },
-    {
       "id": "166937543a32",
       "title": "These 4 Ridiculous Travel Trends Might Actually Make Your Next Vacation Better - Fodors Travel Guide",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNdzZhdVdGSGZDc3FlZ3hscGowWHJHOUhrWjVfX00yRFJ4WkFWbHJGSXcyRUlkek5QNjRxMEd0V3BvZ0dTUmozVkJhaGJxWEdqbmJ0LUJkT2dWMm1OZ29qLXl0RlNiT2R6MUxSSzVzWUl1SUJrTVR5bTZueFc1Q21kVUpLZE51RTdNa2JXS3YzTlcwSk5maDZ3?oc=5\" target=\"_blank\">The",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdzZhdVdGSGZDc3FlZ3hscGowWHJHOUhrWjVfX00yRFJ4WkFWbHJGSXcyRUlkek5QNjRxMEd0V3BvZ0dTUmozVkJhaGJxWEdqbmJ0LUJkT2dWMm1OZ29qLXl0RlNiT2R6MUxSSzVzWUl1SUJrTVR5bTZueFc1Q21kVUpLZE51RTdNa2JXS3YzTlcwSk5maDZ3?oc=5",
-      "score": 82.8,
+      "score": 75.6,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-28T16:24:49+00:00",
+      "first_seen": "2026-12-29T01:46:34+00:00",
       "raw_samples": [
         {
           "published": "Mon, 28 Dec 2026 12:00:38 GMT",
@@ -67,22 +107,22 @@
       ]
     },
     {
-      "id": "83abb4757e38",
-      "title": "Nor'easter delays travel as millions head home after Christmas - NPR",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSktVdWJUYzZPUVlQcDgxcEJYbXJNYU85MjAza0M2RWxXUHo3Uml6Qy13XzM4a0FsXzEzTGIxdTVaSUdNZnlfemtQa00zU3ozY1Q3UjBOTGdmVGVFX2Z1bkw4VGpUYWNxQzBfS3NlYWhJQURROTBCQWR4LVR4enlRaGtwZkNDcTRURWtLanZmZjJUaXJZRVFZS3lIcHJwUER5ZDhiSUR5WXVOUQ",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSktVdWJUYzZPUVlQcDgxcEJYbXJNYU85MjAza0M2RWxXUHo3Uml6Qy13XzM4a0FsXzEzTGIxdTVaSUdNZnlfemtQa00zU3ozY1Q3UjBOTGdmVGVFX2Z1bkw4VGpUYWNxQzBfS3NlYWhJQURROTBCQWR4LVR4enlRaGtwZkNDcTRURWtLanZmZjJUaXJZRVFZS3lIcHJwUER5ZDhiSUR5WXVOUQ?oc=5",
-      "score": 79.2,
+      "id": "22060fd6bd88",
+      "title": "[Breaking] Will the U.S. Strike on Cuba Affect Your Caribbean Travel Plans? What Travelers Need To Know - Upgraded Points",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9LYlZQdVY5b3JSdUNEYl9ucnFhN25UOGM0aF9ycmJ4Wm5aNUVsYkZMLUh6ay01RlhQMVctU1QxVGltZ2hiQllnbVY5cmNtdXNMMkxwOEY5VHQzS2Q4aFhsajJZNmNURWxtYUpfdGtjOWhfQQ?oc=5\" target=\"_blank\">[Breaking] Will the U.S. Strike on Cuba Affect Your C",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LYlZQdVY5b3JSdUNEYl9ucnFhN25UOGM0aF9ycmJ4Wm5aNUVsYkZMLUh6ay01RlhQMVctU1QxVGltZ2hiQllnbVY5cmNtdXNMMkxwOEY5VHQzS2Q4aFhsajJZNmNURWxtYUpfdGtjOWhfQQ?oc=5",
+      "score": 72.0,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-28T16:24:49+00:00",
+      "first_seen": "2026-12-29T01:46:34+00:00",
       "raw_samples": [
         {
-          "published": "Mon, 28 Dec 2026 11:50:08 GMT",
-          "source": "NPR"
+          "published": "Tue, 29 Dec 2026 01:18:30 GMT",
+          "source": "Upgraded Points"
         }
       ]
     },
@@ -91,46 +131,6 @@
       "title": "Is it safe to travel to Cuba? Flights, cruises and US Embassy warning - The Palm Beach Post",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPMGhZOS0weW01RW95ZVBaVjNEdkRXMjdBelBzNXNVU0h0R0swaXUtbHRqeU9LYlZ1ak90NHE3ZlBvRUh6STNUeW1ZaUpCeG5MdVZIcEE1c20xVGtkcF9DQWRvcExHUmpaem50eVpPSmdReTRNdXpoZ1JjeUpYSjdwcXRZcWE1b3lOb1ZTeHNVQkUweUI4MnZ4c1BqQ0NIME8tSXIwaFJXTWtpSH",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMGhZOS0weW01RW95ZVBaVjNEdkRXMjdBelBzNXNVU0h0R0swaXUtbHRqeU9LYlZ1ak90NHE3ZlBvRUh6STNUeW1ZaUpCeG5MdVZIcEE1c20xVGtkcF9DQWRvcExHUmpaem50eVpPSmdReTRNdXpoZ1JjeUpYSjdwcXRZcWE1b3lOb1ZTeHNVQkUweUI4MnZ4c1BqQ0NIME8tSXIwaFJXTWtpSHpNMFNGRFBhbw?oc=5",
-      "score": 75.6,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-28T16:24:49+00:00",
-      "raw_samples": [
-        {
-          "published": "Mon, 28 Dec 2026 14:26:00 GMT",
-          "source": "The Palm Beach Post"
-        }
-      ]
-    },
-    {
-      "id": "b955465a0200",
-      "title": "Culpeper District | Mountain passes are snow-covered: travel is not recommended Monday morning - Virginia Department of Transportation (.gov)",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxOd1ZwOGVoMEpLYVV0bTdMeHdUdm9yWjlRSW1NbF9sZFM5SzU0RUpRYjdDcUduVGZ5YzZCeXlhdjR2cGRFUHlMY2t2dkNGNGcxa28zWjJCUUFaQ3lTX0ZDUUZES1BJc3E1SmFlN1dqeHBaRXVJZkJkNU5xVUlLRFhZajlNMFRZd2lmeWZ1Q1ItOW02TUJSbXhSd1NLWXVTcXEwb3NRczk3TXFrc1",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOd1ZwOGVoMEpLYVV0bTdMeHdUdm9yWjlRSW1NbF9sZFM5SzU0RUpRYjdDcUduVGZ5YzZCeXlhdjR2cGRFUHlMY2t2dkNGNGcxa28zWjJCUUFaQ3lTX0ZDUUZES1BJc3E1SmFlN1dqeHBaRXVJZkJkNU5xVUlLRFhZajlNMFRZd2lmeWZ1Q1ItOW02TUJSbXhSd1NLWXVTcXEwb3NRczk3TXFrc1l4OHdqTVFrMEk5UkNpR0NZWjZLd0xuTUNLWmF3NmJxbHktczM1ekRqbjNTTUZhdw?oc=5",
-      "score": 72.0,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-28T16:24:49+00:00",
-      "raw_samples": [
-        {
-          "published": "Mon, 28 Dec 2026 14:05:43 GMT",
-          "source": "Virginia Department of Transportation (.gov)"
-        }
-      ]
-    },
-    {
-      "id": "050198fb6374",
-      "title": "US Military Attacks Cuba: The Travel Impact - Travel Pulse",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOYmFqR0RLWlB6X3hxYjYzOFJEVEhucGdUMnpBbW1MMXIwWDRlNTdidjdvOFFqSDk3WDNCZG9MZmlub3VyM2lpNjM2akR5RnlIRVl1VE41WFpCeUJ1YmQ4am9mZUdsUlNVemFaVVV1c0llS2JvX1hkdnBiVzFrQXZKQ1RaRjB3dHZ0ZkViZVlsVzVmLVY3emNV?oc=5\" target=\"_blank\">US ",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYmFqR0RLWlB6X3hxYjYzOFJEVEhucGdUMnpBbW1MMXIwWDRlNTdidjdvOFFqSDk3WDNCZG9MZmlub3VyM2lpNjM2akR5RnlIRVl1VE41WFpCeUJ1YmQ4am9mZUdsUlNVemFaVVV1c0llS2JvX1hkdnBiVzFrQXZKQ1RaRjB3dHZ0ZkViZVlsVzVmLVY3emNV?oc=5",
       "score": 68.4,
       "sources": [
         "google_news"
@@ -138,151 +138,11 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-28T16:24:49+00:00",
+      "first_seen": "2026-12-29T01:46:34+00:00",
       "raw_samples": [
         {
-          "published": "Mon, 28 Dec 2026 12:53:00 GMT",
-          "source": "Travel Pulse"
-        }
-      ]
-    },
-    {
-      "id": "6a668f1b596d",
-      "title": "Breaking the Ice on Winter Travel Safety - Montana.gov",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9IT3JxX2tNbmUwMVZfeGQ0YU5vai1VNVE1TlYxcEt1V3k0X1hFMU1WZFU3UzBiMnZ2Sk1NTjlCRWJoT3FGVHdLU2ZVS2Y5ZGVzaTVoQlhSRzR0ak1ZU0VEc3QtaTNLX254dGxoOA?oc=5\" target=\"_blank\">Breaking the Ice on Winter Travel Safety</a>&nbsp;&nbsp;<font",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IT3JxX2tNbmUwMVZfeGQ0YU5vai1VNVE1TlYxcEt1V3k0X1hFMU1WZFU3UzBiMnZ2Sk1NTjlCRWJoT3FGVHdLU2ZVS2Y5ZGVzaTVoQlhSRzR0ak1ZU0VEc3QtaTNLX254dGxoOA?oc=5",
-      "score": 64.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-28T16:24:49+00:00",
-      "raw_samples": [
-        {
-          "published": "Mon, 28 Dec 2026 16:02:05 GMT",
-          "source": "Montana.gov"
-        }
-      ]
-    },
-    {
-      "id": "5ead7397fb89",
-      "title": "Our favorite golf resorts we visited in 2026 - GOLF.com",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFA3MEo5VHNfQ2c4UFVWLW1KV2lIVHh6a0RRM0E5cURTVWFCVVZKQktGWHVjeS1iV08wQUdYemw5c3JOSVp4d3hBU1BXV1ZfTzkyTjJra2RHM3RwMmprNDRjeDFLekpybkw4QW1N?oc=5\" target=\"_blank\">Our favorite golf resorts we visited in 2026</a>&nbsp;&nbsp;<fo",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3MEo5VHNfQ2c4UFVWLW1KV2lIVHh6a0RRM0E5cURTVWFCVVZKQktGWHVjeS1iV08wQUdYemw5c3JOSVp4d3hBU1BXV1ZfTzkyTjJra2RHM3RwMmprNDRjeDFLekpybkw4QW1N?oc=5",
-      "score": 61.2,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-28T16:24:49+00:00",
-      "raw_samples": [
-        {
-          "published": "Mon, 28 Dec 2026 13:55:24 GMT",
-          "source": "GOLF.com"
-        }
-      ]
-    },
-    {
-      "id": "f058fb499aa6",
-      "title": "I’m a travel advisor. Here are 6 things I do differently when planning my own vacations. - Yahoo",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxON3c4ZXlQQ1A1OVIwSlpuMXoyX0pQMkY3NkFuV1dOTkhOalNrQ3RtYzh1Z3ZOZDhON0xZMTlGdmJSMVVnMXhTWVR5cERxYmR4NVFsandMYTdGWTJWd280X2pMcTIyRm80Y3Nwa2R1WkM1V2VVUjRWc1E0ZElyWUt6dFFpQm5WczRLXzJIalQzbjZRal9PZGhzYg?oc=5\" target=\"_blank\">I",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON3c4ZXlQQ1A1OVIwSlpuMXoyX0pQMkY3NkFuV1dOTkhOalNrQ3RtYzh1Z3ZOZDhON0xZMTlGdmJSMVVnMXhTWVR5cERxYmR4NVFsandMYTdGWTJWd280X2pMcTIyRm80Y3Nwa2R1WkM1V2VVUjRWc1E0ZElyWUt6dFFpQm5WczRLXzJIalQzbjZRal9PZGhzYg?oc=5",
-      "score": 57.6,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-28T16:24:49+00:00",
-      "raw_samples": [
-        {
-          "published": "Mon, 28 Dec 2026 10:05:01 GMT",
-          "source": "Yahoo"
-        }
-      ]
-    },
-    {
-      "id": "f795609725d8",
-      "title": "U.S. strikes Cuba and nor’easter threatens year-end travel: Morning Rundown - NBC News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQelpqdVRkN25aemNCZExXaEV3SGpQb0xucGJRTnFDVC1yek94MElJMDdONFRJMjNDaVhhQWhwNENqOWFYeUhTY2IyUVRueUdVay1WcU1CcmxqV3ZjR0thR1VVYVlkYWcwbFRtTE43X01Xczk5elVhb3BXa0kzckVFaHZUTm1yTUVXOWxhRFlhbXprdHRtbEFWTHk1a096RmYyUzRUbXVkUjZESW",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQelpqdVRkN25aemNCZExXaEV3SGpQb0xucGJRTnFDVC1yek94MElJMDdONFRJMjNDaVhhQWhwNENqOWFYeUhTY2IyUVRueUdVay1WcU1CcmxqV3ZjR0thR1VVYVlkYWcwbFRtTE43X01Xczk5elVhb3BXa0kzckVFaHZUTm1yTUVXOWxhRFlhbXprdHRtbEFWTHk1a096RmYyUzRUbXVkUjZESWVXOGVOTWlnN2g?oc=5",
-      "score": 54.0,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-28T16:24:49+00:00",
-      "raw_samples": [
-        {
-          "published": "Mon, 28 Dec 2026 12:04:47 GMT",
-          "source": "NBC News"
-        }
-      ]
-    },
-    {
-      "id": "0300e7c97fb8",
-      "title": "I Have Good News and the Bad News About the Impending “Eclipse of the Century” - Outside Magazine",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQbUQweUxidF9jVDNrbjh3NTJySzJnNkxyd01TcVJhSGtoZVdBZnotLW9MSURHRzg3bHlJUzN2Q3F4bXk1X2llbFQza2hsUVF6N21FNjluVkJUSzFQUXptbGh4UG9uTkM3OXJrTm9fN2JzbXlNNjVraFpyako4X3VFN3plWDNjTEVCaVk1dHFqZVNrVGVabG5j?oc=5\" target=\"_blank\">I H",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbUQweUxidF9jVDNrbjh3NTJySzJnNkxyd01TcVJhSGtoZVdBZnotLW9MSURHRzg3bHlJUzN2Q3F4bXk1X2llbFQza2hsUVF6N21FNjluVkJUSzFQUXptbGh4UG9uTkM3OXJrTm9fN2JzbXlNNjVraFpyako4X3VFN3plWDNjTEVCaVk1dHFqZVNrVGVabG5j?oc=5",
-      "score": 50.4,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-28T16:24:49+00:00",
-      "raw_samples": [
-        {
-          "published": "Mon, 28 Dec 2026 10:07:51 GMT",
-          "source": "Outside Magazine"
-        }
-      ]
-    },
-    {
-      "id": "ef9d0eaf8ecd",
-      "title": "Busiest post-Christmas travel day hits Charlotte Douglas International Airport - WBTV",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNajJpSkRhUkY5NE5ibHFTaXlSTDF6MzZiekxpOWJHVTF6LS1mUFpHS2N1REdnMlBSV3VER3RPYWVkZWxNcnlmdXdnTGYybTlxRXVMRG55bXVTQ2JLNkJZbFQzeXFBZDVFbmhrd0otLW52b2dLaVUxSDJPcWczYXp2ZWhVVzJ3MlYyeUQzZ1IwQUdUdWpOeWZ4Q2xhODFNcVp4eC1UdGJoQ2FFcE",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNajJpSkRhUkY5NE5ibHFTaXlSTDF6MzZiekxpOWJHVTF6LS1mUFpHS2N1REdnMlBSV3VER3RPYWVkZWxNcnlmdXdnTGYybTlxRXVMRG55bXVTQ2JLNkJZbFQzeXFBZDVFbmhrd0otLW52b2dLaVUxSDJPcWczYXp2ZWhVVzJ3MlYyeUQzZ1IwQUdUdWpOeWZ4Q2xhODFNcVp4eC1UdGJoQ2FFcERCWEJnbg?oc=5",
-      "score": 46.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-28T16:24:49+00:00",
-      "raw_samples": [
-        {
-          "published": "Mon, 28 Dec 2026 12:05:00 GMT",
-          "source": "WBTV"
-        }
-      ]
-    },
-    {
-      "id": "7c1419a97f77",
-      "title": "The Destinations We’re Most Excited to Visit in 2027 - Condé Nast Traveler",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOZG9WRkk0bkZ6ZWJVVXlsbWRFMWE3ejBTZ3htclIzWGFyWGFVODVEdHVqcndrSUliZ2NSLTQ1eGE4WFR1bTFtUXVkRzhuSXM2dGl2SDRtdnV4SE5kRHdBYURTemo3MnRfSlhOVFJPbThpbVJQVE8yRjJ5NmRYajN0S19XcFhsRlBheXo0RA?oc=5\" target=\"_blank\">The Destinations ",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZG9WRkk0bkZ6ZWJVVXlsbWRFMWE3ejBTZ3htclIzWGFyWGFVODVEdHVqcndrSUliZ2NSLTQ1eGE4WFR1bTFtUXVkRzhuSXM2dGl2SDRtdnV4SE5kRHdBYURTemo3MnRfSlhOVFJPbThpbVJQVE8yRjJ5NmRYajN0S19XcFhsRlBheXo0RA?oc=5",
-      "score": 43.2,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "US",
-      "first_seen": "2026-12-28T16:24:49+00:00",
-      "raw_samples": [
-        {
-          "published": "Mon, 28 Dec 2026 12:00:00 GMT",
-          "source": "Condé Nast Traveler"
+          "published": "Mon, 28 Dec 2026 17:36:00 GMT",
+          "source": "The Palm Beach Post"
         }
       ]
     },
@@ -291,14 +151,14 @@
       "title": "Map Shows US Travel Warnings Around World For 2027 - Newsweek",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMDhtVEtyQy1peWFRUzZFR25fSkN0VzJfZTgtZElsWXFJWVUwZ3BrWDRhaGdfdWdiZV9qRzE5d0RNeFBjeTg4TnlURU5xaDdmQXJmRk83N2pfeU90TXJ3bV80WkJzN0wwSlhFX0pvZ0k1YVBEUFNlY1Jrejk4Z0M5UDdLSzlSSkpx?oc=5\" target=\"_blank\">Map Shows US Travel War",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMDhtVEtyQy1peWFRUzZFR25fSkN0VzJfZTgtZElsWXFJWVUwZ3BrWDRhaGdfdWdiZV9qRzE5d0RNeFBjeTg4TnlURU5xaDdmQXJmRk83N2pfeU90TXJ3bV80WkJzN0wwSlhFX0pvZ0k1YVBEUFNlY1Jrejk4Z0M5UDdLSzlSSkpx?oc=5",
-      "score": 39.6,
+      "score": 64.8,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-28T16:24:49+00:00",
+      "first_seen": "2026-12-29T01:46:34+00:00",
       "raw_samples": [
         {
           "published": "Mon, 28 Dec 2026 10:00:00 GMT",
@@ -307,10 +167,134 @@
       ]
     },
     {
-      "id": "cd363733bf16",
-      "title": "The most important air travel tip for Iowans is to get to the airport early - Radio Iowa",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPOUl6M3lGY3NxSWtmbDBXN0JJMUhldFNEellnRHBOSkVuUkp5TDd4SkkzLW9vZHNLeFNlazVCeVIzbk9qN2Q0b2laUXU1b0NTSDdWUEQ2OGRfVmc1SUNaR0gxeDhqSjlZYmZVeWdEMGxFTm93OXA2SXNpa1c3REhCZXp6UEJocXlWYmxCVDFFWkFEakhGWGp4RUhIMXRQeFVqUjlEWkswUklDMX",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOUl6M3lGY3NxSWtmbDBXN0JJMUhldFNEellnRHBOSkVuUkp5TDd4SkkzLW9vZHNLeFNlazVCeVIzbk9qN2Q0b2laUXU1b0NTSDdWUEQ2OGRfVmc1SUNaR0gxeDhqSjlZYmZVeWdEMGxFTm93OXA2SXNpa1c3REhCZXp6UEJocXlWYmxCVDFFWkFEakhGWGp4RUhIMXRQeFVqUjlEWkswUklDMXpVcmN3dkVtcw?oc=5",
+      "id": "9c5a53a692ba",
+      "title": "This 144-mile Drive Is One of North America’s Prettiest—With Small Towns, Mountain Views, and Access to 2 National Parks - Travel + Leisure",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBQenFVM1Rtb0I0WkM4X2x5ZTlsUnBVb0FoaVVoMmYyNEFubWdvU29iUHR6ekpmTFVJelV3QXJYd1dsRzhRTzFWcVdkZG0xajMtZk9nNlNkUm1uQU0zQzBPdGJQamZFNmhiRjdlUkpTX25WNjQ?oc=5\" target=\"_blank\">This 144-mile Drive Is One of North America’s Pretti",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQenFVM1Rtb0I0WkM4X2x5ZTlsUnBVb0FoaVVoMmYyNEFubWdvU29iUHR6ekpmTFVJelV3QXJYd1dsRzhRTzFWcVdkZG0xajMtZk9nNlNkUm1uQU0zQzBPdGJQamZFNmhiRjdlUkpTX25WNjQ?oc=5",
+      "score": 61.2,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-29T01:46:34+00:00",
+      "raw_samples": [
+        {
+          "published": "Mon, 28 Dec 2026 23:13:29 GMT",
+          "source": "Travel + Leisure"
+        }
+      ]
+    },
+    {
+      "id": "626b55778766",
+      "title": "Travel disruptions deepen in the Caribbean and beyond after the US attacks Cuba - ABC11 News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPUGRETDVwVlJHalE4UnUzVU5PM2ZZaXlEZXJYeDg3QzlwOGVTcGdEQmdVMFBpYlFoRTc1dkNqaUxEcGI1Mm12c0xRU0h5ZDFBZTFFeVZqRUo3dk96bUpEcElBRkNCWC1mZVJ6dnlzR0g1VzM3bEJLdUdnUENGSTllXzVDV0lKSUs2RnB6RXgyY3ZpaVlUeHhN?oc=5\" target=\"_blank\">Tra",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUGRETDVwVlJHalE4UnUzVU5PM2ZZaXlEZXJYeDg3QzlwOGVTcGdEQmdVMFBpYlFoRTc1dkNqaUxEcGI1Mm12c0xRU0h5ZDFBZTFFeVZqRUo3dk96bUpEcElBRkNCWC1mZVJ6dnlzR0g1VzM3bEJLdUdnUENGSTllXzVDV0lKSUs2RnB6RXgyY3ZpaVlUeHhN?oc=5",
+      "score": 57.6,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-29T01:46:34+00:00",
+      "raw_samples": [
+        {
+          "published": "Mon, 28 Dec 2026 17:59:48 GMT",
+          "source": "ABC11 News"
+        }
+      ]
+    },
+    {
+      "id": "a4efe9a690a1",
+      "title": "Snow disrupts deliveries, businesses and travel in Cave Spring - WSLS",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5sSmlJZ0JzcDRwTGRhUDRfS0RFVDh6TzQzZ2lVcUlDTDVMTS1ORkhiNnlVcmNOTlJ4NjFrcEgwZkJrdnRJdGd5M0lpRl95LW5fYWw0ZllmOXVMNWZ4Y3JXOG9sdHdvdktYWE4zZ3FLdlAxbzdtakI2Xw?oc=5\" target=\"_blank\">Snow disrupts deliveries, businesses and trav",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sSmlJZ0JzcDRwTGRhUDRfS0RFVDh6TzQzZ2lVcUlDTDVMTS1ORkhiNnlVcmNOTlJ4NjFrcEgwZkJrdnRJdGd5M0lpRl95LW5fYWw0ZllmOXVMNWZ4Y3JXOG9sdHdvdktYWE4zZ3FLdlAxbzdtakI2Xw?oc=5",
+      "score": 54.0,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-29T01:46:34+00:00",
+      "raw_samples": [
+        {
+          "published": "Mon, 28 Dec 2026 23:56:40 GMT",
+          "source": "WSLS"
+        }
+      ]
+    },
+    {
+      "id": "63e5a94f4bea",
+      "title": "Flight disruptions ripple across the Americas after US attack on Cuba - AP News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNVzlIQ3k4TThaZ1Y0dnhGX0dnNmJTT1hrTXliRWtfRndxY0pWeGZ2M004WkZ5ODhZT2ViNmh3MHJRcXpwZ2N6Qk9XTnhENEpUa3FrcGtqRTBNSnRKRlczcnBfaXZJMVNaTUxLZkZwbV94NHdMakpuTmJKd0FXT1lUSXZRRGlzWUh3NnRJVk1jbmozZDBPYXc?oc=5\" target=\"_blank\">Flig",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVzlIQ3k4TThaZ1Y0dnhGX0dnNmJTT1hrTXliRWtfRndxY0pWeGZ2M004WkZ5ODhZT2ViNmh3MHJRcXpwZ2N6Qk9XTnhENEpUa3FrcGtqRTBNSnRKRlczcnBfaXZJMVNaTUxLZkZwbV94NHdMakpuTmJKd0FXT1lUSXZRRGlzWUh3NnRJVk1jbmozZDBPYXc?oc=5",
+      "score": 48.6,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-29T01:46:34+00:00",
+      "raw_samples": [
+        {
+          "published": "Mon, 28 Dec 2026 23:52:00 GMT",
+          "source": "AP News"
+        },
+        {
+          "published": "Mon, 28 Dec 2026 19:54:35 GMT",
+          "source": "ABC News - Breaking News, Latest News and Videos"
+        }
+      ]
+    },
+    {
+      "id": "58b22835b818",
+      "title": "Nor'easter bringing snow, rain and gusty winds could cause a holiday travel headache. Maps show its track. - CBS News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPVnVlMGdobXluTlUzdDFMLURCdjc5ODgxOU5QOEN5TnRITUR3bl9wUTg3TUY1cnFXTW0zbmVPWTIwbU5TUVJhanZzWVZkOXVuc0lzRjRUaVYzUzhmTUM5bk90WGdLa2RJeFhTemp5emVhWXdHeDltdll5c3RYam1SX2RuWGdLUTJYTFU4b0JTTmxzWFE?oc=5\" target=\"_blank\">Nor'east",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVnVlMGdobXluTlUzdDFMLURCdjc5ODgxOU5QOEN5TnRITUR3bl9wUTg3TUY1cnFXTW0zbmVPWTIwbU5TUVJhanZzWVZkOXVuc0lzRjRUaVYzUzhmTUM5bk90WGdLa2RJeFhTemp5emVhWXdHeDltdll5c3RYam1SX2RuWGdLUTJYTFU4b0JTTmxzWFE?oc=5",
+      "score": 43.2,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-29T01:46:34+00:00",
+      "raw_samples": [
+        {
+          "published": "Mon, 28 Dec 2026 14:11:07 GMT",
+          "source": "CBS News"
+        }
+      ]
+    },
+    {
+      "id": "9bc094e0d9f4",
+      "title": "News | Overseas visitors to fuel Australia's tourism growth as domestic travel stalls - CoStar",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeTZ0QkxEaWhZLWxUY0Uyd2d5M1dWb1h1X0tZaTBTc2lIczZZUzg3U3k3N2dLQU1INlBqZUhCLWZoYXFHcTl1Y0c3TV9vTW0zeHhRUjNLeDVWeUt6SGRGRFZJRzhyNVVadF9uNTdJUjhVZldLMUVadWJzU3pXaWtLRm5CTUxBZVo4VzhzNjdSZjNwdWNac0I2OU5USkN5OEFJa0Z0a1VkQXdWWm",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeTZ0QkxEaWhZLWxUY0Uyd2d5M1dWb1h1X0tZaTBTc2lIczZZUzg3U3k3N2dLQU1INlBqZUhCLWZoYXFHcTl1Y0c3TV9vTW0zeHhRUjNLeDVWeUt6SGRGRFZJRzhyNVVadF9uNTdJUjhVZldLMUVadWJzU3pXaWtLRm5CTUxBZVo4VzhzNjdSZjNwdWNac0I2OU5USkN5OEFJa0Z0a1VkQXdWWmdjcTFnTmFPNVNxUW1oSmFN?oc=5",
+      "score": 39.6,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "US",
+      "first_seen": "2026-12-29T01:46:34+00:00",
+      "raw_samples": [
+        {
+          "published": "Mon, 28 Dec 2026 20:24:51 GMT",
+          "source": "CoStar"
+        }
+      ]
+    },
+    {
+      "id": "3fe4d8bf740c",
+      "title": "U.S. Cuban airspace closure: What to know about impact on Caribbean travel - Newsday",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPWFhEb1BUenBXeTVYY0FPWDlURERGUHRaelV6dFVzZ214YVFEN1dfNTJRUFhaNWZCNzE3V1F5VW9YMEhEMDBTMnhWa0gwZHoxb0lRMzBCZDRLZVg3S3Z1dmdSV0F3Umw2Tk1qNjBncmRtOTgtSkpSaTNCNWx4LTFXaDh2eVJyM3RHR1RPNkRn?oc=5\" target=\"_blank\">U.S. Cuban airs",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWFhEb1BUenBXeTVYY0FPWDlURERGUHRaelV6dFVzZ214YVFEN1dfNTJRUFhaNWZCNzE3V1F5VW9YMEhEMDBTMnhWa0gwZHoxb0lRMzBCZDRLZVg3S3Z1dmdSV0F3Umw2Tk1qNjBncmRtOTgtSkpSaTNCNWx4LTFXaDh2eVJyM3RHR1RPNkRn?oc=5",
       "score": 36.0,
       "sources": [
         "google_news"
@@ -318,19 +302,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-28T16:24:49+00:00",
+      "first_seen": "2026-12-29T01:46:34+00:00",
       "raw_samples": [
         {
-          "published": "Mon, 28 Dec 2026 16:04:27 GMT",
-          "source": "Radio Iowa"
+          "published": "Mon, 28 Dec 2026 23:54:19 GMT",
+          "source": "Newsday"
         }
       ]
     },
     {
-      "id": "2b4d0c3ffaad",
-      "title": "Is It Still Safe To Travel To The Caribbean Amid Conflict In Cuba? - Travel Off Path",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQVzZ4LWxxM015Ym9kMk5rNXl2dXlQcGJvMjNSZGpxSGNnTm80MllPU0xMTXBZZ0p0VDhqMmFubHNjd0VBM0ZaaTROODFRUUQwS3ZKOW40WEFKSTlESUVDMy1xYTFQcTcwT3B3MW9YZDBVNGdmbUo1Y182c29KR3hNM0Q5SnRZSDJpQjRPSzN0MTJGV19jbHlEanNBWFI?oc=5\" target=\"_bla",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVzZ4LWxxM015Ym9kMk5rNXl2dXlQcGJvMjNSZGpxSGNnTm80MllPU0xMTXBZZ0p0VDhqMmFubHNjd0VBM0ZaaTROODFRUUQwS3ZKOW40WEFKSTlESUVDMy1xYTFQcTcwT3B3MW9YZDBVNGdmbUo1Y182c29KR3hNM0Q5SnRZSDJpQjRPSzN0MTJGV19jbHlEanNBWFI?oc=5",
+      "id": "4b8f6e6a0470",
+      "title": "North Country tourism marketing to target Micron workers - WWNY",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQR3lNNm5GTEQ5eEJoY24wUkJ0ZTdpeERjeDdDckJhYllvNEQxLUVvVXUtS25ic0JabXJKNXdkSXJvZlY1X2Q5SVlxU29aVzl1bUM5ckI0cDl4THdyZ3lrV3Rrc3hoQ3Z2SmxOak8xQUlUU2o5aHhYaG5aVl9ZVFhibHdDNXpPNUpNdDNWdE1HMGZtUQ?oc=5\" target=\"_blank\">North Cou",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR3lNNm5GTEQ5eEJoY24wUkJ0ZTdpeERjeDdDckJhYllvNEQxLUVvVXUtS25ic0JabXJKNXdkSXJvZlY1X2Q5SVlxU29aVzl1bUM5ckI0cDl4THdyZ3lrV3Rrc3hoQ3Z2SmxOak8xQUlUU2o5aHhYaG5aVl9ZVFhibHdDNXpPNUpNdDNWdE1HMGZtUQ?oc=5",
       "score": 32.4,
       "sources": [
         "google_news"
@@ -338,19 +322,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-28T16:24:49+00:00",
+      "first_seen": "2026-12-29T01:46:34+00:00",
       "raw_samples": [
         {
-          "published": "Mon, 28 Dec 2026 12:50:12 GMT",
-          "source": "Travel Off Path"
+          "published": "Mon, 28 Dec 2026 21:36:00 GMT",
+          "source": "WWNY"
         }
       ]
     },
     {
-      "id": "c3abffe2f498",
-      "title": "5 killed in crashes during Christmas travel period, MHP says - WLBT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQXzV6UWVHSGpiOUFGNURGa2tmSm9zT281WDZxc2x1MDJUY191X1B3allOb0JuVzBvdVl4MFpoeEprLXdYZGdIY2hIcFRyVUxLS2ktb2xoVXBhVjhLMUV1c3lvdjFxSU1GbVFKamdPMWRXYTFBa3ZMazBXMWlQYTRIVHpnakpLYTJFMHItMXZSYUdfV0XSAacBQVVfeXFMTURPemZZcHZEdHZnRk",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQXzV6UWVHSGpiOUFGNURGa2tmSm9zT281WDZxc2x1MDJUY191X1B3allOb0JuVzBvdVl4MFpoeEprLXdYZGdIY2hIcFRyVUxLS2ktb2xoVXBhVjhLMUV1c3lvdjFxSU1GbVFKamdPMWRXYTFBa3ZMazBXMWlQYTRIVHpnakpLYTJFMHItMXZSYUdfV0XSAacBQVVfeXFMTURPemZZcHZEdHZnRklqYUhTWkgzek5aVGJBd01nRmNnZlhyd3YycVVaRXc0VEtuWnVyVHM5ZFRqcjdSZ2dhcU1ibURVdlBHa3hPRTlLWHJrV2xCeEpwT21feFZQdjdDX3JjaDVwbzJ2eWRiRmJBLTROcEtRNS1fRmxWWndPZHhIOE50M3g5V2p0c2pudWxwN2dSek9rQ05LcGpXbjFWUmc?oc=5",
+      "id": "a54cebb094dd",
+      "title": "How Far Can the 2027 Jeep® Grand Cherokee Travel on a Single Tank? - Car and Driver",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOWlIzU0hqd3VvS0ZvcHVmSTVlSEVFUUZnVW5TQk1Mc0QzLTU4NEpUN1RucGhqQ3pYZDFSX3JCSVd0QnNxZ0NpMFByX183Q1BTMXQxbHFSUzN0NVBYLTBXZ2MxZnJZNUVJVEJhVEY3RkxveTN6eUN2WjQyYjlTd3VneTdFN3VXRGNvN2tTSEtRRWZxMUk4WGNoS3Q5bF9oTEdfN0YyWEZENVhLdV",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWlIzU0hqd3VvS0ZvcHVmSTVlSEVFUUZnVW5TQk1Mc0QzLTU4NEpUN1RucGhqQ3pYZDFSX3JCSVd0QnNxZ0NpMFByX183Q1BTMXQxbHFSUzN0NVBYLTBXZ2MxZnJZNUVJVEJhVEY3RkxveTN6eUN2WjQyYjlTd3VneTdFN3VXRGNvN2tTSEtRRWZxMUk4WGNoS3Q5bF9oTEdfN0YyWEZENVhLdVJaYTI3dXNRcw?oc=5",
       "score": 28.8,
       "sources": [
         "google_news"
@@ -358,19 +342,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-28T16:24:49+00:00",
+      "first_seen": "2026-12-29T01:46:34+00:00",
       "raw_samples": [
         {
-          "published": "Mon, 28 Dec 2026 15:43:00 GMT",
-          "source": "WLBT"
+          "published": "Mon, 28 Dec 2026 23:24:50 GMT",
+          "source": "Car and Driver"
         }
       ]
     },
     {
-      "id": "947fe451579a",
-      "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp - NPR",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNUEVFN3l4blp6cllDX0JqOEYxRUdGbm9SdG96MHlfV3ZVek9aVlhCSzhaZnVNSXdUT3hFLTd6T0tOV1VTanNzZ0tEYk9PUWpLcGMwWTFLaENSd2kzZFQtSloyN200dlcyOUtIRnY1S0VtY2FMNmNjcjZZRDlrWDAtU214VWlsRjRFUmNqdl81Y25CN3h5blNkamRJNGpkR0NYNXpUbWRjUVhUY2",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUEVFN3l4blp6cllDX0JqOEYxRUdGbm9SdG96MHlfV3ZVek9aVlhCSzhaZnVNSXdUT3hFLTd6T0tOV1VTanNzZ0tEYk9PUWpLcGMwWTFLaENSd2kzZFQtSloyN200dlcyOUtIRnY1S0VtY2FMNmNjcjZZRDlrWDAtU214VWlsRjRFUmNqdl81Y25CN3h5blNkamRJNGpkR0NYNXpUbWRjUVhUY2NQYzV3dU9tMVVUUHJVUlhKYzBaYjlza3dHLV9ydFdB?oc=5",
+      "id": "484a1cf92358",
+      "title": "VDOT warns against travel following winter storm - WVIR",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYXp2QzVDaDM4UjFNcU9tMGZqckM1b3gyN1JJeUIzanFoV1pkSjRMczVGdTZpWWp6MzlMLURpQmhyWV9HZmRyMXZwdkdSbVFoY0FNYUdUaHlfUmJ3czdPNi0ydHN2UHUwVkdzN1VEUFpNMklLRU9IN25xemI2dnFaSklweVk4YU9XeXdN0gGfAUFVX3lxTE41Rk5wZkY0ZGFncmpTZnNKeXktYX",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYXp2QzVDaDM4UjFNcU9tMGZqckM1b3gyN1JJeUIzanFoV1pkSjRMczVGdTZpWWp6MzlMLURpQmhyWV9HZmRyMXZwdkdSbVFoY0FNYUdUaHlfUmJ3czdPNi0ydHN2UHUwVkdzN1VEUFpNMklLRU9IN25xemI2dnFaSklweVk4YU9XeXdN0gGfAUFVX3lxTE41Rk5wZkY0ZGFncmpTZnNKeXktYXUtY2RMOW1VdFJFdmoydEU4TDc5dl9wZnB0OGJyT2pMd0h2M3ctTzZ2b2pwYjJXcUtEblhOMnVwTW11ZVFDRjZFWEJ4Uzh2WVJodGwzNVAxbjBzdTcyMWNsTG9tRzRhQ0NBeU1FVTVCODVxT09SeGVOTGJTWnpZZ1NLYjJmMkNhb0hGTQ?oc=5",
       "score": 25.2,
       "sources": [
         "google_news"
@@ -378,19 +362,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-28T16:24:49+00:00",
+      "first_seen": "2026-12-29T01:46:34+00:00",
       "raw_samples": [
         {
-          "published": "Fri, 25 Dec 2026 18:50:32 GMT",
-          "source": "NPR"
+          "published": "Mon, 28 Dec 2026 22:14:00 GMT",
+          "source": "WVIR"
         }
       ]
     },
     {
-      "id": "d3b319df84ec",
-      "title": "Hollywood Sign Tourism Creating Local Issues - Travel Pulse",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQdTZ0V0NFajQtRnd2ZWZwUVFELVR4N1RQZzZwXy1UQjB2WVFyZy1vS19odmJQbS11b1h1OF9fbDlhdTdTSFFWeF9WV2lIUUtyNGttZG41QVM2MGJJTkJtbGJqV2VocmtqRkowX1lBTERxZGtqSkxWdzJzbkhyWEZ1RUF6VU5OMU5sRDhhYVp3UFpvYlVj?oc=5\" target=\"_blank\">Hollywo",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdTZ0V0NFajQtRnd2ZWZwUVFELVR4N1RQZzZwXy1UQjB2WVFyZy1vS19odmJQbS11b1h1OF9fbDlhdTdTSFFWeF9WV2lIUUtyNGttZG41QVM2MGJJTkJtbGJqV2VocmtqRkowX1lBTERxZGtqSkxWdzJzbkhyWEZ1RUF6VU5OMU5sRDhhYVp3UFpvYlVj?oc=5",
+      "id": "23fae5223068",
+      "title": "Blizzard Warning: Lake Tahoe area could see up to 10 feet of snow as forecasters warn against New Year's travel - ABC7 Bay Area",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQmVQOTk2VW9fdW5nNTZ5RWpQSGNiMXVwNm9CMktaSGhhVjZEYUphUGY5MElRM3VhaVVHUjhrYWZnWkZNYzFPeHV3M1I3R3Z5amNFWVprWHNrX1M2WnpibnZ4Nk1HQ3lPc2Uyd3lYb2c0dy1BWUhjZ0QzdHdwM3dicXAwQV9zcVhYanU5NHFHMmVoZ1ZobktqcDN6LVZVZ2pkWlpjbkhCY1FkUk",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQmVQOTk2VW9fdW5nNTZ5RWpQSGNiMXVwNm9CMktaSGhhVjZEYUphUGY5MElRM3VhaVVHUjhrYWZnWkZNYzFPeHV3M1I3R3Z5amNFWVprWHNrX1M2WnpibnZ4Nk1HQ3lPc2Uyd3lYb2c0dy1BWUhjZ0QzdHdwM3dicXAwQV9zcVhYanU5NHFHMmVoZ1ZobktqcDN6LVZVZ2pkWlpjbkhCY1FkUkJWUDlTQXdMRUV6QmVaclNoaGpNckNwU0XSAcgBQVVfeXFMUEpfckREWDFJQTdjX2hXVkN3d292S2tNX2RIeG1CZ0lUZGtNdWNrZVdPaVg0SlpiMWdQRlRhZW8zR2FEQ0ppU2w3Z0RkZWJYR1MtS19NVVYtSjlyY0dmbWZxNzNhcWhLVlBJaVlacldfYkYwdVFQVlBicUNrS1pac3Faa3RWVkw0M05UVTVJdmIzSHRUYkFtOEh0SHU0bmRNQ1JrQk9QSC1FZkpMajRwX0ZydlFIbTlFMW1qQlVCSV8tRmJKTVVKOWM?oc=5",
       "score": 21.6,
       "sources": [
         "google_news"
@@ -398,11 +382,11 @@
       "source_count": 1,
       "niche": "travel",
       "region": "US",
-      "first_seen": "2026-12-28T16:24:49+00:00",
+      "first_seen": "2026-12-29T01:46:34+00:00",
       "raw_samples": [
         {
-          "published": "Mon, 28 Dec 2026 15:03:00 GMT",
-          "source": "Travel Pulse"
+          "published": "Tue, 29 Dec 2026 00:25:57 GMT",
+          "source": "ABC7 Bay Area"
         }
       ]
     }
