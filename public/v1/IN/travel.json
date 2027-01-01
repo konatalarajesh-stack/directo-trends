@@ -2,15 +2,15 @@
   "schema_version": 1,
   "niche": "travel",
   "region": "IN",
-  "generated_at": "2027-01-01T06:49:39+00:00",
+  "generated_at": "2027-01-01T19:54:06+00:00",
   "cache_ttl_hours": 6,
   "count": 20,
   "trends": [
     {
-      "id": "4908edc12c61",
-      "title": "Time travel? Flights that took off in 2027 and touched down in 2026 - The Federal",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQemdJcE1vRFUtRkVmWjJfWVdoV3RTTUkwUG9lQmpObFFUeGZZeTJxQUIybFJOVlNHX1NQV3l0RmxrWWdQaXU5MTdiU0R6VlQ5RTZBTEZQT01nd0NMTThDOE1LbDZ0aWxIZi1UWm9wR3pCaGNhNzl1dmFVU1Z3eXpxSmk5ai1vYXZBZzdNZGsxa3FXcUlQX1R1Zlc4Rk94Q3hQVmg1aXp2c0hPej",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQemdJcE1vRFUtRkVmWjJfWVdoV3RTTUkwUG9lQmpObFFUeGZZeTJxQUIybFJOVlNHX1NQV3l0RmxrWWdQaXU5MTdiU0R6VlQ5RTZBTEZQT01nd0NMTThDOE1LbDZ0aWxIZi1UWm9wR3pCaGNhNzl1dmFVU1Z3eXpxSmk5ai1vYXZBZzdNZGsxa3FXcUlQX1R1Zlc4Rk94Q3hQVmg1aXp2c0hPejNEZzFmbjZwTkZSeW4wbXRB?oc=5",
+      "id": "730787e52dc6",
+      "title": "Tamil Nadu Tourism unveils 2027 wall calendar featuring photographs by Deaf photographers - Travel Trade Journal",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPeXIyVTBiM0lxMUNoV0pESVNfcGI2c2QtQ055cW1OanB5MWl3YnVhMGp4dFZVcFg2TGlHQm11T2V4bVJyMWZDM0l2Y0JLd3dtZlZVelBDYmo4Z3FRaEhxemtGTTJnanBKUnlQM1dDVEJCLTh1YjFoQjFFZ0VpVWI0Y3RXQ01nLXZjeW11VEh4LXhhcm9SNXlMQl82OVpVYldJM3FBU3FDYndDRn",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeXIyVTBiM0lxMUNoV0pESVNfcGI2c2QtQ055cW1OanB5MWl3YnVhMGp4dFZVcFg2TGlHQm11T2V4bVJyMWZDM0l2Y0JLd3dtZlZVelBDYmo4Z3FRaEhxemtGTTJnanBKUnlQM1dDVEJCLTh1YjFoQjFFZ0VpVWI0Y3RXQ01nLXZjeW11VEh4LXhhcm9SNXlMQl82OVpVYldJM3FBU3FDYndDRnVUWW4yeXdDbDNnVXJZUHFrVkV3?oc=5",
       "score": 90.0,
       "sources": [
         "google_news"
@@ -18,7 +18,27 @@
       "source_count": 1,
       "niche": "travel",
       "region": "IN",
-      "first_seen": "2027-01-01T06:40:39+00:00",
+      "first_seen": "2027-01-01T19:45:19+00:00",
+      "raw_samples": [
+        {
+          "published": "Fri, 01 Jan 2027 16:04:01 GMT",
+          "source": "Travel Trade Journal"
+        }
+      ]
+    },
+    {
+      "id": "4908edc12c61",
+      "title": "Time travel? Flights that took off in 2027 and touched down in 2026 - The Federal",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQemdJcE1vRFUtRkVmWjJfWVdoV3RTTUkwUG9lQmpObFFUeGZZeTJxQUIybFJOVlNHX1NQV3l0RmxrWWdQaXU5MTdiU0R6VlQ5RTZBTEZQT01nd0NMTThDOE1LbDZ0aWxIZi1UWm9wR3pCaGNhNzl1dmFVU1Z3eXpxSmk5ai1vYXZBZzdNZGsxa3FXcUlQX1R1Zlc4Rk94Q3hQVmg1aXp2c0hPej",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQemdJcE1vRFUtRkVmWjJfWVdoV3RTTUkwUG9lQmpObFFUeGZZeTJxQUIybFJOVlNHX1NQV3l0RmxrWWdQaXU5MTdiU0R6VlQ5RTZBTEZQT01nd0NMTThDOE1LbDZ0aWxIZi1UWm9wR3pCaGNhNzl1dmFVU1Z3eXpxSmk5ai1vYXZBZzdNZGsxa3FXcUlQX1R1Zlc4Rk94Q3hQVmg1aXp2c0hPejNEZzFmbjZwTkZSeW4wbXRB?oc=5",
+      "score": 86.4,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "IN",
+      "first_seen": "2027-01-01T19:45:19+00:00",
       "raw_samples": [
         {
           "published": "Fri, 01 Jan 2027 04:33:08 GMT",
@@ -27,18 +47,138 @@
       ]
     },
     {
-      "id": "3b86cf9c4862",
-      "title": "Sky high prices for New Year, Christmas breaks begin to bite travel demand - Media India Group",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOWGxpTkJnT1RVeUh2VFNiZUpVc3l5TG1kbEtsR0Fidmx3azdxRzAxbVVRS2w5MmJVMnk2SkJQUEkyVmdlZzdZUGxFbm14MWY5WmNpTEFNRjlZV3cwdGlldFFSM2RhSFFfR1kwN0hIUnhid3NESEFSelNPYWhZakNPNS1DVFVvczdldnlRT2tUNjZEUkFsV3lVMkRyX0E1TUpjWjE0b0N0bw?oc=",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWGxpTkJnT1RVeUh2VFNiZUpVc3l5TG1kbEtsR0Fidmx3azdxRzAxbVVRS2w5MmJVMnk2SkJQUEkyVmdlZzdZUGxFbm14MWY5WmNpTEFNRjlZV3cwdGlldFFSM2RhSFFfR1kwN0hIUnhid3NESEFSelNPYWhZakNPNS1DVFVvczdldnlRT2tUNjZEUkFsV3lVMkRyX0E1TUpjWjE0b0N0bw?oc=5",
-      "score": 86.4,
+      "id": "a86e2076cfc5",
+      "title": "From Dubai to Mecca, Iran war exposes Gulf tourism divide - Al-Monitor",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0xwTTUzZzhoLVNvcVdvNlExMlpCMW5kdVcxNm42YUdMb1dVekJJbEpYQXQ1N0FhRW5zakROTGNOUGxUbUZRNi1JbGF1OVNXVzJ4NFFfcDRyTWhhUVRWTjJuVmZlT29NeGVPN0d5WDhHdGNDUXFFdkZMYlN3SFdmRWhqVXBPMi1pbFI2U0lhRW04LWI4SDg5Sg?oc=5\" target=\"_blank\">F",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0xwTTUzZzhoLVNvcVdvNlExMlpCMW5kdVcxNm42YUdMb1dVekJJbEpYQXQ1N0FhRW5zakROTGNOUGxUbUZRNi1JbGF1OVNXVzJ4NFFfcDRyTWhhUVRWTjJuVmZlT29NeGVPN0d5WDhHdGNDUXFFdkZMYlN3SFdmRWhqVXBPMi1pbFI2U0lhRW04LWI4SDg5Sg?oc=5",
+      "score": 82.8,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "travel",
       "region": "IN",
-      "first_seen": "2027-01-01T06:40:39+00:00",
+      "first_seen": "2027-01-01T19:45:19+00:00",
+      "raw_samples": [
+        {
+          "published": "Fri, 01 Jan 2027 08:46:20 GMT",
+          "source": "Al-Monitor"
+        }
+      ]
+    },
+    {
+      "id": "5d224a00af2d",
+      "title": "CNT picks: 27 beautiful travel stories to ring in 2027 - Condé Nast Traveller India",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPWXpKNUt6elRHbkljWWlkUkZxLThScUVEUjVDc0tacTUwc3dBcl9KdG1seXJuZk01NXdsZERPdXdnWWlpdUYyLVdsZk1USlRQZXVXWFlub3BadkFDakUtaktZV0UyeWNfZ29SY0RnbG9NdllYRTdhRVptMTlaX0I3TG9FWQ?oc=5\" target=\"_blank\">CNT picks: 27 beautiful trave",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWXpKNUt6elRHbkljWWlkUkZxLThScUVEUjVDc0tacTUwc3dBcl9KdG1seXJuZk01NXdsZERPdXdnWWlpdUYyLVdsZk1USlRQZXVXWFlub3BadkFDakUtaktZV0UyeWNfZ29SY0RnbG9NdllYRTdhRVptMTlaX0I3TG9FWQ?oc=5",
+      "score": 79.2,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "IN",
+      "first_seen": "2027-01-01T19:45:19+00:00",
+      "raw_samples": [
+        {
+          "published": "Fri, 01 Jan 2027 08:30:00 GMT",
+          "source": "Condé Nast Traveller India"
+        }
+      ]
+    },
+    {
+      "id": "ca7260f9b3c6",
+      "title": "CM to hand over 2,000 free metro travel passes for school arts fest students - The Hindu",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR1dQb3l5Zk1hb1NabXZ1eXlMX3NjeDN2WEtXMzZmdU9RT3Y0LWF3YW1KUnRpUVFickJPZU1NU3hHd0tCVUtZaW1zQmkwWnloblk4UXVuS1FxQllYQ180Q3hYV2x1T0VjM0ZrcmF5NHVuczh3YzNEZ1JJTlptcTcwbk5ZOGVYM1BwWUlNbVloaWJNUFFjODdjQXpueVJrRXF4aU5UNlZrNFd6MW",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR1dQb3l5Zk1hb1NabXZ1eXlMX3NjeDN2WEtXMzZmdU9RT3Y0LWF3YW1KUnRpUVFickJPZU1NU3hHd0tCVUtZaW1zQmkwWnloblk4UXVuS1FxQllYQ180Q3hYV2x1T0VjM0ZrcmF5NHVuczh3YzNEZ1JJTlptcTcwbk5ZOGVYM1BwWUlNbVloaWJNUFFjODdjQXpueVJrRXF4aU5UNlZrNFd6MWc1YzI3R1VLR0wxNHF2Nk5iU09WTV9tSzhWSnVydUVjWElVdDdqcTJPSy01OHLSAd8BQVVfeXFMTUtVUzMwUVpaMWg5bDFzMVV6aUxaeTJFWXhHZWdtMW8yUElicHk3aGd0VmhnaU9jc0lTbjFyWENCejhRb3pkcFh3NXdZeFZHY1dnMGFtVjFSU0g4N052OVp4akN3bjFwTnFDVFVYcmU5X0o3cmlSUXIzdmZZcXB4VXA4Ml9NSURWTzg3YU1seGRlV0k5LW0tQUZpZFJOOFhzSjV3TnV4aUIwYXFVVWpqa01mdnBoSW1lTUd3TTJDVmlacndnRFMwSDFBT1F5MWJKVU1nQ2RreXdXQ3VrTHdvYw?oc=5",
+      "score": 75.6,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "IN",
+      "first_seen": "2027-01-01T19:45:19+00:00",
+      "raw_samples": [
+        {
+          "published": "Fri, 01 Jan 2027 16:04:43 GMT",
+          "source": "The Hindu"
+        }
+      ]
+    },
+    {
+      "id": "c0a849f3b8b6",
+      "title": "Goa Tourism Faces Backlash Over... - Rediff.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPTWI4QVBGLVR5MmdmRkRldkV3cU5qZ1FhWUZ4SEI5Wkdtd25qSC03ZXFZLUpqZUN5ZWw4RVBQMEpnN1B6SUZJWmZjOXB2eExuRFlmVWI0X1o4N3g2ODdYaUZsdFpCVGtKdFU1ME0zUEFIb1lQY1U3Z0VlVUVRbXpKTkdSRkF3Z9IBiAFBVV95cUxQUkpSZmR2TUVJLVpkbnRBQ29MRUtweEk5Rk",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTWI4QVBGLVR5MmdmRkRldkV3cU5qZ1FhWUZ4SEI5Wkdtd25qSC03ZXFZLUpqZUN5ZWw4RVBQMEpnN1B6SUZJWmZjOXB2eExuRFlmVWI0X1o4N3g2ODdYaUZsdFpCVGtKdFU1ME0zUEFIb1lQY1U3Z0VlVUVRbXpKTkdSRkF3Z9IBiAFBVV95cUxQUkpSZmR2TUVJLVpkbnRBQ29MRUtweEk5RkhIM0lUbDllUVZNcVVYcElqYlh4MzI0LWFvWDR0dWxxSnlRREZxaGhwUVgtVHJ1VE93RWdCR3VYZk1BSjRnU2dON2ZuRERRMEdVTUxaamZCZmRUM1k5WFB3Q2JKbDFtMWdpamd0TkFI?oc=5",
+      "score": 72.0,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "IN",
+      "first_seen": "2027-01-01T19:45:19+00:00",
+      "raw_samples": [
+        {
+          "published": "Fri, 01 Jan 2027 07:23:04 GMT",
+          "source": "Rediff.com"
+        }
+      ]
+    },
+    {
+      "id": "c23579a9c0c5",
+      "title": "New Splendour for Tourism Sector in AP - Deccan Chronicle",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQeGZCNkdHbUl3ZldfWDZTNW1NWXVhWnFGTkVMbzlENmxJaS1tNGZsYXhVMmZDNUdtVW95UGtjM1pySkRMcGFLY0htMzdUZF9MdFNpZWNCdC1HUERuZXU3d1VBWW1BSVNQd2h4VVgxZmp5NUFqbThTcmNhaTZZVWpPc2RlUnBCdnJMbjVSMmcybXlsZnE3S2RLTERqZGJ5dkxtM2liQy1Gd2ViTU",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeGZCNkdHbUl3ZldfWDZTNW1NWXVhWnFGTkVMbzlENmxJaS1tNGZsYXhVMmZDNUdtVW95UGtjM1pySkRMcGFLY0htMzdUZF9MdFNpZWNCdC1HUERuZXU3d1VBWW1BSVNQd2h4VVgxZmp5NUFqbThTcmNhaTZZVWpPc2RlUnBCdnJMbjVSMmcybXlsZnE3S2RLTERqZGJ5dkxtM2liQy1Gd2ViTUZ6U2fSAbMBQVVfeXFMTUZYcHNpaHZveGU4d3kzNmcyS2E4WXBrN3RxZTFrS1ZMeHQ3ZHR4QzFZSmRBSDhsSGd4cklxckRfMVlKckVORVprbGVHbWZmc080d0lkQVVpMVZvODhseTFMeXBzLXA2QXpKZlc0cnR0RG5kemlxTEJiQVZIV2p1RTZ3b3A1RGNIc2xEa0JCT0REMC1YOVVuSDlCamEzYU9JMEg2aVNkdi1IRmlTdDBQZWxVRjg?oc=5",
+      "score": 68.4,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "IN",
+      "first_seen": "2027-01-01T19:45:19+00:00",
+      "raw_samples": [
+        {
+          "published": "Fri, 01 Jan 2027 18:07:43 GMT",
+          "source": "Deccan Chronicle"
+        }
+      ]
+    },
+    {
+      "id": "b9b9e54b5abb",
+      "title": "New Year dry day hits tourism sector, stakeholders call for review - The Times of India",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdkdGSGRMX3I5dTUtWVJpSi1aZWZfallJV0xhQmZxY2JOVjIzQ01kVU52TjBSX2xVOTFxZ3VuYXNOZnNDemlnbFF3WW8xM2JGMFlYcEE3cmJTZjZwSUM3MktRUjF2NFZySnR4TVJaRHVIRFRYaGdJZklaekFjSThIcWdxcFVIUThHdl93MVl5TEEzeHJBcG1WTmNmRDl3TUE3dE4yNS1adldRaG",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdkdGSGRMX3I5dTUtWVJpSi1aZWZfallJV0xhQmZxY2JOVjIzQ01kVU52TjBSX2xVOTFxZ3VuYXNOZnNDemlnbFF3WW8xM2JGMFlYcEE3cmJTZjZwSUM3MktRUjF2NFZySnR4TVJaRHVIRFRYaGdJZklaekFjSThIcWdxcFVIUThHdl93MVl5TEEzeHJBcG1WTmNmRDl3TUE3dE4yNS1adldRaGU2d3plaWduRlZra0VzeVJVQ3hQaEpWWUptbld4MHMxa1lMYWFUVDhZM1lUVVY1YTVSSTItS3Z1Z1pBd9IB6wFBVV95cUxNb3B6bUppUDUyNjJaR2JrR2N2ZDYwVm1XbE4zcF9VdGxxY29QNFgxMG9YV2hjcU1MaGtTdVEwRmkzVGV5ZXdtckRqUy1XeUR6d0hPenp4YTg2TGU1MFZCdkhhQTA2dGZ1LV9yZi1EaF8tSWpscFYtWUxkcmk3VVN1YkhtVWVrcGtMbFoyS1ZfNEc5eDdOaW9LMmNidkFFdUJqZi03OGJuaTNqcUpqOHBlWHJSUUJjUHFaVWliZ1ROTzc5MnphM3RIZmFyY1RzOThMQl9BNFNnRVNOZy1tN1VQSUtKY1hGX2tsRk1Z?oc=5",
+      "score": 64.8,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "IN",
+      "first_seen": "2027-01-01T19:45:19+00:00",
+      "raw_samples": [
+        {
+          "published": "Fri, 01 Jan 2027 14:58:00 GMT",
+          "source": "The Times of India"
+        }
+      ]
+    },
+    {
+      "id": "3b86cf9c4862",
+      "title": "Sky high prices for New Year, Christmas breaks begin to bite travel demand - Media India Group",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOWGxpTkJnT1RVeUh2VFNiZUpVc3l5TG1kbEtsR0Fidmx3azdxRzAxbVVRS2w5MmJVMnk2SkJQUEkyVmdlZzdZUGxFbm14MWY5WmNpTEFNRjlZV3cwdGlldFFSM2RhSFFfR1kwN0hIUnhid3NESEFSelNPYWhZakNPNS1DVFVvczdldnlRT2tUNjZEUkFsV3lVMkRyX0E1TUpjWjE0b0N0bw?oc=",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWGxpTkJnT1RVeUh2VFNiZUpVc3l5TG1kbEtsR0Fidmx3azdxRzAxbVVRS2w5MmJVMnk2SkJQUEkyVmdlZzdZUGxFbm14MWY5WmNpTEFNRjlZV3cwdGlldFFSM2RhSFFfR1kwN0hIUnhid3NESEFSelNPYWhZakNPNS1DVFVvczdldnlRT2tUNjZEUkFsV3lVMkRyX0E1TUpjWjE0b0N0bw?oc=5",
+      "score": 61.2,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "IN",
+      "first_seen": "2027-01-01T19:45:19+00:00",
       "raw_samples": [
         {
           "published": "Fri, 01 Jan 2027 06:06:46 GMT",
@@ -47,150 +187,10 @@
       ]
     },
     {
-      "id": "8c7c7c8b653a",
-      "title": "Time Travel? 37 Flights Take Passengers From 2027 Back To 2026 - NDTV",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQMmg2Z2FxWVdwcVVPZ2V5eEdzdFNqNEFVeWVxcTBPR1NaY0tUZHcwRHMzOWhJeFZpSVFHNTVYMmloTjMwcTRob0p1MzYwcjRCQnFxQmhISzJPZ2U5ZGU0UV9xX2F2RFVoUEl5WWNNX2dDUURoVHczMENNVHZYN2pqS2RyQkpkOW1aZVZzLWRsNmdhcmh6cVVra0tIaEdpZ2lq0gGoAUFVX3lxTE",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMmg2Z2FxWVdwcVVPZ2V5eEdzdFNqNEFVeWVxcTBPR1NaY0tUZHcwRHMzOWhJeFZpSVFHNTVYMmloTjMwcTRob0p1MzYwcjRCQnFxQmhISzJPZ2U5ZGU0UV9xX2F2RFVoUEl5WWNNX2dDUURoVHczMENNVHZYN2pqS2RyQkpkOW1aZVZzLWRsNmdhcmh6cVVra0tIaEdpZ2lq0gGoAUFVX3lxTE1qSlgyNGtRNHVMVEFYZ3VRWWFKREJfY3B0LWFHMmRTX3ZBZV9PU1pyUUVXSFlvVVdHVXlFc1IwbEFBVzVVb1gweC1pam1oOThzWHd0UTNRSHEtRGpPX1kxYU51RHlpdk1saDY1bUFWSm55Y1BTME5Za1l4Y01sRTIxanc3d2h6Q0gzakdFZ2lNRXZJenpjZTV4aTh3Sl9EbUhGNk14bVE1UA?oc=5",
-      "score": 82.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "IN",
-      "first_seen": "2027-01-01T06:40:39+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 01 Jan 2027 06:01:48 GMT",
-          "source": "NDTV"
-        }
-      ]
-    },
-    {
-      "id": "6a2b6afa1378",
-      "title": "How Residents, Airline Hubs and State Money Kept Gulf Tourism Afloat in 2026 - Skift",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSlV2dk11dTJYVWdJa25UeW10UzJpQ1FRUDVST21ndVdjWlJUeTRfbUZsZ01YMGpMZ1FNOGZYUFVISThxbTRLc3p4VTBkLW85ODFuZW11VGdJWVpiaTdSZG1nUTMxY0xnQVJsVUI3NXpOaERGN1A4WFo0b1dGenNaVndXNHJ3RmtBR1lISnV5cGF0OUhqSlZaa2RzeVoxcFdCWVN6NW5JYVY?oc",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSlV2dk11dTJYVWdJa25UeW10UzJpQ1FRUDVST21ndVdjWlJUeTRfbUZsZ01YMGpMZ1FNOGZYUFVISThxbTRLc3p4VTBkLW85ODFuZW11VGdJWVpiaTdSZG1nUTMxY0xnQVJsVUI3NXpOaERGN1A4WFo0b1dGenNaVndXNHJ3RmtBR1lISnV5cGF0OUhqSlZaa2RzeVoxcFdCWVN6NW5JYVY?oc=5",
-      "score": 79.2,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "IN",
-      "first_seen": "2027-01-01T06:40:39+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 01 Jan 2027 06:01:00 GMT",
-          "source": "Skift"
-        }
-      ]
-    },
-    {
-      "id": "f2b7e43c1744",
-      "title": "Holiday rush hits a high as Indians shrug off soaring travel costs for last minute holiday plans - The Economic Times",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_wJBVV95cUxNRTlkZ2cwSVFfNHF6emhQdDZGbVR4bVVsODhDMHFWekVzUFpqLXh1emxXdG82UE1McEs1MGRNMllOM1RqUGxYc0dNRXh3U0g0VnNVSXhvVkI0ZWhGcEJsQURSeDF5TGN0cHRjaHpuZnZ1aTJGRUhXSUEwSFc5M2l6THFsVkYxMEhYVmc0NEY4c2NRS0w1TDhIX1dVSkJkbFVuTFR6NWREckVZbE",
-      "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNRTlkZ2cwSVFfNHF6emhQdDZGbVR4bVVsODhDMHFWekVzUFpqLXh1emxXdG82UE1McEs1MGRNMllOM1RqUGxYc0dNRXh3U0g0VnNVSXhvVkI0ZWhGcEJsQURSeDF5TGN0cHRjaHpuZnZ1aTJGRUhXSUEwSFc5M2l6THFsVkYxMEhYVmc0NEY4c2NRS0w1TDhIX1dVSkJkbFVuTFR6NWREckVZbEFIVlctOVNIXzRQc244aVBkS3MxYWFSc3kzUmg4RkZXbk00QlJxQnVGM0tkSHBYU3JZYVYtdFZoU3lzd1FLTHdtblBhM2s2RnhTOVZSckFFdk92VWNnc2JpOGhmU3ZwdVBlNnRvcmswcGFOTzFDYmdFU1ljY2loRXRhTnlZbzZIVmYzVWxtcURzMzlVTmtCeFlQLTRxSTd4UlJsMGlKS18wc2M1SVZDQlF0SlZHdktiemJwdWc0Z2N0SEwtRTJCMGh1R1lqeFRTTnNiTG9ZUFNrWVB1TdIBhANBVV95cUxPRWpxbEJVRXZfTHZKUkRvNGZCbHdGYmxhZmh2SWxZTFBjQzFaa3ZyQ05XUmhOZG05VlBsV21rOV9MVlFweVZPX3N2cDNnV2gtVVA0aC1JWlpoMDUydVFaZWpETFhJQ0dodmZIVGV1TWszOEwtS1FtTTJpRXFUMGlCcHRzY3hZSEFES0E2WmpnV2lYczJyd2hyWF81ZnFUalNuN2N4eWtDdWZhSEJHU0owSXBnU0hOMTRtM3l6RDRPbU80UkFSTGVVd2FrOVp0bElteV93TVFDTzRkNmFVWGk2TnRNMGdURjVXcmx5TENNVkZTN1pic3E1aUpTNlBLeGRoZjNMVk9YbUh6cHFqdVhkYkVlQWtqLUM1UlhfWVJpd3cya3BRb3o3cVBtVl8zVTRZSklURUttcldSbkxvbElXeHZkOEd1TFNQS1VZazdsMHhwbW5UVjg0cEpxR193Wmh0NTl3Nm5jNFlmUFBPR3ZGZDJ6andVM2gwSkVMRXhwNGV0WUUz?oc=5",
-      "score": 75.6,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "IN",
-      "first_seen": "2027-01-01T06:40:39+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 01 Jan 2027 00:41:51 GMT",
-          "source": "The Economic Times"
-        }
-      ]
-    },
-    {
-      "id": "738ac09001c1",
-      "title": "Exclusive: Terence Lewis Reveals Why Solo Travel Is His Favourite Way To Explore The World - Curly Tales",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNckNSVmsxcW91SThwczJtbWl2MnVPeGc5aDBmRTJkbWhNVDUzQVFKczJQN09YVzkxanlHYjdlYkxTeThzZEFjckk2T1AyMHFiT21CZFlaOUJoUkVQNGNIR095TkZYSnZDaXdvWi13bVdKYlBOVUI0WW45a2pLNDFhZVk4NXFPQTQ0bFE0aXZQQi1XZDV4TUtqcGhOalJaekd3TzdkdU9WZFJCTT",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNckNSVmsxcW91SThwczJtbWl2MnVPeGc5aDBmRTJkbWhNVDUzQVFKczJQN09YVzkxanlHYjdlYkxTeThzZEFjckk2T1AyMHFiT21CZFlaOUJoUkVQNGNIR095TkZYSnZDaXdvWi13bVdKYlBOVUI0WW45a2pLNDFhZVk4NXFPQTQ0bFE0aXZQQi1XZDV4TUtqcGhOalJaekd3TzdkdU9WZFJCTTEtdlVhUERjak5TUmphWU9USUdUS3BQdVZjYXA2VGp6SlpXQzRQUlBsTzRya9IB3AFBVV95cUxOcS1SRVRTM2N1VEV6R2NsVGh6NVRITlJnYmNTbDIteWZKLXZMem9uNDFFdWduTHNOaVRaZUJxWlA5aGFPMzlhQ05vc3hQX0FGYnBBdWVvUEFiRFlJRFQwV1BLVmJVN3JNaWl5eDR6eHBYMHd0aXhRbjItd3dsWWpCVWhsZ2VkSnBnVkN1eDRYNWZmZTJIS1otQWd2TGt2RnBUTE5QdkhUN2Z1UXNDbGU2Rk02clR4Uy1adEprMFI5Sm8yeFdGaXBINl9jbmNwZi03YkVBZllCNnVwOUhX?oc=5",
-      "score": 72.0,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "IN",
-      "first_seen": "2027-01-01T06:40:39+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 01 Jan 2027 05:55:45 GMT",
-          "source": "Curly Tales"
-        }
-      ]
-    },
-    {
-      "id": "ef2c914a81a4",
-      "title": "IHCL signs Tree of Life resort in Kunkeshwar, Maharashtra - Travel Trade Journal",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPdF9SRHhpbFpXV0FtMDlFbDdFTVBmbjFzX2pIT2xZZEVIM01PWWlSbFNOSzlfeHBRVk5lYVdoSklKSWltanRTaHQ5c29OOFRWUzljTDg5N3g0QTlfbHpGSUVfRWF0a1RUSEtpX1o3OGdpRFA0S3J2eFZXT2U1dHpIWkxVZXZvMjZFLTM3X2l4MkZQZw?oc=5\" target=\"_blank\">IHCL sign",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdF9SRHhpbFpXV0FtMDlFbDdFTVBmbjFzX2pIT2xZZEVIM01PWWlSbFNOSzlfeHBRVk5lYVdoSklKSWltanRTaHQ5c29OOFRWUzljTDg5N3g0QTlfbHpGSUVfRWF0a1RUSEtpX1o3OGdpRFA0S3J2eFZXT2U1dHpIWkxVZXZvMjZFLTM3X2l4MkZQZw?oc=5",
-      "score": 68.4,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "IN",
-      "first_seen": "2027-01-01T06:40:39+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 01 Jan 2027 02:48:09 GMT",
-          "source": "Travel Trade Journal"
-        }
-      ]
-    },
-    {
-      "id": "48170c175887",
-      "title": "Is Goa tourism dead? Minister responds to criticism from influencers, says cleared 50-55 shack applications in 2 hours - Livemint",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggJBVV95cUxQUk81WmxFQ2k3X1lhempxcWJncnMtb1BUVXk5WVo5Q1ZkQi1VenZhOU9kOTlvT3JsNjliUzlCLThnTHhGMVRtUVRDMnlmXzE2ekJ5XzA5aUxXOGtHbnJDUDhzejFIUmtPMmlqVS1icnBXUm5rbGNxbEVkTHFVR3ZVR0dJaDhZZTZBb0xmc29RcWNuQ3o2bUM5WmNGMjY2TGVmY2p5M0tTTGhmYy",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQUk81WmxFQ2k3X1lhempxcWJncnMtb1BUVXk5WVo5Q1ZkQi1VenZhOU9kOTlvT3JsNjliUzlCLThnTHhGMVRtUVRDMnlmXzE2ekJ5XzA5aUxXOGtHbnJDUDhzejFIUmtPMmlqVS1icnBXUm5rbGNxbEVkTHFVR3ZVR0dJaDhZZTZBb0xmc29RcWNuQ3o2bUM5WmNGMjY2TGVmY2p5M0tTTGhmYy1qN2tKc1VPcWJON0N0OThUcTFmNXFNakFoMzBESFNubGlwam9PY1VHQWNTeTBsYU45Vk4tRzRJb2JzY0IzckRaSjdHbGczMzkwOXdUSlBqVE1Na2s2WlE?oc=5",
-      "score": 64.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "IN",
-      "first_seen": "2027-01-01T06:40:39+00:00",
-      "raw_samples": [
-        {
-          "published": "Thu, 31 Dec 2026 18:08:22 GMT",
-          "source": "Livemint"
-        }
-      ]
-    },
-    {
-      "id": "a5cd57706784",
-      "title": "Editorial. Unsustainable tourism - BusinessLine",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPX21JdERVY1VtQnlyNHJoc3FBY0t3RkN3TlU0Z1VvTXJoZFpxYUt5LXl3Q09PNEh6ZHl3RmEtMFpWT19qXy1tc2dvLTU4bnU4cmFQTDdHcHBwRjJkMW1hSDI5blg1MFNzVE9nRXZvWVl4b3kyQjdwWExaZFNPUmV2M29Xd3NBRHVwMW5YME81T0E5b0ZxMjNwaE9mRFfSAaMBQVVfeXFMTmRQZV",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX21JdERVY1VtQnlyNHJoc3FBY0t3RkN3TlU0Z1VvTXJoZFpxYUt5LXl3Q09PNEh6ZHl3RmEtMFpWT19qXy1tc2dvLTU4bnU4cmFQTDdHcHBwRjJkMW1hSDI5blg1MFNzVE9nRXZvWVl4b3kyQjdwWExaZFNPUmV2M29Xd3NBRHVwMW5YME81T0E5b0ZxMjNwaE9mRFfSAaMBQVVfeXFMTmRQZVF0dlQzbC1meV9BQmxrV01NdXRyR0hOdVBJQ3NGOGVFVXZtd1dXLVZFMXR2QVBVWFJwQ0doRTRFX0IyaW90WnZOWDVuaUVtYjFYdUlKOEZuSDhTYnU4a1lTSXNVeU4zaWJXOGlaV2lqcE9MOGVpNzVDbk40cmMwcDdCQkhBZ2EyNTh6VkVIbmFhb1BEN01TaDItTWUyNS01cw?oc=5",
-      "score": 61.2,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "IN",
-      "first_seen": "2027-01-01T06:40:39+00:00",
-      "raw_samples": [
-        {
-          "published": "Wed, 30 Dec 2026 15:49:24 GMT",
-          "source": "BusinessLine"
-        }
-      ]
-    },
-    {
-      "id": "de7b82c3f6c1",
-      "title": "Over 7,000 kg of daily waste plagues Mount Everest tourism - Daily Excelsior",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ0ZNYnRuWGxmcVJiWHk4MW1xMFR1UVlDb1NwSHM4UU1yV1phazdkSFdkX3p4Zk5aRTV2VEtUV1NnelVldUdWTHUwcEw5bm92M1FzSW9jMTYzTXM3MklIcnBTN1JmcC0xTXQ1NU9WTkZ6MFdxakRqclJldGpMeE1WODBFLVNydzBSei1vTnZtNTNkTnPSAZcBQVVfeXFMTVRUNEtMMGF5eW11WF",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ0ZNYnRuWGxmcVJiWHk4MW1xMFR1UVlDb1NwSHM4UU1yV1phazdkSFdkX3p4Zk5aRTV2VEtUV1NnelVldUdWTHUwcEw5bm92M1FzSW9jMTYzTXM3MklIcnBTN1JmcC0xTXQ1NU9WTkZ6MFdxakRqclJldGpMeE1WODBFLVNydzBSei1vTnZtNTNkTnPSAZcBQVVfeXFMTVRUNEtMMGF5eW11WFZaakFmbXFTTUF5VjJUNExxODFfa1YwMVJqSnJOeFVHN2ZGZy1oTnJmUC1xMHVwTWFWQkl1dFZKYXdINTZ4OVpKSS1sQ3FsbnZqNnhmMzNmQW5kN0tYLU9Fck81ak5oNEprUHQzOEdrUW4xVXR0ZUdtZkI3bUxsZGp3UGZFMGdHYXFXUQ?oc=5",
+      "id": "6bde1e668c7c",
+      "title": "Visa-free travel in 2027: International destinations Indians can visit and entry rules - The Economic Times",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcjFNY1dxMjJUSzZUM2ZTZGs1UlpsdV9DckdFZTFsNTdidzZDRTF6ZGhpUFhZVVJtR09zbXJrMkdON2ZUMzlYX25XeFJCazY2bFg1Nm5Qa0tMUG1peHlxYkRoZlk0eWVtWjktRlRqN1NwZmNtZmdaLXUtc1RxeElvNHBKQ0JrZGxSWkNMekdmbWFfVDA4N251QWoyLXBTUkllN3kxcWpHWGVkdl",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcjFNY1dxMjJUSzZUM2ZTZGs1UlpsdV9DckdFZTFsNTdidzZDRTF6ZGhpUFhZVVJtR09zbXJrMkdON2ZUMzlYX25XeFJCazY2bFg1Nm5Qa0tMUG1peHlxYkRoZlk0eWVtWjktRlRqN1NwZmNtZmdaLXUtc1RxeElvNHBKQ0JrZGxSWkNMekdmbWFfVDA4N251QWoyLXBTUkllN3kxcWpHWGVkdlBmdHJmUkNQcU1IVktIMXh5UG1sMzdlZERHWlpVempvQ0JKYmVCVzRNRVpWQm45VnVzanBHUV9yVdIB6AFBVV95cUxOdHRhQzBTRHFsdGNqMl9VcS1RbU5QZmFMQ3JjQ0hmc2xybjVBNFBZbXNhVHZZUmVvMnZ1dGxXdFVvMUtBX1dCZExySXJvWVQwMFZVbXJwX0NjUmJnZFVTcklBcmlzVnNVMFh2OFY3TzNwUWFMQW1YTkQ0cWZncnJkYzdnUW42NEljdzhfS0M0TkdRUEkwenl4OW5PMEk2ZXhiZUxTT1ZSVS1mVVFETUh5Z2s2WHl4WmJPOFhQa3ZPX3FPNjdZUk9Ed2ZmYVF2RGlqUjN4dFFtS2ZINnBPQkV0LTdmREo4eFZn?oc=5",
       "score": 57.6,
       "sources": [
         "google_news"
@@ -198,11 +198,51 @@
       "source_count": 1,
       "niche": "travel",
       "region": "IN",
-      "first_seen": "2027-01-01T06:40:39+00:00",
+      "first_seen": "2027-01-01T19:45:19+00:00",
       "raw_samples": [
         {
-          "published": "Thu, 31 Dec 2026 22:30:02 GMT",
-          "source": "Daily Excelsior"
+          "published": "Fri, 01 Jan 2027 07:12:34 GMT",
+          "source": "The Economic Times"
+        }
+      ]
+    },
+    {
+      "id": "a5b0c54f0537",
+      "title": "Annapurna Conservation Area records over 569,000 tourist permits in 2026 - The Tourism Times",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX1h1eFpZSVg0bUVsWHY2S0NEa3NEczlsbzJMVFFNZHdub3JsRTk1MDhSRGxIN0dGbzA0Y3pYRHVLeDNNVklZYzRpSWNjX18yb3c5UTRUUTh5OFF6dnlubk1uRnRPcHE0TXJRVGQtZFNnV0UteW1pN0JzVlVvanVvLXR6ejQ0WlA0WVV1czFTUGtseU1PY2V0d2otUU53MzNheDY5OVFKbEQ4U2",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX1h1eFpZSVg0bUVsWHY2S0NEa3NEczlsbzJMVFFNZHdub3JsRTk1MDhSRGxIN0dGbzA0Y3pYRHVLeDNNVklZYzRpSWNjX18yb3c5UTRUUTh5OFF6dnlubk1uRnRPcHE0TXJRVGQtZFNnV0UteW1pN0JzVlVvanVvLXR6ejQ0WlA0WVV1czFTUGtseU1PY2V0d2otUU53MzNheDY5OVFKbEQ4U2FuQmpPU0ozclNNVUM4YThZ?oc=5",
+      "score": 54.0,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "IN",
+      "first_seen": "2027-01-01T19:45:19+00:00",
+      "raw_samples": [
+        {
+          "published": "Fri, 01 Jan 2027 09:59:00 GMT",
+          "source": "The Tourism Times"
+        }
+      ]
+    },
+    {
+      "id": "935f3a9a51cc",
+      "title": "Coastal destinations ring in 2027 amid grand celebrations - Deccan Herald",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOUlQybnZMbHpnY05lQkdOWnRYNjFoS2s4QXQ4MFZzNW5fV3hiU3UyVlZpbDRyMVgwYkFlamJtU0tuSVBROTA1ejdEdl80ZFVzMGQ3bjZhTjFxREZMYUlMUHdOOWs3MTJETW5yTUVpOEtGamFXUEVNTjU2ZUJERW5ESVZpbE9OUWUxNURtaW40bFhvQmdyb3NBTmV5MzJ2Q0JOVjRmS1NFSHZSND",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUlQybnZMbHpnY05lQkdOWnRYNjFoS2s4QXQ4MFZzNW5fV3hiU3UyVlZpbDRyMVgwYkFlamJtU0tuSVBROTA1ejdEdl80ZFVzMGQ3bjZhTjFxREZMYUlMUHdOOWs3MTJETW5yTUVpOEtGamFXUEVNTjU2ZUJERW5ESVZpbE9OUWUxNURtaW40bFhvQmdyb3NBTmV5MzJ2Q0JOVjRmS1NFSHZSNDhoR1RZ?oc=5",
+      "score": 50.4,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "IN",
+      "first_seen": "2027-01-01T19:45:19+00:00",
+      "raw_samples": [
+        {
+          "published": "Fri, 01 Jan 2027 17:12:28 GMT",
+          "source": "Deccan Herald"
         }
       ]
     },
@@ -211,14 +251,14 @@
       "title": "UN Tourism Announces Best Tourism Villages 2026: 49 Communities Advancing Tourism for Rural Development - UN Tourism",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNTkRKdEZseGJlSXdHamQ2TFkxNVg4Z1EwYkZ3bTFTY3MtMjExRXpKN0dpZEhNQUl0eVVNdHVKczJVTG1fQUdQQWxJaFBHR1ozbmczR1ZuR3ZDQ2ZqMTNfY1QxVE1TOEgzS0ctUHJUS3picVBqMHY5LTNjOURfWE1WY0htZE0?oc=5\" target=\"_blank\">UN Tourism Announces Best To",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTkRKdEZseGJlSXdHamQ2TFkxNVg4Z1EwYkZ3bTFTY3MtMjExRXpKN0dpZEhNQUl0eVVNdHVKczJVTG1fQUdQQWxJaFBHR1ozbmczR1ZuR3ZDQ2ZqMTNfY1QxVE1TOEgzS0ctUHJUS3picVBqMHY5LTNjOURfWE1WY0htZE0?oc=5",
-      "score": 54.0,
+      "score": 46.8,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "travel",
       "region": "IN",
-      "first_seen": "2027-01-01T06:40:39+00:00",
+      "first_seen": "2027-01-01T19:45:19+00:00",
       "raw_samples": [
         {
           "published": "Thu, 10 Dec 2026 08:00:00 GMT",
@@ -227,50 +267,10 @@
       ]
     },
     {
-      "id": "89c3af328513",
-      "title": "New Year’s eve rush gives a leg-up to tourism sector - The Navhind Times",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQSFZKVkdXTy1iUDZJcVNCSUZWSnRUbmNhSE1pNTZLdlV4S0tlaHdNM3Bsb3JEeTZxd0czOFN5TlRWaDRLczFGOXgxa3ZGT0VSNEQwRG1ER2M5TGZhNU96dDQ3RjFKblk0aXBPd0JFMy1obS0tQVBKZWIteU1VVU9PLXpyZDRmajBzYV8teQ?oc=5\" target=\"_blank\">New Year’s eve ru",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSFZKVkdXTy1iUDZJcVNCSUZWSnRUbmNhSE1pNTZLdlV4S0tlaHdNM3Bsb3JEeTZxd0czOFN5TlRWaDRLczFGOXgxa3ZGT0VSNEQwRG1ER2M5TGZhNU96dDQ3RjFKblk0aXBPd0JFMy1obS0tQVBKZWIteU1VVU9PLXpyZDRmajBzYV8teQ?oc=5",
-      "score": 50.4,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "IN",
-      "first_seen": "2027-01-01T06:40:39+00:00",
-      "raw_samples": [
-        {
-          "published": "Thu, 31 Dec 2026 19:56:48 GMT",
-          "source": "The Navhind Times"
-        }
-      ]
-    },
-    {
-      "id": "e97729c3e9f9",
-      "title": "CM launches Gujarat Tourism Policy at Gandhinagar - CMO Gujarat",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOT1dEUG9kVzNIX2MzTnNROGwwdFZSUnZlSGZvbXhtZURIdkFNTWtLeGs5VWlxWGdpVDRoN1F2eWtRM3pXTVBUWHRLMWx3Ym9jQUdHUnVOZ3RQZDB3S0s1aGlRalVWdmc4NmxSNnhVT20zeEdDTHJiODY2b3lDeUE4cHllSktfQ28zS0NENzBR?oc=5\" target=\"_blank\">CM launches Guj",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT1dEUG9kVzNIX2MzTnNROGwwdFZSUnZlSGZvbXhtZURIdkFNTWtLeGs5VWlxWGdpVDRoN1F2eWtRM3pXTVBUWHRLMWx3Ym9jQUdHUnVOZ3RQZDB3S0s1aGlRalVWdmc4NmxSNnhVT20zeEdDTHJiODY2b3lDeUE4cHllSktfQ28zS0NENzBR?oc=5",
-      "score": 46.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "IN",
-      "first_seen": "2027-01-01T06:40:39+00:00",
-      "raw_samples": [
-        {
-          "published": "Tue, 29 Dec 2026 09:34:57 GMT",
-          "source": "CMO Gujarat"
-        }
-      ]
-    },
-    {
-      "id": "4a4bd8871df6",
-      "title": "Sri Lanka Breaks its 2025 Tourism Record, India Remains Biggest Source Market - DD News",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTdISno3WmFaa1hmX2M0b291NHpBWmpqQ045WmtMZ3FjTW01bVlKNTQtakFyNV9qckFtTXd5bTZvajQtZVlXbi0xWGNVTXhKUmVOYk54b1ZHdldKb3JoVkN2NklkY3EtaFJOUmpiV05CV0tyMkgtOFZGaXQ4TThtdjRoY0l0WE5QMHBKa2ZITXNsZVNNUE5hMzJyTnBKYU1qbFJveg?oc=5\" t",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTdISno3WmFaa1hmX2M0b291NHpBWmpqQ045WmtMZ3FjTW01bVlKNTQtakFyNV9qckFtTXd5bTZvajQtZVlXbi0xWGNVTXhKUmVOYk54b1ZHdldKb3JoVkN2NklkY3EtaFJOUmpiV05CV0tyMkgtOFZGaXQ4TThtdjRoY0l0WE5QMHBKa2ZITXNsZVNNUE5hMzJyTnBKYU1qbFJveg?oc=5",
+      "id": "c1735390a871",
+      "title": "January Travel List: 10 Indian Cities To Add To Explore This Month - News18",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMjl0RHBnYmZRS3JESDBXVVBZWEdrNG5DNkNUcU4wOV9QNjFJMGIwRmpxU2o5Q2RXNWJZeUdsVm5XYXFWd2VNODB1SjdVQzJWVFBaamtndktyNG5FbEgwLWVGeVpzcFZqSnVFWjBpbWVPWDVXTFdNakRjSlI4MzU2aUs1UVZfb0dSM1N3a3ZnLWNob1BNVG9ZM0tmTHJzQ2p5ejVnMW4xdHpDWl",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMjl0RHBnYmZRS3JESDBXVVBZWEdrNG5DNkNUcU4wOV9QNjFJMGIwRmpxU2o5Q2RXNWJZeUdsVm5XYXFWd2VNODB1SjdVQzJWVFBaamtndktyNG5FbEgwLWVGeVpzcFZqSnVFWjBpbWVPWDVXTFdNakRjSlI4MzU2aUs1UVZfb0dSM1N3a3ZnLWNob1BNVG9ZM0tmTHJzQ2p5ejVnMW4xdHpDWlJ6MkVmOGtpTklOWGh2TFo0ay14RzVodDRDeTZ5dl9rRGwtM3BtT0tz0gHYAUFVX3lxTFBzNmxlZEppNHhFYWhWZzVLUHEzRjVod19VVFdMb2dpM1ZsUDM3N1FfSVR3dDdGUmtUMHJNanhkY2FhVnU0TlhBYTN4TjZRNkZVYzIzbHVITWlFdnQxa0o4SXdITFJOT0RISVdlU19qRE1UT0tfSXNLRlF4QW5GTjZsVzNWS0pieWJlbkFTY0xNakNJWkw4SzBZSnZwUktQaHUtS0kzVmFIV0UwRHAwNXVDQ0VpUDZQUHE3cTVSY1N5WVQ3WHMydWpiamkwSEJ1SkRpT1JLTXFFMg?oc=5",
       "score": 43.2,
       "sources": [
         "google_news"
@@ -278,19 +278,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "IN",
-      "first_seen": "2027-01-01T06:40:39+00:00",
+      "first_seen": "2027-01-01T19:45:19+00:00",
       "raw_samples": [
         {
-          "published": "Tue, 29 Dec 2026 13:39:00 GMT",
-          "source": "DD News"
+          "published": "Fri, 01 Jan 2027 09:30:03 GMT",
+          "source": "News18"
         }
       ]
     },
     {
-      "id": "6564538e2603",
-      "title": "Vice-President inaugurates Island Tourism Festival-Dweepotsav 2026 in Sri Vijaya Puram; highlights Andaman and Nicobar Islands’ tourism potential - vicepresidentofindia.nic.in",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAJBVV95cUxNdmxLT21wNS12UXBFN3h1cXZLaWh2M2l0d1d4MFU0M2p6NWkzb1FWSnlLVTJ6OGJzbVpRWFZZc3VNUTh5NS1BUVhqcnZVVzl3aG1UMVF1aFlmcnBWRVBLRXpfcy0zaHZnVG8tZ1NKVXQ1eHo2THM2Tm5veWRvZ0lwVXp1U1d1cTV1enFwRXZCd2JHaVpWX0thX3E4WmVZTmE4TWlvN0Njd1I4Sm",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNdmxLT21wNS12UXBFN3h1cXZLaWh2M2l0d1d4MFU0M2p6NWkzb1FWSnlLVTJ6OGJzbVpRWFZZc3VNUTh5NS1BUVhqcnZVVzl3aG1UMVF1aFlmcnBWRVBLRXpfcy0zaHZnVG8tZ1NKVXQ1eHo2THM2Tm5veWRvZ0lwVXp1U1d1cTV1enFwRXZCd2JHaVpWX0thX3E4WmVZTmE4TWlvN0Njd1I4SmVQTEZlM2d4U3NNRFhKZ0lkTDVzaXloTGlJV2lodzFQZklIdGRTQVNkd1FINmVOR1FkTDhNc1J1SEE5S09XTTloVDdVYUF5aXlNWERyM0RSUEw2MUZ4OGJNYzJ3UHk0R2lC?oc=5",
+      "id": "a5cd57706784",
+      "title": "Editorial. Unsustainable tourism - BusinessLine",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPX21JdERVY1VtQnlyNHJoc3FBY0t3RkN3TlU0Z1VvTXJoZFpxYUt5LXl3Q09PNEh6ZHl3RmEtMFpWT19qXy1tc2dvLTU4bnU4cmFQTDdHcHBwRjJkMW1hSDI5blg1MFNzVE9nRXZvWVl4b3kyQjdwWExaZFNPUmV2M29Xd3NBRHVwMW5YME81T0E5b0ZxMjNwaE9mRFfSAaMBQVVfeXFMTmRQZV",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX21JdERVY1VtQnlyNHJoc3FBY0t3RkN3TlU0Z1VvTXJoZFpxYUt5LXl3Q09PNEh6ZHl3RmEtMFpWT19qXy1tc2dvLTU4bnU4cmFQTDdHcHBwRjJkMW1hSDI5blg1MFNzVE9nRXZvWVl4b3kyQjdwWExaZFNPUmV2M29Xd3NBRHVwMW5YME81T0E5b0ZxMjNwaE9mRFfSAaMBQVVfeXFMTmRQZVF0dlQzbC1meV9BQmxrV01NdXRyR0hOdVBJQ3NGOGVFVXZtd1dXLVZFMXR2QVBVWFJwQ0doRTRFX0IyaW90WnZOWDVuaUVtYjFYdUlKOEZuSDhTYnU4a1lTSXNVeU4zaWJXOGlaV2lqcE9MOGVpNzVDbk40cmMwcDdCQkhBZ2EyNTh6VkVIbmFhb1BEN01TaDItTWUyNS01cw?oc=5",
       "score": 39.6,
       "sources": [
         "google_news"
@@ -298,19 +298,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "IN",
-      "first_seen": "2027-01-01T06:40:39+00:00",
+      "first_seen": "2027-01-01T19:45:19+00:00",
       "raw_samples": [
         {
-          "published": "Sun, 27 Dec 2026 08:00:00 GMT",
-          "source": "vicepresidentofindia.nic.in"
+          "published": "Wed, 30 Dec 2026 15:49:24 GMT",
+          "source": "BusinessLine"
         }
       ]
     },
     {
-      "id": "31e0653dc55c",
-      "title": "Dweepotsav 2026 Concludes with Message of Unity, Sustainable Tourism and Island Development: LG calls for responsible tourism, cleanliness and promotion of local talent - ANDAMAN SHEEKHA",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTFBrcHh5U2YtQmFNUGktVnd5azRoSU9McEFqTFA3M01ScVFfZTFKaUlfcVJpcDRjRm1oSnlJQlFVRW5pd2ttYXpFMGt3?oc=5\" target=\"_blank\">Dweepotsav 2026 Concludes with Message of Unity, Sustainable Tourism and Island Development: LG calls for r",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBrcHh5U2YtQmFNUGktVnd5azRoSU9McEFqTFA3M01ScVFfZTFKaUlfcVJpcDRjRm1oSnlJQlFVRW5pd2ttYXpFMGt3?oc=5",
+      "id": "6a2b6afa1378",
+      "title": "How Residents, Airline Hubs and State Money Kept Gulf Tourism Afloat in 2026 - Skift",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSlV2dk11dTJYVWdJa25UeW10UzJpQ1FRUDVST21ndVdjWlJUeTRfbUZsZ01YMGpMZ1FNOGZYUFVISThxbTRLc3p4VTBkLW85ODFuZW11VGdJWVpiaTdSZG1nUTMxY0xnQVJsVUI3NXpOaERGN1A4WFo0b1dGenNaVndXNHJ3RmtBR1lISnV5cGF0OUhqSlZaa2RzeVoxcFdCWVN6NW5JYVY?oc",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSlV2dk11dTJYVWdJa25UeW10UzJpQ1FRUDVST21ndVdjWlJUeTRfbUZsZ01YMGpMZ1FNOGZYUFVISThxbTRLc3p4VTBkLW85ODFuZW11VGdJWVpiaTdSZG1nUTMxY0xnQVJsVUI3NXpOaERGN1A4WFo0b1dGenNaVndXNHJ3RmtBR1lISnV5cGF0OUhqSlZaa2RzeVoxcFdCWVN6NW5JYVY?oc=5",
       "score": 36.0,
       "sources": [
         "google_news"
@@ -318,19 +318,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "IN",
-      "first_seen": "2027-01-01T06:40:39+00:00",
+      "first_seen": "2027-01-01T19:45:19+00:00",
       "raw_samples": [
         {
-          "published": "Thu, 31 Dec 2026 18:03:58 GMT",
-          "source": "ANDAMAN SHEEKHA"
+          "published": "Fri, 01 Jan 2027 06:01:00 GMT",
+          "source": "Skift"
         }
       ]
     },
     {
-      "id": "9c921ffe4d81",
-      "title": "Forest Department introduces mandatory online green pass for Nelliyampathy tourism - Onmanorama",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQQXVKNU9ENUt0VmRuS2dnY3NVRjRWMEZ0TXA2azNfLVpLY1F0bGdUM2YzbHlSMGtMMUVubVdkc1JpSzBLaHpHaklSUV9wN0JMMnV1RThOd28yV1BCZDJzc2wxZzFCc2NkdjlwNWRVRENja0lWR09oZE16RFpDQWw4c0lfLWR1eVgteHVTQ2pZbGVXWjVHT083WA?oc=5\" target=\"_blank\">F",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQXVKNU9ENUt0VmRuS2dnY3NVRjRWMEZ0TXA2azNfLVpLY1F0bGdUM2YzbHlSMGtMMUVubVdkc1JpSzBLaHpHaklSUV9wN0JMMnV1RThOd28yV1BCZDJzc2wxZzFCc2NkdjlwNWRVRENja0lWR09oZE16RFpDQWw4c0lfLWR1eVgteHVTQ2pZbGVXWjVHT083WA?oc=5",
+      "id": "0efb2438f4b2",
+      "title": "The 2027 reset: What changes for your money, phone and air travel this year - The Federal",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQkJtQnN0RXY1S2NUTWFrTlpRNlM0RzA3c04xcl9ETFhZQWJGQkhGdkpiYW5FZWh4N2RMaXJqOWJaTFJ2U0Q2VWpUdTdIMXo3QWdlRmgzTG9nLWtEWW5GSDY5OUxmX2NaOGlJMDc0RXUtWUJfeFZvVzJOZzBNX1I1djFCejNhSEtf?oc=5\" target=\"_blank\">The 2027 reset: What ch",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQkJtQnN0RXY1S2NUTWFrTlpRNlM0RzA3c04xcl9ETFhZQWJGQkhGdkpiYW5FZWh4N2RMaXJqOWJaTFJ2U0Q2VWpUdTdIMXo3QWdlRmgzTG9nLWtEWW5GSDY5OUxmX2NaOGlJMDc0RXUtWUJfeFZvVzJOZzBNX1I1djFCejNhSEtf?oc=5",
       "score": 32.4,
       "sources": [
         "google_news"
@@ -338,19 +338,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "IN",
-      "first_seen": "2027-01-01T06:40:39+00:00",
+      "first_seen": "2027-01-01T19:45:19+00:00",
       "raw_samples": [
         {
-          "published": "Thu, 31 Dec 2026 09:42:46 GMT",
-          "source": "Onmanorama"
+          "published": "Fri, 01 Jan 2027 09:26:29 GMT",
+          "source": "The Federal"
         }
       ]
     },
     {
-      "id": "26c59619b0c6",
-      "title": "Before the U.S. Strike, Cuba’s Tourism Industry Was Already in Free Fall - WSJ",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNRWdBd2hJYXV2NGYzQVY1d1VjblFCUm02aEszOWhYekVvdXpTUHVTUmJRbFFHYzlFc2pKMl9WMW5LV2pmVzM5T0lFYzJ1aEpoTDdRc0pEOVpTU0FxNFF1UnJpb0lYSDNMZ2p5NUFlS3dPUTI3SkNFWFpWRU1uUFhma0duWjFYaVVfUVhhTXlpUC14NUdtWWdMRHNvWEFHNTZSWlFtazY1UWdYLV",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRWdBd2hJYXV2NGYzQVY1d1VjblFCUm02aEszOWhYekVvdXpTUHVTUmJRbFFHYzlFc2pKMl9WMW5LV2pmVzM5T0lFYzJ1aEpoTDdRc0pEOVpTU0FxNFF1UnJpb0lYSDNMZ2p5NUFlS3dPUTI3SkNFWFpWRU1uUFhma0duWjFYaVVfUVhhTXlpUC14NUdtWWdMRHNvWEFHNTZSWlFtazY1UWdYLVlzT1VEaUFXWQ?oc=5",
+      "id": "c44ec76256a3",
+      "title": "Ottila International joins Japan’s Adventure Inc group - Travel Trade Journal",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQMDBtcnF0dlNmMnFLXzBqOXktZkVzbS1hNEc5V0Nxc2M1YkxTaVgtZkR6a2FaeENoX2k5ekkyNy1EUl9xTVNVVU1iYjZIZTI0Q0lJZWphODdEZlBNcGNOSGdOOUtWVFNvR1FqaEpxdTgtSGYyR3ktLXNpTXkzWmRQRWoxcm4yV2lnMDFYY0FB?oc=5\" target=\"_blank\">Ottila Internat",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMDBtcnF0dlNmMnFLXzBqOXktZkVzbS1hNEc5V0Nxc2M1YkxTaVgtZkR6a2FaeENoX2k5ekkyNy1EUl9xTVNVVU1iYjZIZTI0Q0lJZWphODdEZlBNcGNOSGdOOUtWVFNvR1FqaEpxdTgtSGYyR3ktLXNpTXkzWmRQRWoxcm4yV2lnMDFYY0FB?oc=5",
       "score": 28.8,
       "sources": [
         "google_news"
@@ -358,19 +358,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "IN",
-      "first_seen": "2027-01-01T06:40:39+00:00",
+      "first_seen": "2027-01-01T19:45:19+00:00",
       "raw_samples": [
         {
-          "published": "Fri, 01 Jan 2027 00:00:00 GMT",
-          "source": "WSJ"
+          "published": "Fri, 01 Jan 2027 16:17:56 GMT",
+          "source": "Travel Trade Journal"
         }
       ]
     },
     {
-      "id": "46640c734aa5",
-      "title": "Gujarat CM & DyCM Launch Gujarat Tourism Policy 2026-2030: 25% Subsidy - CMO Gujarat",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPYU5SeTJDM3E1YW83V1FWN1dPVi1McTdRSmNDcG0tQnBzV1Vsc2drRDRabUxPTEc5MEh5WXJEdXBJeDNLZ0tTVDZEOENBd2pnZmJkOWlEd0Z3aG1FSEZmMlpQLXZUWWhhVGlwMi1MYVdhSjdVMFV1a1pNMWpxYW1mcXhHOURveUdhTUtBUHFZbHR2Nk1mRGVkYg?oc=5\" target=\"_blank\">G",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYU5SeTJDM3E1YW83V1FWN1dPVi1McTdRSmNDcG0tQnBzV1Vsc2drRDRabUxPTEc5MEh5WXJEdXBJeDNLZ0tTVDZEOENBd2pnZmJkOWlEd0Z3aG1FSEZmMlpQLXZUWWhhVGlwMi1MYVdhSjdVMFV1a1pNMWpxYW1mcXhHOURveUdhTUtBUHFZbHR2Nk1mRGVkYg?oc=5",
+      "id": "38e478c610ae",
+      "title": "TAAN develops three wellness trekking circuits in Annapurna region - The Tourism Times",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPMzZyN3RaV19aaFB4WHRmaE93QWZIaDFleG80Vm5Ib3hYV3VHV19McXBDQllXd09ldXZjLVZxRDE3aE9GaTBWX3hiMV9RSXNSRGJYSEs2X2ZiWkx0cmJuc0RkZFNjSzU1ZW1NdU9KZE5DdV9MQ3NOQmFNMlU0TjZyS05fYWJ1TW9JOHJMT2xfRU9QTE85SkdEWWFLVzh6bmRYR2haQ1d6eWU3Vl",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMzZyN3RaV19aaFB4WHRmaE93QWZIaDFleG80Vm5Ib3hYV3VHV19McXBDQllXd09ldXZjLVZxRDE3aE9GaTBWX3hiMV9RSXNSRGJYSEs2X2ZiWkx0cmJuc0RkZFNjSzU1ZW1NdU9KZE5DdV9MQ3NOQmFNMlU0TjZyS05fYWJ1TW9JOHJMT2xfRU9QTE85SkdEWWFLVzh6bmRYR2haQ1d6eWU3VlNEMVBFRUEwZW8?oc=5",
       "score": 25.2,
       "sources": [
         "google_news"
@@ -378,19 +378,19 @@
       "source_count": 1,
       "niche": "travel",
       "region": "IN",
-      "first_seen": "2027-01-01T06:40:39+00:00",
+      "first_seen": "2027-01-01T19:45:19+00:00",
       "raw_samples": [
         {
-          "published": "Sun, 27 Dec 2026 18:30:00 GMT",
-          "source": "CMO Gujarat"
+          "published": "Fri, 01 Jan 2027 06:42:00 GMT",
+          "source": "The Tourism Times"
         }
       ]
     },
     {
-      "id": "6284beb30831",
-      "title": "Foodie Trips, Music Tourism & More: What Will Travel Look Like For Globetrotters In 2027? - Curly Tales",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPeFFheDdPcGFHR0wxMTNxZ3VTbGhnZDdiaW5tRGNHWHdRa3hVRjFYWTJfOFpNUFpsTmNKTnVLZkg0dnhRaWNmT3hvekZTaVhCX2VJc2JCSUZISlNRVWFfLWNUcXNXdWgzd25BMmxyVWxzT0o5UDRMNDZuWmMyMFRMRUtGQnlpaHFsdFdESVJWRERRa2NvOVFBYVI2RUkyRXV4dGpXQV9ZczhVbk",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeFFheDdPcGFHR0wxMTNxZ3VTbGhnZDdiaW5tRGNHWHdRa3hVRjFYWTJfOFpNUFpsTmNKTnVLZkg0dnhRaWNmT3hvekZTaVhCX2VJc2JCSUZISlNRVWFfLWNUcXNXdWgzd25BMmxyVWxzT0o5UDRMNDZuWmMyMFRMRUtGQnlpaHFsdFdESVJWRERRa2NvOVFBYVI2RUkyRXV4dGpXQV9ZczhVbkZUNnVBUjV0Rk5hRWfSAbwBQVVfeXFMTVdVbU5PdXUyTllzQVRDUTFvc2s2RGJwOG93Y2RwbWJIRmhTM29EOElXTHFGLTFvVVVYeHFKV0J6RGtVTlhJV29qZ1M5Z3FiREg4Y1VMallWY09mbmpYXzk1cFlURGQ4V2JuZFhMTnhMRU5MaXlmd3pnek85WUZFbHQxSnRfUzZQSnZRdkJRQ3g3MUVuUUpsdFBaMWhGd2FsOUtGcVhuV19qRU5zZjZMZXMyV2FUMFEzWnpPT1k?oc=5",
+      "id": "8bbf107ce463",
+      "title": "Govt orders tighter safety at adventure tourism sites - The Times of India",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPZVRIcmlfbzVVWVZfVjRoS014akZMRE1aX0gzc0dCZDUwRnpzQ0gwMVlTRFJvZ3NwZ2p2dDJWeTZIekZmZE85cWdoX19udk1mRkRZS0dYWU9oVERWREhZcTB3N2ptLVBuSEdMZy1vb2R0Qmx1THZVRFpXV1JSSkExMnpPTGxteVFKYTNoZGFRbEdjYllQWnFOZGhwTDBxbHVCeFh4LV9GLWdsd3",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZVRIcmlfbzVVWVZfVjRoS014akZMRE1aX0gzc0dCZDUwRnpzQ0gwMVlTRFJvZ3NwZ2p2dDJWeTZIekZmZE85cWdoX19udk1mRkRZS0dYWU9oVERWREhZcTB3N2ptLVBuSEdMZy1vb2R0Qmx1THZVRFpXV1JSSkExMnpPTGxteVFKYTNoZGFRbEdjYllQWnFOZGhwTDBxbHVCeFh4LV9GLWdsd3drMGViMWJMQzgyTXZ2WEdYcUVrbXd1bFdVeTJKaktIdnXSAdIBQVVfeXFMTm9JZWRSbk5PXzdJY0ctNzZaYWJLXzU5UjBRMmRKLTRjTE1hT1RhbnBfNHEzQWpJS1c4eEgxUUtaazM4X2xqYTBLblZrWU5hYmgtdkdzMk9RS3BZSmFqQ3NwQTBnbzZseVdsVHVwNHhLeVdGeXFkNHoydTRkMVpteXFMX0J2dnpCSjI0N05GQWJ6Qm5BajUzVTdZXzBILVpyM0dsbFI1LXF3OEhndC1mYjZNUFA0aFJubGJhSXNpb2xHUzU5YTNQRl9zNHhhVGJkU3BB?oc=5",
       "score": 21.6,
       "sources": [
         "google_news"
@@ -398,11 +398,11 @@
       "source_count": 1,
       "niche": "travel",
       "region": "IN",
-      "first_seen": "2027-01-01T06:40:39+00:00",
+      "first_seen": "2027-01-01T19:45:19+00:00",
       "raw_samples": [
         {
-          "published": "Thu, 31 Dec 2026 13:11:23 GMT",
-          "source": "Curly Tales"
+          "published": "Fri, 01 Jan 2027 15:47:00 GMT",
+          "source": "The Times of India"
         }
       ]
     }
