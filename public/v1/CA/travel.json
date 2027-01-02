@@ -2,23 +2,23 @@
   "schema_version": 1,
   "niche": "travel",
   "region": "CA",
-  "generated_at": "2027-01-01T19:54:06+00:00",
+  "generated_at": "2027-01-02T06:03:58+00:00",
   "cache_ttl_hours": 6,
-  "count": 19,
+  "count": 16,
   "trends": [
     {
       "id": "67abbde1f9fd",
       "title": "Kelowna only Canadian city named as top travel destination by CNN Travel - Castanet",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxON1kxcThPVVBxLV9WWWstUTdzTUxOcnl1Q1VMaFdRNDAzSmljaHNFUFNjend1NWRwMkdFQjJMTGpPYjJkVmZMdWhEaWN2NTVScmcxT3NqS2FLb3ptM19kcnFtSVhaSHJCSDY5ZGdnN3hXR0pvUEhob3BfS2doZWJwNGNiQlVlTXdWWnA2X1AzR3NsS29fQU9jTEJuWHFQeXBEWjNpUUtIQTBjb1",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON1kxcThPVVBxLV9WWWstUTdzTUxOcnl1Q1VMaFdRNDAzSmljaHNFUFNjend1NWRwMkdFQjJMTGpPYjJkVmZMdWhEaWN2NTVScmcxT3NqS2FLb3ptM19kcnFtSVhaSHJCSDY5ZGdnN3hXR0pvUEhob3BfS2doZWJwNGNiQlVlTXdWWnA2X1AzR3NsS29fQU9jTEJuWHFQeXBEWjNpUUtIQTBjb1lzN3Z0ZlBQREdUTnl0?oc=5",
-      "score": 90.0,
+      "score": 86.4,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "travel",
       "region": "CA",
-      "first_seen": "2027-01-01T19:45:17+00:00",
+      "first_seen": "2027-01-02T05:55:00+00:00",
       "raw_samples": [
         {
           "published": "Fri, 01 Jan 2027 18:46:00 GMT",
@@ -27,18 +27,38 @@
       ]
     },
     {
-      "id": "c72dced6ecf0",
-      "title": "How N.S. tourism is adapting to the rise of AI vacation planners - CBC",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPR3Q4T01VTk1OV0JJT0FwS3J0Yjk2NjFSWV9scUtlcVJZXzBVU25HME9oX3BMcEVNd1ZlYk5aYWRXenpFQnlyUHR2UkJsYmRnY2I1NGdLbXlqcW1WSGlWbTlpQnRlMlpPcm9iN3M4WTNudUhUT0lCV3hxNUw1M0xRdEY3SUdwdw?oc=5\" target=\"_blank\">How N.S. tourism is adapt",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR3Q4T01VTk1OV0JJT0FwS3J0Yjk2NjFSWV9scUtlcVJZXzBVU25HME9oX3BMcEVNd1ZlYk5aYWRXenpFQnlyUHR2UkJsYmRnY2I1NGdLbXlqcW1WSGlWbTlpQnRlMlpPcm9iN3M4WTNudUhUT0lCV3hxNUw1M0xRdEY3SUdwdw?oc=5",
-      "score": 86.4,
+      "id": "f8dd621dbb41",
+      "title": "Travel Advisory: Jordan – January 2, 2027 - U.S. Embassy in Jordan (.gov)",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5meGNaQ2FSamdDZ0V6SzlwYWdyZl8tWmVDTmczYTNNd1JiM2Jra2RPdlZBVWZUT29VcENDUWN0VHIwTGFkcDZVT3pYN0hpd2ZlUW50MFl2RlJOQWI4VjFTSGZRLWhidVlFVjAtTDJBbU4?oc=5\" target=\"_blank\">Travel Advisory: Jordan – January 2, 2027</a>&nbsp;&nbsp",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5meGNaQ2FSamdDZ0V6SzlwYWdyZl8tWmVDTmczYTNNd1JiM2Jra2RPdlZBVWZUT29VcENDUWN0VHIwTGFkcDZVT3pYN0hpd2ZlUW50MFl2RlJOQWI4VjFTSGZRLWhidVlFVjAtTDJBbU4?oc=5",
+      "score": 82.8,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "travel",
       "region": "CA",
-      "first_seen": "2027-01-01T19:45:17+00:00",
+      "first_seen": "2027-01-02T05:55:00+00:00",
+      "raw_samples": [
+        {
+          "published": "Sat, 02 Jan 2027 00:57:24 GMT",
+          "source": "U.S. Embassy in Jordan (.gov)"
+        }
+      ]
+    },
+    {
+      "id": "c72dced6ecf0",
+      "title": "How N.S. tourism is adapting to the rise of AI vacation planners - CBC",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPR3Q4T01VTk1OV0JJT0FwS3J0Yjk2NjFSWV9scUtlcVJZXzBVU25HME9oX3BMcEVNd1ZlYk5aYWRXenpFQnlyUHR2UkJsYmRnY2I1NGdLbXlqcW1WSGlWbTlpQnRlMlpPcm9iN3M4WTNudUhUT0lCV3hxNUw1M0xRdEY3SUdwdw?oc=5\" target=\"_blank\">How N.S. tourism is adapt",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR3Q4T01VTk1OV0JJT0FwS3J0Yjk2NjFSWV9scUtlcVJZXzBVU25HME9oX3BMcEVNd1ZlYk5aYWRXenpFQnlyUHR2UkJsYmRnY2I1NGdLbXlqcW1WSGlWbTlpQnRlMlpPcm9iN3M4WTNudUhUT0lCV3hxNUw1M0xRdEY3SUdwdw?oc=5",
+      "score": 75.6,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "CA",
+      "first_seen": "2027-01-02T05:55:00+00:00",
       "raw_samples": [
         {
           "published": "Fri, 01 Jan 2027 10:04:46 GMT",
@@ -47,50 +67,10 @@
       ]
     },
     {
-      "id": "6f6e284056a1",
-      "title": "Travel not recommended on some local highways around Swift Current - SwiftCurrentOnline",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVZSUUVFdmlqWEprTGJtQnFyNlhzdlZJTl96NGU0dXR5THI4UHFLTHBFOFpiaFIyenFQT2FaZWxaSzhFUjZkZEZPVDl1LWMtaVJaMUNEUUtXQVRtRUtoZFhfRXdTTHhKRi01dW1ZT084RGdlaUVPNUQ5R3Fwa2JFREpIc2xUVll3WWp5UHNtUUdMUVc1a1BLRmF3YXVaeUo4Z0p4aDV1SS1lZE",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVZSUUVFdmlqWEprTGJtQnFyNlhzdlZJTl96NGU0dXR5THI4UHFLTHBFOFpiaFIyenFQT2FaZWxaSzhFUjZkZEZPVDl1LWMtaVJaMUNEUUtXQVRtRUtoZFhfRXdTTHhKRi01dW1ZT084RGdlaUVPNUQ5R3Fwa2JFREpIc2xUVll3WWp5UHNtUUdMUVc1a1BLRmF3YXVaeUo4Z0p4aDV1SS1lZEE?oc=5",
-      "score": 82.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "CA",
-      "first_seen": "2027-01-01T19:45:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 01 Jan 2027 17:06:26 GMT",
-          "source": "SwiftCurrentOnline"
-        }
-      ]
-    },
-    {
-      "id": "d2759e8e1bfe",
-      "title": "RWB Get-A-Ways bringing Canadian travel opportunities to Brandon with January presentations - bdnmb.ca",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOYVRrRWo1dHhwMmdYNXYtMEZ2NTVuQW9JTWpUTzBzQS00ODVQS3N4eUpMbmZYWnpReHRfYkJsdUJha1N0bWtjb1FmTEpINi1UaEtyelpVWks5QmdCVWNwRlFlZFdDd2FkaEMwTXZvbFZHR3ppajFTRThsaXhfYWxzQVYyY0JGMmhwNXJBX0FEUzdCTEFXNG9nTmQxN1NRS2FQTEcyLTFzYVJBTn",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYVRrRWo1dHhwMmdYNXYtMEZ2NTVuQW9JTWpUTzBzQS00ODVQS3N4eUpMbmZYWnpReHRfYkJsdUJha1N0bWtjb1FmTEpINi1UaEtyelpVWks5QmdCVWNwRlFlZFdDd2FkaEMwTXZvbFZHR3ppajFTRThsaXhfYWxzQVYyY0JGMmhwNXJBX0FEUzdCTEFXNG9nTmQxN1NRS2FQTEcyLTFzYVJBTnpIR3c?oc=5",
-      "score": 75.6,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "CA",
-      "first_seen": "2027-01-01T19:45:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 01 Jan 2027 18:08:43 GMT",
-          "source": "bdnmb.ca"
-        }
-      ]
-    },
-    {
-      "id": "0323a9c42213",
-      "title": "Travelling in 2027? New travel rules you need to know before your next flight - NOW Toronto",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40WTZfWjhEa0ZUeVY3aXYxbVhIeUdZckpOUlB2am04OWFzNzRlYm1SXzl1UEtBOXFSdE51MmJHYTRSa2I2Q3pTbVNCY2dRODVWMVpkamFBczBCUUdOdGdwNU85ZktFRGs?oc=5\" target=\"_blank\">Travelling in 2027? New travel rules you need to know before your ne",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40WTZfWjhEa0ZUeVY3aXYxbVhIeUdZckpOUlB2am04OWFzNzRlYm1SXzl1UEtBOXFSdE51MmJHYTRSa2I2Q3pTbVNCY2dRODVWMVpkamFBczBCUUdOdGdwNU85ZktFRGs?oc=5",
+      "id": "d896676fb24f",
+      "title": "Canada updates travel advisory for the United States and other tourist countries - insauga.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRnd2NEw2RlF2WDVNdklhcWRqcW52V2N2Q296Z0l5UmJaMy1xOHJYTHFQWEx5alJsVGNVZXR6QkFKRXBCaUJmN0FVdDI1dFgyYlBZLS1lTGI3Y2JfM1luRUt6UmNtbVFmdThVMW0zblFMaVZNUlJNdm5TT0hWOXljQVRpTnM4cE9EbTQ0RTNCUXd5eUNkY1dXTVpnS1hwYVpqN3Iwbm5GckE?oc",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRnd2NEw2RlF2WDVNdklhcWRqcW52V2N2Q296Z0l5UmJaMy1xOHJYTHFQWEx5alJsVGNVZXR6QkFKRXBCaUJmN0FVdDI1dFgyYlBZLS1lTGI3Y2JfM1luRUt6UmNtbVFmdThVMW0zblFMaVZNUlJNdm5TT0hWOXljQVRpTnM4cE9EbTQ0RTNCUXd5eUNkY1dXTVpnS1hwYVpqN3Iwbm5GckE?oc=5",
       "score": 72.0,
       "sources": [
         "google_news"
@@ -98,271 +78,7 @@
       "source_count": 1,
       "niche": "travel",
       "region": "CA",
-      "first_seen": "2027-01-01T19:45:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 01 Jan 2027 14:02:01 GMT",
-          "source": "NOW Toronto"
-        }
-      ]
-    },
-    {
-      "id": "1d2a96238491",
-      "title": "Ravaged by wildfire, this Canadian masterpiece is making a comeback | Travel - GOLF.com",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9kTEtnMDVmNEwwSnFmczNhTU9HUjZUek0zd3F4OVNKTnNUWVRjcnpLdm1sV0N5TDA5elAybXJSOFdOMnk2YVI4c3ZRNS1xN3dKRTRoWGlzR2Z5UjZGNVJKWkVYOThnY0t4MnlUZWVMRTU?oc=5\" target=\"_blank\">Ravaged by wildfire, this Canadian masterpiece is making",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kTEtnMDVmNEwwSnFmczNhTU9HUjZUek0zd3F4OVNKTnNUWVRjcnpLdm1sV0N5TDA5elAybXJSOFdOMnk2YVI4c3ZRNS1xN3dKRTRoWGlzR2Z5UjZGNVJKWkVYOThnY0t4MnlUZWVMRTU?oc=5",
-      "score": 68.4,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "CA",
-      "first_seen": "2027-01-01T19:45:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 01 Jan 2027 18:46:53 GMT",
-          "source": "GOLF.com"
-        }
-      ]
-    },
-    {
-      "id": "99c577692a23",
-      "title": "Up to 15 cm of snow could make New Year’s Day travel hazardous in Ontario - insauga.com",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNeGpCeWk3bVhBc2w1d1ZPUGxjN0VTLW1nazd6dExiNXZuTUcxblRPaFJSY0dIdVdVQUJWaDZMWTJvb2MxY01oVVQ0eTRfNDlwZ2FvMGFUc29hWEd4cGRvTGlXTENqUmdVU1pjemozdDJTbUxIMjQxWHlqTlR4dEd0TWlkUFZqNTNsRHdNYWRndjNPbmxsUzBlV3pUa3hjZw?oc=5\" target=\"_",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeGpCeWk3bVhBc2w1d1ZPUGxjN0VTLW1nazd6dExiNXZuTUcxblRPaFJSY0dIdVdVQUJWaDZMWTJvb2MxY01oVVQ0eTRfNDlwZ2FvMGFUc29hWEd4cGRvTGlXTENqUmdVU1pjemozdDJTbUxIMjQxWHlqTlR4dEd0TWlkUFZqNTNsRHdNYWRndjNPbmxsUzBlV3pUa3hjZw?oc=5",
-      "score": 64.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "CA",
-      "first_seen": "2027-01-01T19:45:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 01 Jan 2027 13:46:44 GMT",
-          "source": "insauga.com"
-        }
-      ]
-    },
-    {
-      "id": "b971bd65b23c",
-      "title": "The World’s 10 Best Adventure Travel Destinations For 2027, According To PlanetaEXO - Forbes",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPTzY5Y2hNeVhLckFCQlpuNkU2SnBScE8xa0Rtb0JodjVsRkVERDRVU3dYWjhDbDlaLWVTc3hvZktiYzRZLU03cXRRVS1SMmFSQ2RHMGFIZEFJSEJYNHJ1bTRLc1d1akpUUGtrVk84QVNFN0NKLTVZeFhSN0VqSmZWUThJcUxEZHhrU01ENWlPUTEtakZoTXB4Z0dtOWdsTWhTWmRuRFRUekc1R3",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTzY5Y2hNeVhLckFCQlpuNkU2SnBScE8xa0Rtb0JodjVsRkVERDRVU3dYWjhDbDlaLWVTc3hvZktiYzRZLU03cXRRVS1SMmFSQ2RHMGFIZEFJSEJYNHJ1bTRLc1d1akpUUGtrVk84QVNFN0NKLTVZeFhSN0VqSmZWUThJcUxEZHhrU01ENWlPUTEtakZoTXB4Z0dtOWdsTWhTWmRuRFRUekc1R3VfSE9oeEJhNXRaRDNCRFo3Z2Q5bE1scVhGZ24ycXVfRzY?oc=5",
-      "score": 61.2,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "CA",
-      "first_seen": "2027-01-01T19:45:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Wed, 30 Dec 2026 18:22:08 GMT",
-          "source": "Forbes"
-        }
-      ]
-    },
-    {
-      "id": "bd1d5e2c83cd",
-      "title": "From Dubai to Mecca, Iran war exposes Gulf tourism divide - Al-Monitor",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0xwTTUzZzhoLVNvcVdvNlExMlpCMW5kdVcxNm42YUdMb1dVekJJbEpYQXQ1N0FhRW5zakROTGNOUGxUbUZRNi1JbGF1OVNXVzJ4NFFfcDRyTWhhUVRWTjJuVmZlT29NeGVPN0d5WDhHdGNDUXFFdkZMYlN3SFdmRWhqVXBPMi1pbFI2U0lhRW04LWI4SDg5Sg?oc=5\" target=\"_blank\">F",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0xwTTUzZzhoLVNvcVdvNlExMlpCMW5kdVcxNm42YUdMb1dVekJJbEpYQXQ1N0FhRW5zakROTGNOUGxUbUZRNi1JbGF1OVNXVzJ4NFFfcDRyTWhhUVRWTjJuVmZlT29NeGVPN0d5WDhHdGNDUXFFdkZMYlN3SFdmRWhqVXBPMi1pbFI2U0lhRW04LWI4SDg5Sg?oc=5",
-      "score": 57.6,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "CA",
-      "first_seen": "2027-01-01T19:45:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 01 Jan 2027 08:46:20 GMT",
-          "source": "Al-Monitor"
-        }
-      ]
-    },
-    {
-      "id": "a7182ea725a8",
-      "title": "Yeti’s New Travel Accessory Is One of Its Best Innovations in Years - Gear Patrol",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE0xd2duNXRvRFlzV191cldZTHhIWkktejVNQnQ1ZTl0OTdtVlF5UjBjZ1Nuc0t1SE5ETmFtVnAtTHhNUW9MWjJKRnNsWnM4MVhTWXg4Zi1aSkdEdUVWOFE2WXlUSnRtcU9aYTdfVzY3Y3BJVGdoUlZjQ3FIM2w?oc=5\" target=\"_blank\">Yeti’s New Travel Accessory Is One of It",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xd2duNXRvRFlzV191cldZTHhIWkktejVNQnQ1ZTl0OTdtVlF5UjBjZ1Nuc0t1SE5ETmFtVnAtTHhNUW9MWjJKRnNsWnM4MVhTWXg4Zi1aSkdEdUVWOFE2WXlUSnRtcU9aYTdfVzY3Y3BJVGdoUlZjQ3FIM2w?oc=5",
-      "score": 54.0,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "CA",
-      "first_seen": "2027-01-01T19:45:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 01 Jan 2027 15:36:18 GMT",
-          "source": "Gear Patrol"
-        }
-      ]
-    },
-    {
-      "id": "a99b6a361c59",
-      "title": "Storm Éric slams France, snarling holiday travel with wind, rain and snow - Toronto Star",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNk1qNzdPRUlHQ1VrWEhsNlRlU3JZY3d0cVJ6ZkhCT1F6YWlSZDVUOUN5UURxc2x1QjVmSlpBamZGcVIxSko5UmlTcGR3enJaOWxfYkM1VFpOZ1l1VjN0N0M0Ul8wUnNGMnEyaFBDT3N5b2V3WW4zWDV0N2RVZDZ5TGpVOE9Fck81SlBuRkpfWlJlNXY1VnR3eDlMcEZUSkxzZFdOc2t2OGE5cE",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNk1qNzdPRUlHQ1VrWEhsNlRlU3JZY3d0cVJ6ZkhCT1F6YWlSZDVUOUN5UURxc2x1QjVmSlpBamZGcVIxSko5UmlTcGR3enJaOWxfYkM1VFpOZ1l1VjN0N0M0Ul8wUnNGMnEyaFBDT3N5b2V3WW4zWDV0N2RVZDZ5TGpVOE9Fck81SlBuRkpfWlJlNXY1VnR3eDlMcEZUSkxzZFdOc2t2OGE5cEl4NTlrZnBuRGdCQXVuZUNhX3o1dHV5bDJkWFJvWnRRMTdfUHp3RFZxdTcwcm42eDl4VTJaZ3lDQjhlUGNXR014aUdRc19BR1BnUkE?oc=5",
-      "score": 50.4,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "CA",
-      "first_seen": "2027-01-01T19:45:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 01 Jan 2027 18:40:01 GMT",
-          "source": "Toronto Star"
-        },
-        {
-          "published": "Fri, 01 Jan 2027 18:32:53 GMT",
-          "source": "Yahoo News Canada"
-        }
-      ]
-    },
-    {
-      "id": "4c22baa2ac23",
-      "title": "Skip the flight: 10 Ontario bucket list experiences that will make your 2027 unforgettable - Toronto.com",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc2tjZG5qQUM0U01EZkFOdEJRVWQzSndPaXNkZmZhN185QzV0WTFwRnlfQUxnRmQwU05QZEtnYVQtMXJ5clBmdUpJQ1VtRVpzYVlqd3NpM1VnNWxIWlJxajBHUmR5WDVSa1doWDJoOHR3OXAzVVI2cWJsR3RSSENwdWVpVmFxd0VVZkZ0STZhMlJxS00tRnhubmpFOVVRY3htaTlqclJWMU12Tj",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc2tjZG5qQUM0U01EZkFOdEJRVWQzSndPaXNkZmZhN185QzV0WTFwRnlfQUxnRmQwU05QZEtnYVQtMXJ5clBmdUpJQ1VtRVpzYVlqd3NpM1VnNWxIWlJxajBHUmR5WDVSa1doWDJoOHR3OXAzVVI2cWJsR3RSSENwdWVpVmFxd0VVZkZ0STZhMlJxS00tRnhubmpFOVVRY3htaTlqclJWMU12TjU2Nk1naHhhaDVWc0g1MHh0NV8tU1A?oc=5",
-      "score": 50.4,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "CA",
-      "first_seen": "2027-01-01T19:45:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 01 Jan 2027 11:15:00 GMT",
-          "source": "Toronto.com"
-        }
-      ]
-    },
-    {
-      "id": "17cf68a59f48",
-      "title": "Puerto Vallarta, Mexico is still the top winter travel hot spot for Canadians in January: Skyscanner - Yahoo News Canada",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSzFaaVFNbmc0RW1OYmFCQllVVEM4aDlSRWVvODFDdXdjSEJGNWpfRWpTWXh1OU5MUndScTN4TFZROER4eEVITWEzeWN5TWpyUU5xNm5vSXBNUTNlcTVxTkg3TFBmak1ZRW1URDVqbUFWNFAzVy15VmRZTGRmNTQ1SVhiMUo3aDFBek9HazNWNDNaY0cyVkcyNDNRRWxFUVltb1hhYmdTdHJjdk",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSzFaaVFNbmc0RW1OYmFCQllVVEM4aDlSRWVvODFDdXdjSEJGNWpfRWpTWXh1OU5MUndScTN4TFZROER4eEVITWEzeWN5TWpyUU5xNm5vSXBNUTNlcTVxTkg3TFBmak1ZRW1URDVqbUFWNFAzVy15VmRZTGRmNTQ1SVhiMUo3aDFBek9HazNWNDNaY0cyVkcyNDNRRWxFUVltb1hhYmdTdHJjdkp5OElGX09nenRnam44aVlmdVVpOVVFZHN3MHJFTUIya1hCZmlBbGlhVEl3?oc=5",
-      "score": 46.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "CA",
-      "first_seen": "2027-01-01T19:45:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 01 Jan 2027 14:00:00 GMT",
-          "source": "Yahoo News Canada"
-        }
-      ]
-    },
-    {
-      "id": "71f0e5395ef9",
-      "title": "Permit Connect B.C. - Adventure tourism - Government of British Columbia",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSk96SS1YbUhzWVFyaWtzV3J6OGNOZmdmWVpkb2NxSGlkUm14aWdLMC1uaXVFaFZPVUgwZlA5bVk5TlQ1dVhzcFRQeHZJc0luYXFEeGdpYlhyWUtZQWpCNDVNWmcwdHc4NHJIdWlIS0ZMamNqeWs2M1V1MEFlYXA3QjZMRDRPLVRxN1R0dDF4RmYwTVFWMVdFM2o4MzByN3RWaTZxZXZhUGxrLW",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSk96SS1YbUhzWVFyaWtzV3J6OGNOZmdmWVpkb2NxSGlkUm14aWdLMC1uaXVFaFZPVUgwZlA5bVk5TlQ1dVhzcFRQeHZJc0luYXFEeGdpYlhyWUtZQWpCNDVNWmcwdHc4NHJIdWlIS0ZMamNqeWs2M1V1MEFlYXA3QjZMRDRPLVRxN1R0dDF4RmYwTVFWMVdFM2o4MzByN3RWaTZxZXZhUGxrLW1uOGdOdHdQamRtek05ZDJlaG83Sm5KajA4WXZQVjVDa0hRa2ZSeFJ0azFmY0JlMm8?oc=5",
-      "score": 43.2,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "CA",
-      "first_seen": "2027-01-01T19:45:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Mon, 21 Dec 2026 08:00:00 GMT",
-          "source": "Government of British Columbia"
-        }
-      ]
-    },
-    {
-      "id": "3c92fcffda6e",
-      "title": "The 8 Travel Trends Everyone Will Be Talking About in 2027 - Fodors Travel Guide",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPUGs4NlJlMElRQkZ6SWt6UlZoWnlFZzBzRUg1eTM3cWxvYWZ0V0NsUEdsVkZBN0I0bFRSQjBvaDg4cUdDTnhrdnRubV9MSW90ajgxYm5oWGVDdzMxNzB5aVVtdHVyM0JkY3ZINmFLNDRoOTRWb254YVZuX2NxdGZLSWtiQlY4WDNTTlNmaVloMnZ4ejRkZ3hnMA?oc=5\" target=\"_blank\">T",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUGs4NlJlMElRQkZ6SWt6UlZoWnlFZzBzRUg1eTM3cWxvYWZ0V0NsUEdsVkZBN0I0bFRSQjBvaDg4cUdDTnhrdnRubV9MSW90ajgxYm5oWGVDdzMxNzB5aVVtdHVyM0JkY3ZINmFLNDRoOTRWb254YVZuX2NxdGZLSWtiQlY4WDNTTlNmaVloMnZ4ejRkZ3hnMA?oc=5",
-      "score": 39.6,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "CA",
-      "first_seen": "2027-01-01T19:45:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 01 Jan 2027 12:00:34 GMT",
-          "source": "Fodors Travel Guide"
-        }
-      ]
-    },
-    {
-      "id": "a70dc30f2033",
-      "title": "France hit with travel disruptions as Storm Éric leaves 400,000 without power - France 24",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNVHBDbGJ3NGdTdVY5M0Z1dWZEbjFjZzFPR09pZGR1MVdsUEQzemlkT2ZBUUdjajk1TS1oMXlmNTlnY2lYVUttY2dJMDlROEx6MGNKc2RNdlNmVzdIcm5NLXVOczdhTm91bjJISHVFVGtzWkNxT1VuNWZ3WmZ6Znk2V2JSSmQydzVhb0hqNjRBVXllQ1dzMjFzRTJIcXFaUkJkdFRnZU9JLU1tVm",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVHBDbGJ3NGdTdVY5M0Z1dWZEbjFjZzFPR09pZGR1MVdsUEQzemlkT2ZBUUdjajk1TS1oMXlmNTlnY2lYVUttY2dJMDlROEx6MGNKc2RNdlNmVzdIcm5NLXVOczdhTm91bjJISHVFVGtzWkNxT1VuNWZ3WmZ6Znk2V2JSSmQydzVhb0hqNjRBVXllQ1dzMjFzRTJIcXFaUkJkdFRnZU9JLU1tVmJTekc0dDhZZkF1TjFiY2dQOGxDalprc2JtYnc?oc=5",
-      "score": 36.0,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "CA",
-      "first_seen": "2027-01-01T19:45:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 01 Jan 2027 14:39:32 GMT",
-          "source": "France 24"
-        }
-      ]
-    },
-    {
-      "id": "d1d305a713cd",
-      "title": "Top Foodie Destinations Shaping Travel in 2027 - Travel Pulse",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPQW1pU3UwSXhTakt1aC15Y2EzNUx1WU9FbWpsUF9lRkVoSFFKekNFUjBvbllOWFVSdFJqRHlhQU9uZDFDb0R3T1BqTEVsMEh1ajhtRkk4ZndYMU5RZHhET3M5Uklvd3ZvZWk2TUtqc3FFdWx5SlA3WHlWZ080OVNneDVIZ1Q2ZnQ4TU1iYVhhMkRPdw?oc=5\" target=\"_blank\">Top Foodi",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQW1pU3UwSXhTakt1aC15Y2EzNUx1WU9FbWpsUF9lRkVoSFFKekNFUjBvbllOWFVSdFJqRHlhQU9uZDFDb0R3T1BqTEVsMEh1ajhtRkk4ZndYMU5RZHhET3M5Uklvd3ZvZWk2TUtqc3FFdWx5SlA3WHlWZ080OVNneDVIZ1Q2ZnQ4TU1iYVhhMkRPdw?oc=5",
-      "score": 32.4,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "CA",
-      "first_seen": "2027-01-01T19:45:17+00:00",
-      "raw_samples": [
-        {
-          "published": "Fri, 01 Jan 2027 12:00:00 GMT",
-          "source": "Travel Pulse"
-        }
-      ]
-    },
-    {
-      "id": "d896676fb24f",
-      "title": "Canada updates travel advisory for the United States and other tourist countries - insauga.com",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRnd2NEw2RlF2WDVNdklhcWRqcW52V2N2Q296Z0l5UmJaMy1xOHJYTHFQWEx5alJsVGNVZXR6QkFKRXBCaUJmN0FVdDI1dFgyYlBZLS1lTGI3Y2JfM1luRUt6UmNtbVFmdThVMW0zblFMaVZNUlJNdm5TT0hWOXljQVRpTnM4cE9EbTQ0RTNCUXd5eUNkY1dXTVpnS1hwYVpqN3Iwbm5GckE?oc",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRnd2NEw2RlF2WDVNdklhcWRqcW52V2N2Q296Z0l5UmJaMy1xOHJYTHFQWEx5alJsVGNVZXR6QkFKRXBCaUJmN0FVdDI1dFgyYlBZLS1lTGI3Y2JfM1luRUt6UmNtbVFmdThVMW0zblFMaVZNUlJNdm5TT0hWOXljQVRpTnM4cE9EbTQ0RTNCUXd5eUNkY1dXTVpnS1hwYVpqN3Iwbm5GckE?oc=5",
-      "score": 28.8,
-      "sources": [
-        "google_news"
-      ],
-      "source_count": 1,
-      "niche": "travel",
-      "region": "CA",
-      "first_seen": "2027-01-01T19:45:17+00:00",
+      "first_seen": "2027-01-02T05:55:00+00:00",
       "raw_samples": [
         {
           "published": "Thu, 31 Dec 2026 20:58:16 GMT",
@@ -371,22 +87,254 @@
       ]
     },
     {
-      "id": "71319927195b",
-      "title": "Four possible destinations for Levi Colwill after Chelsea contract talks stall - Yahoo",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQd2JhR2VJTHhoSElXRFJkYTdDNXdDWERrTGFfUTZ6QnFuU0lfQTRPaEE0UUFaQThfZWFzb3FTZXlmRnQ5NTVMdEpURGN1UlBLSHZLTnJuQlhjb1Y5YXBGSnRmUE9NcXpCOXBJOTY3SHBEblljRXN6TlhQU1otS0ZUblR4U2U0VzV5eXNBU3VEbWE?oc=5\" target=\"_blank\">Four possibl",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd2JhR2VJTHhoSElXRFJkYTdDNXdDWERrTGFfUTZ6QnFuU0lfQTRPaEE0UUFaQThfZWFzb3FTZXlmRnQ5NTVMdEpURGN1UlBLSHZLTnJuQlhjb1Y5YXBGSnRmUE9NcXpCOXBJOTY3SHBEblljRXN6TlhQU1otS0ZUblR4U2U0VzV5eXNBU3VEbWE?oc=5",
-      "score": 25.2,
+      "id": "9df1e3e66ab6",
+      "title": "Canada raises travel risk levels in Middle East amid military strikes - Yahoo! Finance Canada",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV1FwNUxnTXhGdGRXaDh0QVhRaFVUdVVGaVcwQ2lIb0NCeTlTSTNWdEhxdFNoT01SUUpPazBiZ0JaNHJfUGtCNExvc19ZZlJuQzQ4X2JsVXdfU3U0RFZnQTJ6RlpCektZM2ZWWkxsSmxBU0hNdEZIOTl2ckRlU1BDZmRIa3ZKanlz?oc=5\" target=\"_blank\">Canada raises travel ri",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV1FwNUxnTXhGdGRXaDh0QVhRaFVUdVVGaVcwQ2lIb0NCeTlTSTNWdEhxdFNoT01SUUpPazBiZ0JaNHJfUGtCNExvc19ZZlJuQzQ4X2JsVXdfU3U0RFZnQTJ6RlpCektZM2ZWWkxsSmxBU0hNdEZIOTl2ckRlU1BDZmRIa3ZKanlz?oc=5",
+      "score": 69.3,
       "sources": [
         "google_news"
       ],
       "source_count": 1,
       "niche": "travel",
       "region": "CA",
-      "first_seen": "2027-01-01T19:45:17+00:00",
+      "first_seen": "2027-01-02T05:55:00+00:00",
       "raw_samples": [
         {
-          "published": "Fri, 01 Jan 2027 19:15:00 GMT",
-          "source": "Yahoo"
+          "published": "Sat, 02 Jan 2027 03:31:58 GMT",
+          "source": "Yahoo! Finance Canada"
+        },
+        {
+          "published": "Sat, 02 Jan 2027 03:24:47 GMT",
+          "source": "Winnipeg Sun"
+        },
+        {
+          "published": "Sat, 02 Jan 2027 03:24:47 GMT",
+          "source": "The Spec"
+        }
+      ]
+    },
+    {
+      "id": "71f0e5395ef9",
+      "title": "Permit Connect B.C. - Adventure tourism - Government of British Columbia",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSk96SS1YbUhzWVFyaWtzV3J6OGNOZmdmWVpkb2NxSGlkUm14aWdLMC1uaXVFaFZPVUgwZlA5bVk5TlQ1dVhzcFRQeHZJc0luYXFEeGdpYlhyWUtZQWpCNDVNWmcwdHc4NHJIdWlIS0ZMamNqeWs2M1V1MEFlYXA3QjZMRDRPLVRxN1R0dDF4RmYwTVFWMVdFM2o4MzByN3RWaTZxZXZhUGxrLW",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSk96SS1YbUhzWVFyaWtzV3J6OGNOZmdmWVpkb2NxSGlkUm14aWdLMC1uaXVFaFZPVUgwZlA5bVk5TlQ1dVhzcFRQeHZJc0luYXFEeGdpYlhyWUtZQWpCNDVNWmcwdHc4NHJIdWlIS0ZMamNqeWs2M1V1MEFlYXA3QjZMRDRPLVRxN1R0dDF4RmYwTVFWMVdFM2o4MzByN3RWaTZxZXZhUGxrLW1uOGdOdHdQamRtek05ZDJlaG83Sm5KajA4WXZQVjVDa0hRa2ZSeFJ0azFmY0JlMm8?oc=5",
+      "score": 68.4,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "CA",
+      "first_seen": "2027-01-02T05:55:00+00:00",
+      "raw_samples": [
+        {
+          "published": "Mon, 21 Dec 2026 08:00:00 GMT",
+          "source": "Government of British Columbia"
+        }
+      ]
+    },
+    {
+      "id": "3bb9ecfcd377",
+      "title": "USTOA Reveals 2027's Hottest Destinations - Travel Pulse",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOY3Z5SVhDVFFaRTJoRHU2Ung2ZjNpXzdERHRoaW9MMk5EQ2VRXzMyTVFLbWN4SnM4dHlsdVJuUGhCUkc5bFE2S1VoUWlpX0pNdHRTOHJ5RGYyTWZDWEM5dUpxem8tUlFYbUhGd29lanNhYnRmUHo3YTNpLWxUUUN0MzktTmJsOHQ3Z0FZSmM1NmE2dw?oc=5\" target=\"_blank\">USTOA Rev",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY3Z5SVhDVFFaRTJoRHU2Ung2ZjNpXzdERHRoaW9MMk5EQ2VRXzMyTVFLbWN4SnM4dHlsdVJuUGhCUkc5bFE2S1VoUWlpX0pNdHRTOHJ5RGYyTWZDWEM5dUpxem8tUlFYbUhGd29lanNhYnRmUHo3YTNpLWxUUUN0MzktTmJsOHQ3Z0FZSmM1NmE2dw?oc=5",
+      "score": 61.2,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "CA",
+      "first_seen": "2027-01-02T05:55:00+00:00",
+      "raw_samples": [
+        {
+          "published": "Sat, 02 Jan 2027 00:00:00 GMT",
+          "source": "Travel Pulse"
+        }
+      ]
+    },
+    {
+      "id": "1d2a96238491",
+      "title": "Ravaged by wildfire, this Canadian masterpiece is making a comeback | Travel - GOLF.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9kTEtnMDVmNEwwSnFmczNhTU9HUjZUek0zd3F4OVNKTnNUWVRjcnpLdm1sV0N5TDA5elAybXJSOFdOMnk2YVI4c3ZRNS1xN3dKRTRoWGlzR2Z5UjZGNVJKWkVYOThnY0t4MnlUZWVMRTU?oc=5\" target=\"_blank\">Ravaged by wildfire, this Canadian masterpiece is making",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kTEtnMDVmNEwwSnFmczNhTU9HUjZUek0zd3F4OVNKTnNUWVRjcnpLdm1sV0N5TDA5elAybXJSOFdOMnk2YVI4c3ZRNS1xN3dKRTRoWGlzR2Z5UjZGNVJKWkVYOThnY0t4MnlUZWVMRTU?oc=5",
+      "score": 57.6,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "CA",
+      "first_seen": "2027-01-02T05:55:00+00:00",
+      "raw_samples": [
+        {
+          "published": "Fri, 01 Jan 2027 18:46:53 GMT",
+          "source": "GOLF.com"
+        }
+      ]
+    },
+    {
+      "id": "0323a9c42213",
+      "title": "Travelling in 2027? New travel rules you need to know before your next flight - NOW Toronto",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40WTZfWjhEa0ZUeVY3aXYxbVhIeUdZckpOUlB2am04OWFzNzRlYm1SXzl1UEtBOXFSdE51MmJHYTRSa2I2Q3pTbVNCY2dRODVWMVpkamFBczBCUUdOdGdwNU85ZktFRGs?oc=5\" target=\"_blank\">Travelling in 2027? New travel rules you need to know before your ne",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40WTZfWjhEa0ZUeVY3aXYxbVhIeUdZckpOUlB2am04OWFzNzRlYm1SXzl1UEtBOXFSdE51MmJHYTRSa2I2Q3pTbVNCY2dRODVWMVpkamFBczBCUUdOdGdwNU85ZktFRGs?oc=5",
+      "score": 54.0,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "CA",
+      "first_seen": "2027-01-02T05:55:00+00:00",
+      "raw_samples": [
+        {
+          "published": "Fri, 01 Jan 2027 14:02:01 GMT",
+          "source": "NOW Toronto"
+        }
+      ]
+    },
+    {
+      "id": "ee36a68441c4",
+      "title": "Storm Eric disrupts New Year travel, cuts power across France - DW.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQNmlWejIwVkF5T0dtZExNN292czc2OXFOWFhoTjNjNHVSaUdWMTVYaENEN2kwbG95S1RnOVQ5dmUzSjBUVEZYbHlwWm9TMU9NSFp1bTBZLTFBWFBYXzZOS0F4a1lnTWdDWmI5THBFelRhbXp2VWlIWmlBYndKV2hvdXBuazYzVjVZZVpuZHNQdEF1Smo3OXl0MtIBmAFBVV95cUxPSUxOUHJ4ZH",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNmlWejIwVkF5T0dtZExNN292czc2OXFOWFhoTjNjNHVSaUdWMTVYaENEN2kwbG95S1RnOVQ5dmUzSjBUVEZYbHlwWm9TMU9NSFp1bTBZLTFBWFBYXzZOS0F4a1lnTWdDWmI5THBFelRhbXp2VWlIWmlBYndKV2hvdXBuazYzVjVZZVpuZHNQdEF1Smo3OXl0MtIBmAFBVV95cUxPSUxOUHJ4ZHJIUGlPdG1MNkxZdEdXRG01d3hYTWpsZkk4UXJCcnRyUjJsOWdCVTMxWFB5cHEyTjc1ZHRPX0xJZ29sQXFJNG81cFpBc1RBZi0yQWlEVDAzVWJUN0dmd19KX25SY1VIendEQnRDRUU5YW1ta2ZUVWljQmRkY01zdWNkdUNuODhiaGdsdGtla1pydw?oc=5",
+      "score": 50.4,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "CA",
+      "first_seen": "2027-01-02T05:55:00+00:00",
+      "raw_samples": [
+        {
+          "published": "Fri, 01 Jan 2027 22:53:07 GMT",
+          "source": "DW.com"
+        }
+      ]
+    },
+    {
+      "id": "0247d7e567fd",
+      "title": "Middle East travel warnings: US advises against all travel to UAE, Saudi Arabia and Qatar as UK tightens Gulf travel advice - Condé Nast Traveller Middle East",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcHJaYVhUVGstcVV6NXJtMWFsdWwtMjNZWEx0YlBJVjU0bzJLZ0w3Q1Q4aGMtamt1WmhSelJFLW43U0VleU9nYTRDYXdIUU1xTzk3aTlNa0p3N2hydGZPNFh4MEFDYnBfaVJJMDdiVnRhV0FZaUpQbGJUQ1pIemYzT2pvcDJPVjJLMW5xd3Nycm1BM0EtVVQ4SENwTHJsV0dCY1F6SEhURjlLa3",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcHJaYVhUVGstcVV6NXJtMWFsdWwtMjNZWEx0YlBJVjU0bzJLZ0w3Q1Q4aGMtamt1WmhSelJFLW43U0VleU9nYTRDYXdIUU1xTzk3aTlNa0p3N2hydGZPNFh4MEFDYnBfaVJJMDdiVnRhV0FZaUpQbGJUQ1pIemYzT2pvcDJPVjJLMW5xd3Nycm1BM0EtVVQ4SENwTHJsV0dCY1F6SEhURjlLa3NWc0VNcUEtU2hEUlptYnlpRTdwNXp4QlJOU2NON3RRUzJjRXBfa2l2MWlGUTh4dFVjSGEyYU15MGozeHlsaFBOamZ3?oc=5",
+      "score": 39.6,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "CA",
+      "first_seen": "2027-01-02T05:55:00+00:00",
+      "raw_samples": [
+        {
+          "published": "Sat, 02 Jan 2027 00:32:53 GMT",
+          "source": "Condé Nast Traveller Middle East"
+        }
+      ]
+    },
+    {
+      "id": "edeb69959ebb",
+      "title": "Storm Éric slams France, snarling New Year travel with wind, rain and snow - thecanadianpressnews.ca",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdWQ0TUt3LXFqTkdtc2dxU283UEJPRGZjZGVnbWtkYVoydGkyTHFCSVk2WDZHT2RKREZBUVZXMVN1ZURvOWV2Y1VhejhQZ1ZjZjVHRzNDNl94c0xaUkZlS0FDcnAxaEk4OHQxTk1ldWlhaVlDc044MkZwUlBVNlNNSUFsSHo4OWZJYVplUFFFRENJS3gzQWxVQm85OXNTd3ZrMmlFUS1OVHFWcW",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdWQ0TUt3LXFqTkdtc2dxU283UEJPRGZjZGVnbWtkYVoydGkyTHFCSVk2WDZHT2RKREZBUVZXMVN1ZURvOWV2Y1VhejhQZ1ZjZjVHRzNDNl94c0xaUkZlS0FDcnAxaEk4OHQxTk1ldWlhaVlDc044MkZwUlBVNlNNSUFsSHo4OWZJYVplUFFFRENJS3gzQWxVQm85OXNTd3ZrMmlFUS1OVHFWcWZscklwLUlYclYxRnFxQ3V6Sm9mWHVxSF9qSU01MGlpSWFmaTNjZGhWVmhqaTE3TUNDazhILTFUVEstSlhCWXkw?oc=5",
+      "score": 36.0,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "CA",
+      "first_seen": "2027-01-02T05:55:00+00:00",
+      "raw_samples": [
+        {
+          "published": "Fri, 01 Jan 2027 18:32:53 GMT",
+          "source": "thecanadianpressnews.ca"
+        },
+        {
+          "published": "Fri, 01 Jan 2027 11:10:00 GMT",
+          "source": "Toronto Star"
+        }
+      ]
+    },
+    {
+      "id": "4c22baa2ac23",
+      "title": "Skip the flight: 10 Ontario bucket list experiences that will make your 2027 unforgettable - Toronto.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc2tjZG5qQUM0U01EZkFOdEJRVWQzSndPaXNkZmZhN185QzV0WTFwRnlfQUxnRmQwU05QZEtnYVQtMXJ5clBmdUpJQ1VtRVpzYVlqd3NpM1VnNWxIWlJxajBHUmR5WDVSa1doWDJoOHR3OXAzVVI2cWJsR3RSSENwdWVpVmFxd0VVZkZ0STZhMlJxS00tRnhubmpFOVVRY3htaTlqclJWMU12Tj",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc2tjZG5qQUM0U01EZkFOdEJRVWQzSndPaXNkZmZhN185QzV0WTFwRnlfQUxnRmQwU05QZEtnYVQtMXJ5clBmdUpJQ1VtRVpzYVlqd3NpM1VnNWxIWlJxajBHUmR5WDVSa1doWDJoOHR3OXAzVVI2cWJsR3RSSENwdWVpVmFxd0VVZkZ0STZhMlJxS00tRnhubmpFOVVRY3htaTlqclJWMU12TjU2Nk1naHhhaDVWc0g1MHh0NV8tU1A?oc=5",
+      "score": 36.0,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "CA",
+      "first_seen": "2027-01-02T05:55:00+00:00",
+      "raw_samples": [
+        {
+          "published": "Fri, 01 Jan 2027 11:15:00 GMT",
+          "source": "Toronto.com"
+        }
+      ]
+    },
+    {
+      "id": "3b06efa825a6",
+      "title": "Freezing rain causes icy travel conditions in Sask. on New Year's Day - CBC",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1pZmhhZ1FiQUl3bng4bVNPQVIzSXJadF8zVXI5VkQ3WTJMYzRrQS1TWFlPUzJPQWFROENVZXJ5TUNfa3huRXhLbkExd0NHcnpONXBEd3gtTWNaVWZlc21hRDdlb3VNSE9nVkx5RHFPZFdIdi1qRlZjeFFjcFF3MFU?oc=5\" target=\"_blank\">Freezing rain causes icy travel cond",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pZmhhZ1FiQUl3bng4bVNPQVIzSXJadF8zVXI5VkQ3WTJMYzRrQS1TWFlPUzJPQWFROENVZXJ5TUNfa3huRXhLbkExd0NHcnpONXBEd3gtTWNaVWZlc21hRDdlb3VNSE9nVkx5RHFPZFdIdi1qRlZjeFFjcFF3MFU?oc=5",
+      "score": 32.4,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "CA",
+      "first_seen": "2027-01-02T05:55:00+00:00",
+      "raw_samples": [
+        {
+          "published": "Fri, 01 Jan 2027 23:04:19 GMT",
+          "source": "CBC"
+        }
+      ]
+    },
+    {
+      "id": "d45ebe4fa392",
+      "title": "8 resorts we'd book for golf trips in 2027 | Travel - GOLF.com",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaZkNZNUJuR3Fka0RYMmdELTRQWWZSblk3NG43WV85bmRQbkFrRlFQVWtVenpzZzg1aUZGTmROWXVkVWRtWWhGRVJCQzVrR25nTVF0ZGo4azBXRG9ZV1N2OWJPYzJsUQ?oc=5\" target=\"_blank\">8 resorts we'd book for golf trips in 2027 | Travel</a>&nbsp;&nbsp;<f",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaZkNZNUJuR3Fka0RYMmdELTRQWWZSblk3NG43WV85bmRQbkFrRlFQVWtVenpzZzg1aUZGTmROWXVkVWRtWWhGRVJCQzVrR25nTVF0ZGo4azBXRG9ZV1N2OWJPYzJsUQ?oc=5",
+      "score": 28.8,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "CA",
+      "first_seen": "2027-01-02T05:55:00+00:00",
+      "raw_samples": [
+        {
+          "published": "Fri, 01 Jan 2027 21:26:25 GMT",
+          "source": "GOLF.com"
+        }
+      ]
+    },
+    {
+      "id": "a6b8fa187405",
+      "title": "Britain advises against travel to Middle Eastern countries as war intensifies - Arab News",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNcjlIMVNtYXJMMnJWYUhfcTZVbHJQMEo3Z3ozemU4UHlLbG85Z0hiT19UdmUyYnktMVpWZG1nVzBjcjNOQmN5LXVnZlIxLW9qY3JTUTMybDFYc2FmRVNUYzh6Y0xldU1jMDBvVVR1LU52ajJzLWREdmpKRk5hTjFuR2V2amFGTW83LXdBZ2xoNlE2SXBuN0VaUVJhT3c3N09VSjVYSEM3WEFhNk",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcjlIMVNtYXJMMnJWYUhfcTZVbHJQMEo3Z3ozemU4UHlLbG85Z0hiT19UdmUyYnktMVpWZG1nVzBjcjNOQmN5LXVnZlIxLW9qY3JTUTMybDFYc2FmRVNUYzh6Y0xldU1jMDBvVVR1LU52ajJzLWREdmpKRk5hTjFuR2V2amFGTW83LXdBZ2xoNlE2SXBuN0VaUVJhT3c3N09VSjVYSEM3WEFhNkEwSlczNzh1bGhqVHM?oc=5",
+      "score": 21.6,
+      "sources": [
+        "google_news"
+      ],
+      "source_count": 1,
+      "niche": "travel",
+      "region": "CA",
+      "first_seen": "2027-01-02T05:55:00+00:00",
+      "raw_samples": [
+        {
+          "published": "Fri, 01 Jan 2027 23:46:10 GMT",
+          "source": "Arab News"
         }
       ]
     }
